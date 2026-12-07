@@ -7,3 +7,4 @@
 - Text: none. Small white logo (26 px tall) centred at y 300, fades in from 0.8 s.
 - Music: ../../music/m-s3-silver.mp3, -16 LUFS.
 - v3 (more motion, asked by Eli): Session 3 VIDEO C0075, 11.4–13.5 s, same 4x slow motion, grade and logo. The other hand comes in and the thumb touches the stack. First render was cropped 1620x2880 and Eli found it too zoomed in; final uses the full frame (no crop) with a 3% push-in.
+- Logo (Eli): render it sharp from the official white SVG with `video-ad/logo_card.js <svg> <out.png>` (170 px wide, never a downscaled PNG) and place it middle left (x 64, vertically centred), not top centre.

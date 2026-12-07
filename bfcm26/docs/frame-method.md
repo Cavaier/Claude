@@ -14,7 +14,7 @@
 
 ## Single-take style (Eli, Dec 7: "that's how you should be doing the video ads")
 Reference: Vacier (Meta page 106321194484973, e.g. ad 1434993722012175). Use this as the default for Frame Method video ads.
-- **One unbroken take**, 5.5–9 s, no cuts and no scene headlines. Only a tiny white logo, off the jewellery.
+- **One unbroken take**, 5.5–9 s, no cuts and no scene headlines. Only a small white logo, middle left (x 64, vertically centred), off the jewellery, rendered sharp from the official SVG with `video-ad/logo_card.js` (Eli: the downscaled PNG looked unsharp).
 - **Heavily slowed, dreamy**: real slow motion (100 fps footage at 4x to 25 fps), with one small natural movement (water pulling back, sand falling, a hand turning).
 - **Extreme macro on the metal** so the craftsmanship (links, edges, reflections) is the subject; punch in from the 4K frame.
 - **Colour (Eli's reference photo, black duo macro on a wrist):** soft, natural, matte and low contrast; natural beige-pink skin (not orange, not olive, not heavily tanned), neutral white balance, low saturation, razor-sharp detail. Use it whenever it looks good on the footage. Keep the grade light and never grey or heavily desaturated; pick clean skin and a clean scene (Eli rejected a sand-covered wrist with a grey grade). Starting grade: `video-ad/specs/s3-silver-single-take/grade.txt`.
