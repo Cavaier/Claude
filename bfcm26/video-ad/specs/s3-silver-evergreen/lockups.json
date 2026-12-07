@@ -1,0 +1,28 @@
+{
+ "s1": {
+  "top": 1400,
+  "head": "The everyday stack",
+  "sub": "Three pieces, one wrist"
+ },
+ "s2": {
+  "top": 300,
+  "head": "Never take it off",
+  "sub": "Waterproof"
+ },
+ "s3": {
+  "top": 1330,
+  "head": "Stainless steel",
+  "sub": "Recycled 316L"
+ },
+ "s4": {
+  "top": 300,
+  "head": "Sea, sweat, heat",
+  "sub": "Made to resist all three"
+ },
+ "s5": {
+  "top": 1385,
+  "logo": true,
+  "head": "Silver, black or gold",
+  "sub": "Adjustable S, M, L"
+ }
+}
