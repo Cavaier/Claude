@@ -80,6 +80,7 @@ the Speed Ads branch): `STYLE.md` (short rules), `cards4.js` (text), `grade.py` 
   | Women / Iphone shots (21) | gold bracelets in a pool, vertical iPhone | 60 |
   | Men / Session 1 / VIDEO (131) | silver duo chains with tag, beige linen, beach | **120** |
   | Men / Session 2 | not opened yet | ? |
+  | Men / Session 3 / VIDEO (181, folder cd5ebe95-6726-4eb8-8757-4b16df41795f) + IMAGE (270 ARW, folder f14c5498-0ff2-40a7-9eda-d5fae569cca0) | men's 3x stack on the wrist, black (C0001–~C0076, C0121–C0160) and silver (~C0077–C0119); black tee / shirtless, black-sand beach, lava rock, surf and water splashes; 3840×2160 HEVC shot vertical | **100** |
 
 - Eli has also linked folders by their project URL, e.g.
   `https://next.frame.io/project/9db7c232-.../83c4bd84-a103-4026-a613-4d03e63119fd`. The last id is the folder id,
