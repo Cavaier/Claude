@@ -11,3 +11,10 @@
 - **Vary the on-screen text (Eli, Oct 15):** every video and every scene gets its own Black Friday line. Don't reuse the same lockup set ("Black Friday / 30% off sitewide", "Waterproof", "Recycled 316L", "No code needed"…) across C1–C3 or across batches. Before building, compare the new lines against the last batches' lockups (`bfcm26/video-ad/specs/*/lockups.json`, `ovl-*.json`) and rewrite any repeat. The offer stays true (30% off sitewide, prices already reduced), only the wording changes.
 - **Rotate the RAW sessions (Eli, Oct 15):** don't lock into the same sessions. Women have Sessions 5–11 plus iPhone shots, men Sessions 1–2. Before each new video batch, check which sessions the last batches used (copy notes, `specs/*/*-shots.txt`) and pick a session that hasn't been used recently. Index new sessions with `browse.js` + `walk.js` and keep the walks in `specs/`. Used so far: W Sessions 10, 11 and 6 (W new Frame Method), M Sessions 1 and 2.
 - For the delivery upload, use the Frame.io API flow under **Delivery**. The RAW footage is read through the public share in a headless browser (FRAME_METHOD.md §4).
+
+## Single-take style (Eli, Dec 7: "that's how you should be doing the video ads")
+Reference: Vacier (Meta page 106321194484973, e.g. ad 1434993722012175). Use this as the default for Frame Method video ads.
+- **One unbroken take**, 5.5–9 s, no cuts and no scene headlines. Only a tiny white logo, off the jewellery.
+- **Heavily slowed, dreamy**: real slow motion (100 fps footage at 4x to 25 fps), with one small natural movement (water pulling back, sand falling, a hand turning).
+- **Extreme macro on the metal** so the craftsmanship (links, edges, reflections) is the subject; punch in from the 4K frame.
+- **Colour (Eli's reference photo, black duo macro on a wrist):** soft, natural, matte and low contrast; natural beige-pink skin (not orange, not olive, not heavily tanned), neutral white balance, low saturation, razor-sharp detail. Use it whenever it looks good on the footage. Starting grade: `video-ad/specs/s3-silver-single-take/grade.txt`.
