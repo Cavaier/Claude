@@ -31,6 +31,6 @@ Only the store's own domains may call it (plus `ALLOWED_ORIGINS`, comma-separate
 
 ### Documents
 Order metafields in namespace `order_documents` (Orders → the order → Metafields):
-**Diamond certificates** (`certificates`, one or more files), **Receipt** (`receipt`) and
-**Warranty card** (`warranty_card`). Upload a PDF or image there and it appears as a download on the
-tracking page.
+**Diamond certificates** (`certificates`) and **Jewellery report card** (`jewellery_report`, the report for
+the finished piece), each one or more files. Upload a PDF or image there and it appears as a download on
+the tracking page.

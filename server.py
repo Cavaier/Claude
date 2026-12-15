@@ -70,9 +70,8 @@ ORDER_Q = """query($q:String){orders(first:1,query:$q){nodes{
  fulfillments(first:10){status createdAt deliveredAt estimatedDeliveryAt
    events(first:30){nodes{status happenedAt estimatedDeliveryAt}}}
  certificates:metafield(namespace:"order_documents",key:"certificates"){references(first:10){nodes{%s}}}
- receipt:metafield(namespace:"order_documents",key:"receipt"){reference{%s}}
- warranty:metafield(namespace:"order_documents",key:"warranty_card"){reference{%s}}
-}}}""" % (FILE, FILE, FILE)
+ reports:metafield(namespace:"order_documents",key:"jewellery_report"){references(first:10){nodes{%s}}}
+}}}""" % (FILE, FILE)
 
 STAGES = ["confirmed", "crafting", "shipped", "in_transit", "out_for_delivery", "delivered"]
 EVENT_STAGE = {"IN_TRANSIT": "in_transit", "DELAYED": "in_transit", "READY_FOR_PICKUP": "out_for_delivery",
@@ -131,13 +130,10 @@ def lookup(number, email):
         })
 
     docs = []
-    for n in ((o.get("certificates") or {}).get("references") or {}).get("nodes", []):
-        if file_url(n):
-            docs.append({"kind": "certificate", "url": file_url(n)})
-    for kind, key in (("receipt", "receipt"), ("warranty", "warranty")):
-        u = file_url((o.get(key) or {}).get("reference"))
-        if u:
-            docs.append({"kind": kind, "url": u})
+    for kind, key in (("certificate", "certificates"), ("jewellery_report", "reports")):
+        for n in ((o.get(key) or {}).get("references") or {}).get("nodes", []):
+            if file_url(n):
+                docs.append({"kind": kind, "url": file_url(n)})
 
     addr = o.get("shippingAddress") or {}
     money = (o.get("currentTotalPriceSet") or {}).get("presentmentMoney") or {}
