@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Private order tracking for Andersson Stone.
+"""Private order tracking for Shopify stores (one Railway service per store, same code).
 
 Runs on a schedule (Railway cron). For every fulfilled order that has a private tracking number in the
 order metafield private_shipping.tracking_number it:
