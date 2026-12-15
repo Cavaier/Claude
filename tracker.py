@@ -72,9 +72,13 @@ def shopify_token():
 
 
 TOKEN = None
+TOKEN_AT = 0.0
 
 
 def gql(q, v=None):
+    global TOKEN, TOKEN_AT
+    if not TOKEN or time.time() - TOKEN_AT > 12 * 3600:  # tokens last 24 h; the web service runs for days
+        TOKEN, TOKEN_AT = shopify_token(), time.time()
     for attempt in range(5):
         r = http(API, {"query": q, "variables": v or {}}, {"X-Shopify-Access-Token": TOKEN})
         if "errors" in r and "THROTTLED" in json.dumps(r["errors"]):
@@ -179,9 +183,13 @@ def update(orders):
             log(o["name"], o["posted"] or "-", "->", new, "(dry run)" if DRY else "")
             if DRY:
                 continue
+            e = {"fulfillmentId": o["fulfillment"], "status": new, "happenedAt": when}
+            # the carrier's expected delivery date, when it gives one (shown on the tracking page)
+            eta = ((ti.get("time_metrics") or {}).get("estimated_delivery_date") or {}).get("to")
+            if eta and new != "DELIVERED":
+                e["estimatedDeliveryAt"] = eta
             r = gql("""mutation($e:FulfillmentEventInput!){fulfillmentEventCreate(fulfillmentEvent:$e){
-                        fulfillmentEvent{id} userErrors{field message}}}""",
-                    {"e": {"fulfillmentId": o["fulfillment"], "status": new, "happenedAt": when}})
+                        fulfillmentEvent{id} userErrors{field message}}}""", {"e": e})
             err = r["fulfillmentEventCreate"]["userErrors"]
             if err:
                 log(o["name"], "event error", err); continue
@@ -189,8 +197,6 @@ def update(orders):
 
 
 def main():
-    global TOKEN
-    TOKEN = shopify_token()
     try:  # also verifies the 17TRACK key on every run
         q = t17("getquota", {})
         log(f"17TRACK quota: {q.get('quota_remain')} of {q.get('quota_total')} left")
