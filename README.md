@@ -14,7 +14,7 @@ Every 30 minutes `tracker.py` registers new numbers with 17TRACK and posts each 
 Progress is stored on the order in `private_shipping.registered` and `private_shipping.last_status`.
 
 ## Railway
-Project `private-tracking`, deployed from branch `private-tracking` of this repo, run as a cron job.
+Project `order-tracking`, deployed from branch `order-tracking` of this repo, run as a cron job.
 One service per store (e.g. `andersson-stone`), all running this same code with their own variables.
 The order fields "Tracking number (private)" and "Carrier (private)" (namespace `private_shipping`)
 need to be created once in each store.
