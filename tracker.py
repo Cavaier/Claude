@@ -35,9 +35,6 @@ NS = "private_shipping"
 DRY = os.environ.get("DRY_RUN") == "1"
 LOOKBACK = int(os.environ.get("LOOKBACK_DAYS", "90"))
 
-# 17TRACK carrier codes for the carriers we may use (others are auto-detected)
-CARRIERS = {"DHL Express": 100001, "UPS": 100002, "FedEx": 100003, "TNT": 100004}
-
 # 17TRACK main status -> Shopify fulfilment event status (None = don't post)
 STATUS = {
     "NotFound": None,
@@ -98,10 +95,9 @@ ORDERS_Q = """query($q:String,$c:String){orders(first:50,after:$c,query:$q,sortK
  pageInfo{hasNextPage endCursor}
  nodes{id name
   number:metafield(namespace:"%s",key:"tracking_number"){value}
-  carrier:metafield(namespace:"%s",key:"carrier"){value}
   registered:metafield(namespace:"%s",key:"registered"){value}
   posted:metafield(namespace:"%s",key:"last_status"){value}
-  fulfillments(first:10){id status createdAt}}}}""" % (NS, NS, NS, NS)
+  fulfillments(first:10){id status createdAt}}}}""" % (NS, NS, NS)
 
 
 def orders_to_track():
@@ -122,7 +118,6 @@ def orders_to_track():
             if p_num == num and p_status == "DELIVERED":
                 continue
             out.append({"id": o["id"], "name": o["name"], "number": num,
-                        "carrier": (o["carrier"] or {}).get("value") or "",
                         "registered": (o["registered"] or {}).get("value") == num,
                         "posted": p_status if p_num == num else "",
                         "fulfillment": sorted(ful, key=lambda f: f["createdAt"])[-1]["id"]})
@@ -146,12 +141,8 @@ def register(orders):
     todo = [o for o in orders if not o["registered"]]
     for i in range(0, len(todo), 40):
         batch = todo[i:i + 40]
-        body = []
-        for o in batch:
-            item = {"number": o["number"]}
-            if o["carrier"] in CARRIERS:
-                item["carrier"] = CARRIERS[o["carrier"]]
-            body.append(item)
+        # 17TRACK detects the carrier from the number
+        body = [{"number": o["number"]} for o in batch]
         if DRY:
             log("would register", [o["name"] for o in batch]); continue
         d = t17("register", body)
