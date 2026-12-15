@@ -26,6 +26,10 @@ import tracker
 from tracker import gql, log
 
 SYNC_MINUTES = int(os.environ.get("SYNC_MINUTES", "30"))
+# demo orders for trying the tracking page (sample data, never touches the store); DEMO=0 turns them off
+DEMO = os.environ.get("DEMO", "1") != "0"
+DEMO_EMAIL = os.environ.get("DEMO_EMAIL", "demo@anderssonstone.com").lower()
+DEMO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "demo")
 ORIGINS = {o.strip().rstrip("/") for o in os.environ.get("ALLOWED_ORIGINS", "").split(",") if o.strip()}
 
 # rate limits: per visitor IP, and for the whole service
@@ -59,7 +63,7 @@ def store_origins():
         return set()
 
 
-FILE = "... on GenericFile{url alt} ... on MediaImage{image{url} alt}"
+FILE = "... on GenericFile{url mimeType preview{image{url(transform:{maxWidth:600})}}} ... on MediaImage{image{url preview:url(transform:{maxWidth:600})}}"
 ORDER_Q = """query($q:String){orders(first:1,query:$q){nodes{
  name email createdAt cancelledAt displayFulfillmentStatus
  currentTotalPriceSet{presentmentMoney{amount currencyCode}}
@@ -71,6 +75,8 @@ ORDER_Q = """query($q:String){orders(first:1,query:$q){nodes{
    events(first:30){nodes{status happenedAt estimatedDeliveryAt}}}
  certificates:metafield(namespace:"order_documents",key:"certificates"){references(first:10){nodes{%s}}}
  reports:metafield(namespace:"order_documents",key:"jewellery_report"){references(first:10){nodes{%s}}}
+ cert_no:metafield(namespace:"order_documents",key:"certificate_number"){value}
+ report_no:metafield(namespace:"order_documents",key:"jewellery_report_number"){value}
 }}}""" % (FILE, FILE)
 
 STAGES = ["confirmed", "crafting", "shipped", "in_transit", "out_for_delivery", "delivered"]
@@ -85,11 +91,65 @@ def file_url(node):
     return node.get("url") or (node.get("image") or {}).get("url")
 
 
+def file_preview(node):
+    if not node:
+        return None
+    if node.get("image"):
+        return node["image"].get("preview") or node["image"].get("url")
+    return ((node.get("preview") or {}).get("image") or {}).get("url")
+
+
+def numbers(mf):
+    return [n.strip() for n in ((mf or {}).get("value") or "").split(",") if n.strip()]
+
+
+def demo(digits):
+    """Sample orders: 99001 being crafted, 99002 in transit with the diamond certificate,
+    99003 out for delivery with a delay note and both documents, 99004 delivered, no documents."""
+    if digits not in ("99001", "99002", "99003", "99004"):
+        return None
+    from datetime import datetime, timedelta, timezone
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    d = lambda days: (now - timedelta(days=days)).isoformat().replace("+00:00", "Z")
+    host = os.environ.get("RAILWAY_PUBLIC_DOMAIN", "andersson-stone-production.up.railway.app")
+    f = lambda name: f"https://{host}/demo/{name}"
+    n = int(digits) - 99000
+    dates = {"confirmed": d(12)}
+    if n >= 2: dates.update(shipped=d(3), in_transit=d(2))
+    if n >= 3: dates.update(out_for_delivery=d(0))
+    if n >= 4: dates.update(out_for_delivery=d(1), delivered=d(0))
+    docs = []
+    if n in (2, 3):
+        docs.append({"kind": "certificate", "url": f("diamond-certificate.pdf"), "preview": f("diamond-certificate-prev.jpg"),
+                     "pdf": True, "number": "LG612345678"})
+    if n == 3:
+        docs.append({"kind": "jewellery_report", "url": f("jewellery-report.jpg"), "preview": f("jewellery-report-prev.jpg"),
+                     "pdf": False, "number": "LG612345679"})
+    return {
+        "order": f"#{digits}", "placed": d(12), "cancelled": False, "first_name": "Anna",
+        "city": "Stockholm", "country": "SE", "dates": dates, "flag": "delayed" if n == 3 else None,
+        "current": ["crafting", "in_transit", "out_for_delivery", "delivered"][n - 1],
+        "eta": (now + timedelta(days=1)).isoformat().replace("+00:00", "Z") if n == 2 else None,
+        "total": {"amount": "18522.0", "currency": "SEK"},
+        "items": [
+            {"title": "The Celestial Cluster Ring", "handle": "the-celestial-cluster-ring", "type": "setting",
+             "image": "https://cdn.shopify.com/s/files/1/1003/8460/4491/files/W1561ON200_YELLOW_DOWN.jpg", "qty": 1,
+             "options": [{"name": "Metal", "value": "18K Yellow Gold"}, {"name": "Shape", "value": "Oval"}],
+             "properties": [{"key": "Ring size", "value": "EU 54"}]},
+            {"title": "1.57ct Oval Lab Grown Diamond (Colour D, Clarity FL, IGI Certified)", "handle": None, "type": "diamond",
+             "image": None, "qty": 1, "options": [], "properties": []},
+        ],
+        "documents": docs, "demo": True,
+    }
+
+
 def lookup(number, email):
     digits = re.sub(r"\D", "", number or "")
     email = (email or "").strip().lower()
     if not digits or len(digits) > 12 or "@" not in email or len(email) > 200:
         return None
+    if DEMO and email == DEMO_EMAIL:
+        return demo(digits)
     nodes = gql(ORDER_Q, {"q": f'name:"#{digits}"'})["orders"]["nodes"]
     o = next((n for n in nodes if re.sub(r"\D", "", n["name"]) == digits), None)
     if not o or not hmac.compare_digest((o.get("email") or "").strip().lower().encode(), email.encode()):
@@ -130,10 +190,13 @@ def lookup(number, email):
         })
 
     docs = []
-    for kind, key in (("certificate", "certificates"), ("jewellery_report", "reports")):
-        for n in ((o.get(key) or {}).get("references") or {}).get("nodes", []):
+    for kind, key, nkey in (("certificate", "certificates", "cert_no"), ("jewellery_report", "reports", "report_no")):
+        nums = numbers(o.get(nkey))
+        for i, n in enumerate(((o.get(key) or {}).get("references") or {}).get("nodes", [])):
             if file_url(n):
-                docs.append({"kind": kind, "url": file_url(n)})
+                docs.append({"kind": kind, "url": file_url(n), "preview": file_preview(n),
+                             "pdf": (n.get("mimeType") or "").endswith("pdf") or file_url(n).split("?")[0].lower().endswith(".pdf"),
+                             "number": nums[i] if i < len(nums) else None})
 
     addr = o.get("shippingAddress") or {}
     money = (o.get("currentTotalPriceSet") or {}).get("presentmentMoney") or {}
@@ -179,6 +242,16 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path in ("/", "/health"):
             return self.reply(200, {"ok": True})
+        m = re.fullmatch(r"/demo/([a-z-]+\.(pdf|jpg))", self.path)
+        if DEMO and m and os.path.exists(os.path.join(DEMO_DIR, m.group(1))):
+            data = open(os.path.join(DEMO_DIR, m.group(1)), "rb").read()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/pdf" if m.group(2) == "pdf" else "image/jpeg")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Cache-Control", "public, max-age=86400")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            return self.wfile.write(data)
         self.reply(404, {"error": "not_found"})
 
     def do_POST(self):
