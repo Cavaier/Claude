@@ -200,6 +200,11 @@ def update(orders):
 def main():
     global TOKEN
     TOKEN = shopify_token()
+    try:  # also verifies the 17TRACK key on every run
+        q = t17("getquota", {})
+        log(f"17TRACK quota: {q.get('quota_remain')} of {q.get('quota_total')} left")
+    except Exception as e:
+        log("17TRACK key check failed:", repr(e))
     orders = orders_to_track()
     log(f"{len(orders)} orders with a private tracking number to follow" + (" (DRY RUN)" if DRY else ""))
     if orders:
