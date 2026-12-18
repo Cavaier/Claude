@@ -76,7 +76,10 @@ Read this first when continuing Andersson Stone work in a new session or channel
     - custom_label_0 `forlovningsring` / `ring`, custom_label_1 = product handle.
   - Option values (Metal/Shape) must **not** be translated in Shopify, because the theme JS (`assets/as-pdp.js`) parses the English names. Translate them in the feed only.
   - The 12 "Vehicles" disapprovals in SE cleared after the new titles. 64 more remain in other countries' feeds.
-  - Not done yet: the same treatment for other countries (DE next) and for earrings/tennis bracelets (back in Shopify since mid-Dec).
+  - **Also covers Germany** (primary `10767711056`, EUR_106462478667 / de, linked the same way) **for all 3,440 variants**: rings, earrings, tennis bracelets and the 1 loose diamond. Swedish earrings, tennis bracelets and the diamond were added too (451 variants).
+    - Earrings: category 194, custom_label_0 `orhangen`. Tennis bracelets: category 191, custom_label_0 `tennisarmband`. custom_label_2 is `lab` / `natural`.
+  - Build script logic: rebuild from a fresh Merchant API product dump. Titles are parsed as product title + variant suffix from `productDetails`.
+  - Other countries (DK, NL, FR, ES, IT, CH, the English feeds) are not done yet.
 - **Business info:** locality Järfälla, region Stockholms län, customer service info@anderssonstone.com plus the contact page. Phone is still unverified (needs the owner's SMS code).
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
 - **Return policies** were recreated (with the owner's OK) as 30 days after delivery, NEW items only, label download-and-print, free return shipping: SE `9656192821` and the 93-country policy `9657692058`. They replace the old `8393131736` / `8397598565`, which had an empty return window.
