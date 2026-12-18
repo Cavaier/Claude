@@ -1,0 +1,12 @@
+{
+  "sections": {
+    "main": {
+      "type": "cavaier-track-order",
+      "settings": {
+        "api_url": "",
+        "help_email": "info@cavaier.com"
+      }
+    }
+  },
+  "order": ["main"]
+}
