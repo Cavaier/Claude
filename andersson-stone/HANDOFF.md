@@ -79,7 +79,7 @@ Read this first when continuing Andersson Stone work in a new session or channel
   - Not done yet: the same treatment for other countries (DE next) and for earrings/tennis bracelets (back in Shopify since mid-Dec).
 - **Business info:** locality Järfälla, region Stockholms län, customer service info@anderssonstone.com plus the contact page. Phone is still unverified (needs the owner's SMS code).
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
-- **Return policies** (SE `8393131736`, 93 countries `8397598565`): still an empty return window. They need to become 30 days after delivery, NEW items only, label download-and-print. The Merchant API has no update for these, so they have to be deleted and recreated, and that was blocked pending the owner's OK.
+- **Return policies** were recreated (with the owner's OK) as 30 days after delivery, NEW items only, label download-and-print, free return shipping: SE `9656192821` and the 93-country policy `9657692058`. They replace the old `8393131736` / `8397598565`, which had an empty return window.
 
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |
