@@ -81,7 +81,7 @@ Read this first when continuing Andersson Stone work in a new session or channel
   - Build script logic: rebuild from a fresh Merchant API product dump. Titles are parsed as product title + variant suffix from `productDetails`.
   - **All 22 country/language feeds are now covered** (18 Dec). The other 20 feeds (EUR en/es/fr/it/nl, CHF de/en/fr/it, DKK da/en, CAD en/fr, USD en/es, AUD, NZD, GBP, NOK, SEK en) were linked the same way, with 68,801 variants uploaded.
     - Titles over 150 characters drop their last " – …" part.
-    - Wording per language is in the session scripts `langs.py` and `build_all.py`, which are not committed, so re-create them from this description if needed.
+    - Scripts are in `build/feed/`. To re-run: `mc_pull.py` (dump), then `build_all.py` (it skips de/sv; edit `done` to include them), then `push_all.py supp_rest.json`.
   - **Shopify changes are not picked up automatically.** New products or edited titles keep the app's default title until the supplemental source is re-pushed for them.
 - **Business info:** locality Järfälla, region Stockholms län, customer service info@anderssonstone.com plus the contact page. Phone is still unverified (needs the owner's SMS code).
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
