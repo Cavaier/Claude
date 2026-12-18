@@ -65,6 +65,22 @@ Read this first when continuing Andersson Stone work in a new session or channel
 - **If earrings are gone for good:** pause SH-DE \| Earrings and build a Germany engagement-ring Shopping campaign (the 16 rings in `engagement-rings`, about 150 kr/day, real offer IDs). Show it to the owner paused before enabling. Tidy the menu.
 - **If earrings come back:** re-import them, then fix the SH-DE price tiers using real offer IDs.
 
+## Merchant Center feed fixes (18 Dec 2026, approved)
+- **Supplemental data source** "AS supplemental – feed fixes (Claude)", ID `10805778141` (API input).
+  - Linked to the Swedish primary source `10767753812` (SEK_115939410251 / sv) **ahead of** `self`, so it wins over the Shopify app's values. (With `self` first, it only filled empty fields and titles didn't change.)
+  - Holds all 2,989 Swedish ring-setting variants:
+    - Swedish title, e.g. "Klassisk solitär förlovningsring med 4 klor i 950 platina, för radiantslipad diamant – labbodlad eller naturlig".
+    - Description opens with "Priset avser ringfattningen…": the feed price is the setting only, and the centre diamond is chosen on the PDP.
+    - google_product_category 200 (Rings), gender FEMALE, age ADULT, condition NEW, color, material.
+    - product_type "Ringar" / "Ringar > Förlovningsringar".
+    - custom_label_0 `forlovningsring` / `ring`, custom_label_1 = product handle.
+  - Option values (Metal/Shape) must **not** be translated in Shopify, because the theme JS (`assets/as-pdp.js`) parses the English names. Translate them in the feed only.
+  - The 12 "Vehicles" disapprovals in SE cleared after the new titles. 64 more remain in other countries' feeds.
+  - Not done yet: the same treatment for other countries (DE next) and for earrings/tennis bracelets (back in Shopify since mid-Dec).
+- **Business info:** locality Järfälla, region Stockholms län, customer service info@anderssonstone.com plus the contact page. Phone is still unverified (needs the owner's SMS code).
+- **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
+- **Return policies** (SE `8393131736`, 93 countries `8397598565`): still an empty return window. They need to become 30 days after delivery, NEW items only, label download-and-print. The Merchant API has no update for these, so they have to be deleted and recreated, and that was blocked pending the owner's OK.
+
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |
 |---|---|---|
