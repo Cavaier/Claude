@@ -9,6 +9,7 @@ POST /lookup  {"order": "66505", "email": "anna@example.com"}   or   {"order": "
      matches the order or the token is the signed link token. Never returns the carrier, tracking number,
      route, full address, phone or prices.
 GET /health   -> ok
+GET /static/track.js, /static/track.css -> the tracking page's script (with all translations) and styles
 GET /status   (header X-Admin-Token: ADMIN_TOKEN) -> last sync, 17TRACK quota, status counts and the latest
               status changes (in DRY_RUN: what WOULD have been posted), for comparing with Track123.
 
@@ -34,6 +35,7 @@ from tracker import gql, log
 SYNC_MINUTES = int(os.environ.get("SYNC_MINUTES", "30"))
 ORIGINS = {o.strip().rstrip("/") for o in os.environ.get("ALLOWED_ORIGINS", "").split(",") if o.strip()}
 ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN", "")
+STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 
 # rate limits: per visitor IP, and for the whole service
 PER_IP, PER_IP_WINDOW = 10, 600
@@ -187,6 +189,16 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path in ("/", "/health"):
             return self.reply(200, {"ok": True})
+        m = re.fullmatch(r"/static/(track\.(js|css))(\?.*)?", self.path)
+        if m:
+            data = open(os.path.join(STATIC_DIR, m.group(1)), "rb").read()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/javascript; charset=utf-8" if m.group(2) == "js" else "text/css; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Cache-Control", "public, max-age=600")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            return self.wfile.write(data)
         if self.path == "/status":
             given = self.headers.get("X-Admin-Token") or ""
             if len(ADMIN_TOKEN) < 32 or not hmac.compare_digest(given.encode(), ADMIN_TOKEN.encode()):
