@@ -239,12 +239,16 @@ def rewrite_link(o):
 
 
 def update(items):
-    reg = [o for o in items if o["registered"]]
+    # DRY_RUN keeps its memory in RAM only, so after a restart it asks 17TRACK about every number (free):
+    # the ones 17TRACK already follows come back as accepted, the rest are simply skipped
+    reg = items if DRY else [o for o in items if o["registered"]]
     for i in range(0, len(reg), 40):
         batch = reg[i:i + 40]
         d = t17("gettrackinfo", [{"number": o["number"]} for o in batch])
         info = {a["number"]: a.get("track_info") or {} for a in d.get("accepted", [])}
         for o in batch:
+            if o["number"] not in info:
+                continue  # not registered with 17TRACK
             rewrite_link(o)
             ti = info.get(o["number"]) or {}
             main = (ti.get("latest_status") or {}).get("status")
