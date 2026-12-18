@@ -294,7 +294,10 @@ def main():
     items = orders_to_track()
     log(f"{len(items)} shipments to follow" + (" (DRY RUN: nothing is written to Shopify)" if DRY else ""))
     if items:
-        register(items)
+        if quota and quota.get("remain") == 0:
+            log("17TRACK quota is used up: no new numbers registered this run")
+        else:
+            register(items)
         update(items)
     LAST_RUN.update({"finished": datetime.now(timezone.utc).isoformat(), "seconds": round(time.time() - started),
                      "shipments": len(items), "registered": sum(1 for o in items if o["registered"]),
