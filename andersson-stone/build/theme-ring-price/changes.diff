@@ -1,0 +1,121 @@
+--- theme/assets/as-ring.js	2026-12-18 19:37:40.097354888 +0000
++++ theme_b/assets/as-ring.js	2026-12-20 14:59:47.034997929 +0000
+@@ -49,6 +49,9 @@
+     this.factor = this.rate;
+     this.sys = this.sysHome = SYS_BY_COUNTRY[cfg.country] || 'eu';
+     this.feeds = {}; this.details = {}; this.mins = {};
++    // "From" price readiness: the page shows no price until the factor and the cheapest lab diamond are known (4 s at most)
++    this.minDone = {}; this.waitOver = {}; this.shown = false; this.factorDone = !cfg.currency;
++    this.pre = (window.AsRingPre || {})[cfg.section] || null; // lookups the snippet already started
+     var iShape = -1, iMetal = -1;
+     cfg.optionNames.forEach(function (n, i) { var k = String(n).toLowerCase(); if (k === 'shape') iShape = i; if (k === 'metal') iMetal = i; });
+     this.iShape = iShape; this.iMetal = iMetal;
+@@ -64,7 +67,7 @@
+     this.buildDialogs();
+     this.bind();
+     this.render();
+-    this.loadFactor().then(function () { self.loadMins(); });
++    this.loadFactor(); this.loadMins(); // in parallel: the diamond list comes in the shop currency, the factor only converts it
+   }
+ 
+   Ring.prototype.sysName = function (sys) { sys = sys || this.sys; return sys === 'dia' ? 'Ø mm' : sys === 'it' ? (this.cfg.country === 'ES' ? 'ES' : 'IT') : sys.toUpperCase(); };
+@@ -104,9 +107,12 @@
+   Ring.prototype.loadFactor = function () {
+     var self = this;
+     if (!this.cfg.currency) return Promise.resolve();
+-    return getJSON(PROXY + '/currency-factor?currencyCode=' + encodeURIComponent(this.cfg.currency) + (this.cfg.country ? '&country=' + encodeURIComponent(this.cfg.country) : ''))
++    var url = PROXY + '/currency-factor?currencyCode=' + encodeURIComponent(this.cfg.currency) + (this.cfg.country ? '&country=' + encodeURIComponent(this.cfg.country) : '');
++    var pre = this.pre && this.pre.factor; if (pre) this.pre.factor = null;
++    return (pre ? pre.catch(function () { return getJSON(url); }) : getJSON(url))
+       .then(function (r) { if (r && r.factor) self.factor = self.rate * (Number(r.factor) || 1); })
+-      .catch(function () {});
++      .catch(function () {})
++      .then(function () { self.factorDone = true; self.renderOpts(); self.renderPrice(); });
+   };
+ 
+   // ---------- Diamond feed ----------
+@@ -134,7 +140,11 @@
+     var cache = this.feeds[key] || (this.feeds[key] = { items: [], offset: 0, done: false, p: null });
+     if (cache.p) return cache.p;
+     if (cache.items.length && !more) return Promise.resolve(cache);
+-    cache.p = postJSON(PROXY + '/v2/feed', { callFrom: 'ring_builder_sws', query: this.query(type), offset: cache.offset, order: { type: 'price', direction: 'ASC' }, showTarrifFreeFeeds: false })
++    var body = { callFrom: 'ring_builder_sws', query: this.query(type), offset: cache.offset, order: { type: 'price', direction: 'ASC' }, showTarrifFreeFeeds: false };
++    // the first lab page for the page's own shape was already requested by the snippet
++    var pre = type === 'lab' && !cache.offset && this.st.ct === 'all' && this.pre && this.pre.lab && this.pre.shape === this.st.shape ? this.pre.lab : null;
++    if (pre) this.pre.lab = null;
++    cache.p = (pre ? pre.catch(function () { return postJSON(PROXY + '/v2/feed', body); }) : postJSON(PROXY + '/v2/feed', body))
+       .then(function (list) {
+         list = Array.isArray(list) ? list : [];
+         list.map(self.parse.bind(self)).forEach(function (d) { if (d.img && !cache.items.some(function (x) { return x.id === d.id; })) cache.items.push(d); });
+@@ -150,7 +160,8 @@
+       if (self.mins[key] != null) return;
+       self.mins[key] = 0;
+       var saved = self.st.ct; self.st.ct = 'all';
+-      self.feed(type).then(function (c) { if (c.items.length) self.mins[key] = c.items[0].price; self.renderOpts(); self.renderPrice(); }).catch(function () {});
++      self.feed(type).then(function (c) { if (c.items.length) self.mins[key] = c.items[0].price; }).catch(function () {})
++        .then(function () { self.minDone[key] = true; self.renderOpts(); self.renderPrice(); });
+       self.st.ct = saved;
+     });
+   };
+@@ -271,7 +282,15 @@
+   Ring.prototype.renderPrice = function () {
+     var sp = this.setPrice(), d = this.st.diamond, t = this.t, mLab = this.mins['lab|' + this.st.shape];
+     var text = d ? this.money(sp + this.diaPrice(d)) : (mLab ? fill(t.from, { price: this.money(sp + Math.round(mLab * this.factor * 100)) }) : this.money(sp));
+-    this.section.querySelectorAll('#price-' + this.sid + ' .price-item, [data-as-over-price="' + this.sid + '"] .price-item').forEach(function (el) { if (!el.closest('s')) el.textContent = text; });
++    // Without a chosen diamond the price waits for the factor and the shape's cheapest lab diamond, so the
++    // setting-only price never shows first. Before the first answer the price stays hidden (CSS in main-product);
++    // after a shape change the previous price stays until the new one is known. 4 s at most, then the setting price.
++    var mk = 'lab|' + this.st.shape, self = this;
++    if (!d && !(mk in this.waitOver)) { this.waitOver[mk] = false; setTimeout(function () { self.waitOver[mk] = true; self.renderPrice(); }, 4000); }
++    var wait = !d && !(this.factorDone && this.minDone[mk]) && !this.waitOver[mk];
++    if (!(wait && this.shown)) this.section.querySelectorAll('#price-' + this.sid + ' .price-item, [data-as-over-price="' + this.sid + '"] .price-item').forEach(function (el) { if (!el.closest('s')) el.textContent = text; });
++    if (!wait) this.shown = true;
++    this.section.querySelectorAll('#price-' + this.sid + ', [data-as-over-price="' + this.sid + '"]').forEach(function (el) { el.toggleAttribute('data-asr-ok', self.shown); });
+     var eta = this.col.querySelector('.as-eta__t');
+     if (eta) eta.textContent = d ? fill(t.eta_ready, { days: d.days }) : t.eta_pending;
+     // the page's own certificate card, never the small one inside the diamond pop-up
+--- theme/sections/main-product.liquid	2026-12-20 11:56:45.209473609 +0000
++++ theme_b/sections/main-product.liquid	2026-12-20 14:59:14.123303904 +0000
+@@ -191,6 +191,14 @@
+           endif
+         endfor
+       -%}
++      {%- if as_is_ring -%}
++        {%- comment -%} Rings: the price waits for as-ring.js to work out the "From" price (setting + cheapest lab diamond), so the setting-only price never flashes first; shown anyway after 4 s if the script never answers {%- endcomment -%}
++        <style>
++          #price-{{ section.id }} .price, [data-as-over-price="{{ section.id }}"] .price { transition: opacity .2s; }
++          #price-{{ section.id }}:not([data-asr-ok]) .price, [data-as-over-price="{{ section.id }}"]:not([data-asr-ok]) .price { opacity: 0; animation: as-ring-price-in 0s 4s forwards; }
++          @keyframes as-ring-price-in { to { opacity: 1; } }
++        </style>
++      {%- endif -%}
+       <div class=" product__media-wrapper{% if as_is_ring %} as-ring-media{% endif %}"{% if section.settings.auto_frame and as_is_ring == false %} data-as-frame data-as-frame-fill="{{ section.settings.auto_frame_fill }}" data-as-frame-fill-mobile="{{ section.settings.auto_frame_fill_mobile }}" data-as-frame-center-mobile="{{ section.settings.auto_frame_center_mobile }}" data-as-frame-max="{{ section.settings.auto_frame_max_zoom }}" data-as-frame-min="{{ section.settings.auto_frame_min_zoom | default: 85 }}"{% if section.settings.mobile_media_overlay %} data-as-frame-veil="{{ section.settings.auto_frame_veil }}"{% endif %}{% endif %} style="--as-m-zoom: {{ as_zoom | divided_by: 100.0 }}; --as-dv-zoom: {{ as_dzoom | divided_by: 100.0 }}; --as-m-shift: {{ section.settings.mobile_media_shift }}%; --as-mark-opacity: {{ section.settings.media_corner_marks_opacity | divided_by: 100.0 }};{% if as_is_ring %} --as-ring-photo-pad: {{ section.settings.ring_photo_padding }}%; --as-ring-media-bg: {{ section.settings.ring_media_background }};{% endif %}">
+         {%- if product.media.size > 0 -%}
+           {%- if as_is_ring -%}
+--- theme/snippets/as-ring.liquid	2026-12-20 11:56:46.720051460 +0000
++++ theme_b/snippets/as-ring.liquid	2026-12-20 14:59:14.123701375 +0000
+@@ -101,6 +101,25 @@
+     }
+   }
+ </script>
++<script>
++  // Start the two lookups the "From" price needs (currency factor, cheapest lab diamond for the selected shape)
++  // straight away, before as-ring.js has downloaded; as-ring.js picks the answers up from AsRingPre
++  (function (el) {
++    try {
++      var c = JSON.parse(el.textContent), iS = -1, P = '/apps/diamond-proxy/api';
++      c.optionNames.forEach(function (n, i) { if (String(n).toLowerCase() === 'shape') iS = i; });
++      var v = c.variants.filter(function (x) { return x.id === c.selected; })[0] || c.variants[0];
++      var shape = iS >= 0 ? v.options[iS] : null;
++      var j = function (r) { if (!r.ok) throw new Error(r.status); return r.json(); };
++      window.AsRingPre = window.AsRingPre || {};
++      AsRingPre[c.section] = {
++        shape: shape,
++        factor: c.currency ? fetch(P + '/currency-factor?currencyCode=' + encodeURIComponent(c.currency) + (c.country ? '&country=' + encodeURIComponent(c.country) : ''), { headers: { 'Content-Type': 'application/json' } }).then(j) : null,
++        lab: fetch(P + '/v2/feed', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ callFrom: 'ring_builder_sws', query: { labgrown: true, shapes: [String(shape || 'round').toUpperCase()], sizes: [{ from: Number(c.caratsMin) || 0.5, to: Number(c.caratsMax) || 5 }], color: c.colours, clarity: c.clarities, certificate_lab: c.labsLab }, offset: 0, order: { type: 'price', direction: 'ASC' }, showTarrifFreeFeeds: false }) }).then(j)
++      };
++    } catch (e) {}
++  })(document.getElementById('AsRingData-{{ section.id }}'));
++</script>
+ <div class="product__info-inner as-shape-picker as-ring-row" id="AsRingShape-{{ section.id }}" data-as-ring-shape></div>
+ <div class="as-ring-opts" id="AsRingOpts-{{ section.id }}" data-as-ring-opts></div>
+ <div class="as-ring-cta"><div class="product-form"><div class="product-form__buttons grid gap-5 grid-cols-1">

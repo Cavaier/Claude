@@ -91,27 +91,33 @@ Read this first when continuing Andersson Stone work in a new session or channel
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
 - **Return policies** were recreated (with the owner's OK) as 30 days after delivery, NEW items only, label download-and-print, free return shipping: SE `9656192821` and the 93-country policy `9657692058`. They replace the old `8393131736` / `8397598565`, which had an empty return window.
 
-## Ring price sync (built 20 Dec, runs daily)
-- **What it does:** each ring's Google price = the ring page's "From" price, which is:
-  - the setting price in that market (`/products/<handle>.js` on the storefront), plus
-  - `round(cheapest in-stock lab diamond for the shape × Shopify.currency.rate × diamond-app currency-factor × 100)` cents.
-  - This is the same arithmetic as `assets/as-ring.js`.
-  - Covers all 51 rings × 22 feeds = 65,758 items.
-  - Only changed prices are PATCHed (`productAttributes.price`) into supplemental source `10805778141`, so titles etc. stay intact.
-- **Code:** `andersson-stone/build/price-sync/`
-  - `collect.js` reads the 10 markets with Playwright.
-  - `sync.py` has safety checks: aborts if markets, variants or diamond minimums are missing, or a price is implausible.
-  - `qc_cart.js` does page and cart QC.
-  - `qc_report.py` checks within ±0.3% because of FX drift.
-  - `run_daily.sh` runs everything.
-- **Schedule:** scheduled task `trig_01Ko5u9omxeJJtBBxNPvBynC`, daily 04:17 Stockholm, fresh session with a push notification.
-  - A full first run takes about 35 minutes. Daily runs only touch prices whose FX rate or cheapest diamond moved.
-- **QC 20 Dec:**
-  - Feed = page "From" in all 10 currencies (20 random pages, PASS).
-  - Cart test, cheapest lab diamond + size 54, in all 10 currencies.
-- **Finding (not fixed, the owner's call):** the cart charges the **diamond 6–9% below the price shown on its card** (DE €146 shown → €137 charged; the setting is charged correctly). This is a diamond-app pricing setting and gives away margin on every ring.
-- **Test products created by the cart QC:** 10 "Completed Ring (Europe Size 54.00)" products, handles `completed-ring-europe-size-54-00` and `-54-1` … `-54-9`, IDs 16401559552331 … 16401561616715. The owner may delete them.
-- Each add-to-cart makes the diamond app create such a product, so don't run the cart QC daily. `run_daily.sh` uses `--no-cart`.
+## Ring prices: website "From" price, no Google sync (decided 20 Dec, option B)
+- **Owner's decision ("do B for now"):** no daily price sync. Google shows each ring's **setting price**, as the Shopify app sends it. The ring page shows the live "From" price (setting + cheapest lab diamond), read straight from the diamond selector in the visitor's own currency.
+  - Revisit once sales come in. The sync code below still works if the owner wants Google to show "From" prices later.
+- **Undone 20 Dec:**
+  - The daily scheduled task `trig_01Ko5u9omxeJJtBBxNPvBynC` was deleted.
+  - Synced prices were cleared from supplemental source `10805778141` (`build/price-sync/clear_prices.py`, all 65,758 ring items). Titles and other attributes stay.
+- **Theme fix for the price flash** (test copy, **not published yet**): theme `215665836363` "Ring price fix (Claude) – test", a duplicate of live `208720036171`. The changed files are kept in `build/theme-ring-price/`.
+  - Before: the page showed the setting price first and jumped to "From …" about 2 s later. It also dropped to the setting price for about 0.5 s on every shape change.
+  - `snippets/as-ring.liquid`: an inline script starts the currency-factor and cheapest-lab-diamond lookups while the page is still loading.
+  - `assets/as-ring.js`:
+    - uses those early answers;
+    - runs the factor and diamond lookups in parallel instead of one after the other;
+    - keeps the price hidden until both are known;
+    - on a shape change, keeps the previous "From" price until the new one is known;
+    - falls back to the setting price after 4 s.
+  - `sections/main-product.liquid`: CSS hides the ring price until it's ready. A pure-CSS fallback shows it after 4 s even if the script fails.
+  - **Tested 20 Dec,** live vs test in SE, DE, DK, CH, NO, GB, US, CA, AU, NZ:
+    - same final price everywhere;
+    - no setting-only price ever visible;
+    - correct price at about 2.0–2.7 s instead of 2.7–3.4 s;
+    - shape change, metal change, choosing a diamond, and the mobile price on the photo all behave as intended.
+- **Diamond price finding (not fixed, the owner's call):** in the 20 Dec cart tests the cart charged the **diamond 6–9% below the price on its card** (DE €146 shown → €137 charged). The setting is charged correctly. This is a diamond-app pricing setting.
+- **Test products from the cart QC:** 10 "Completed Ring (Europe Size 54.00)" products, handles `completed-ring-europe-size-54-00` and `-54-1` … `-54-9`, IDs 16401559552331 … 16401561616715. The owner may delete them.
+  - Each add-to-cart makes the diamond app create such a product, so run cart QC sparingly.
+- **Sync code (dormant):** `build/price-sync/` holds `collect.js`, `sync.py` (with safety checks), `qc_cart.js`, `qc_report.py`, `run_daily.sh` and `clear_prices.py`.
+  - The Google price would equal the page "From" price: setting price + `round(cheapest lab diamond × Shopify.currency.rate × diamond-app factor × 100)`.
+  - A full run takes about 35 minutes.
 
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |
