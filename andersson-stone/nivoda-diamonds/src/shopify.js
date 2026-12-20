@@ -213,3 +213,16 @@ export async function accessScopes() {
   const d = await gql(`{ currentAppInstallation { accessScopes { handle } } }`);
   return d.currentAppInstallation.accessScopes.map(s => s.handle);
 }
+
+// Shop-currency prices of a setting product's variants (the page needs them to convert the stone exactly
+// like Shopify converts cart lines). Cached 5 minutes.
+const priceCache = new Map();
+export async function settingPrices(productId) {
+  const hit = priceCache.get(productId);
+  if (hit && Date.now() - hit.at < 5 * 60 * 1000) return hit.value;
+  const d = await gql(`query($id:ID!){ product(id:$id){ variants(first:250){ nodes { legacyResourceId price } } } }`, { id: `gid://shopify/Product/${productId}` });
+  if (!d.product) return null;
+  const value = Object.fromEntries(d.product.variants.nodes.map(v => [v.legacyResourceId, Number(v.price)]));
+  priceCache.set(productId, { at: Date.now(), value });
+  return value;
+}

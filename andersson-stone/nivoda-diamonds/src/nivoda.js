@@ -45,23 +45,43 @@ async function call(query, variables) {
 
 const ITEM = `id price diamond {
   id availability image video
+  v360 { frame_count url top_index }
   delivery_time { min_business_days max_business_days }
-  certificate { lab certNumber shape carats color clarity cut polish symmetry floInt labgrown length width depth pdfUrl }
+  certificate { lab certNumber shape carats color f_color f_intensity f_overtone clarity cut polish symmetry floInt labgrown
+    length width depth depthPercentage table pdfUrl v360 { frame_count url top_index } }
 }`;
+
+// 360° frames: the same image host the Nivoda Shopify app uses (frames at <base>/<n>.webp)
+const pct = v => (v == null || v === '' || isNaN(parseFloat(v)) ? null : `${Math.round(parseFloat(v) * 10) / 10}%`);
+const FRAMES_HOST = 'https://assets-images.pixorac.com/';
+function v360(d, c) {
+  const v = d.v360 || c.v360;
+  if (!v || !v.url || !v.frame_count) return null;
+  const key = String(v.url).split('?')[0].split('/').filter(Boolean).pop();
+  if (!key) return null;
+  return { frames: v.frame_count, top: Number(v.top_index) || 0, base: FRAMES_HOST + key };
+}
 
 export function normalize(item) {
   const d = item.diamond, c = d.certificate || {};
+  const spin = v360(d, c);
+  const fancy = c.f_color ? [c.f_intensity, c.f_overtone, c.f_color].filter(Boolean).join(' ') : null;
+  const L = parseFloat(c.length), W = parseFloat(c.width);
   return {
     id: d.id,                 // Nivoda diamond id (uuid)
     offer_id: item.id,        // what create_order needs ("DIAMOND/<uuid>")
     cost_cents: item.price,   // Nivoda price to us, USD cents
     available: d.availability === 'AVAILABLE',
     lab: !!c.labgrown,
-    shape: c.shape, carat: c.carats, color: c.color, clarity: c.clarity,
+    shape: c.shape, carat: c.carats, color: fancy || c.color, clarity: c.clarity,
     cut: c.cut, polish: c.polish, symmetry: c.symmetry, fluorescence: c.floInt,
     certificate: { lab: c.lab, number: c.certNumber, pdf: c.pdfUrl },
     measurements: [c.length, c.width, c.depth].filter(Boolean).join(' x '),
-    image: d.image, video: d.video,
+    ratio: L > 0 && W > 0 ? (Math.max(L, W) / Math.min(L, W)).toFixed(2) : null,
+    table: pct(c.table), depth: pct(c.depthPercentage),
+    spin,                       // { frames, top, base } or null
+    image: spin ? `${spin.base}/${spin.top}.webp` : d.image,
+    still: d.image, video: d.video,
     delivery_days: d.delivery_time ? [d.delivery_time.min_business_days, d.delivery_time.max_business_days] : null,
   };
 }
@@ -78,15 +98,16 @@ export async function search(f = {}) {
   if (f.labs?.length) query.certificate_lab = f.labs;
   if (f.hasImage) query.has_image = true;
   if (f.hasVideo) query.has_v360 = true;
+  if (f.hasMedia) query.has_image = true;
   const order = { type: SORTS.has(f.sort) ? f.sort : 'price', direction: f.dir === 'desc' ? 'DESC' : 'ASC' };
   const limit = Math.min(Math.max(Number(f.limit) || 24, 1), 50);
   const offset = Math.max(Number(f.offset) || 0, 0);
   const [list, count] = await Promise.all([
     call(`query($q:DiamondQuery,$o:DiamondOrder,$l:Int,$off:Int){ diamonds_by_query(query:$q, order:$o, limit:$l, offset:$off){ items { ${ITEM} } } }`,
       { q: query, o: order, l: limit, off: offset }),
-    call(`query($q:DiamondQuery){ diamonds_by_query_count(query:$q) }`, { q: query }),
+    f.count === false ? null : call(`query($q:DiamondQuery){ diamonds_by_query_count(query:$q) }`, { q: query }),
   ]);
-  return { total: count.diamonds_by_query_count, items: list.diamonds_by_query.items.map(normalize) };
+  return { total: count ? count.diamonds_by_query_count : null, items: list.diamonds_by_query.items.map(normalize) };
 }
 
 export async function getDiamond(id) {

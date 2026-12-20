@@ -69,8 +69,8 @@ async function route(req, res, url) {
     const f = {
       lab: p.get('lab') !== '0', shapes: list(p.get('shape')), caratMin: num(p.get('carat_min')), caratMax: num(p.get('carat_max')),
       colors: list(p.get('color')), clarities: list(p.get('clarity')), cuts: list(p.get('cut')), labs: list(p.get('cert')),
-      hasImage: p.get('image') === '1', hasVideo: p.get('video') === '1',
-      sort: p.get('sort'), dir: p.get('dir'), limit: num(p.get('limit')), offset: num(p.get('offset')),
+      hasImage: p.get('image') === '1', hasVideo: p.get('video') === '1', hasMedia: p.get('media') === '1',
+      sort: p.get('sort'), dir: p.get('dir'), limit: num(p.get('limit')), offset: num(p.get('offset')), count: p.get('count') !== '0',
     };
     const r = await cached('s:' + JSON.stringify(f), 60_000, () => nivoda.search(f));
     const items = await Promise.all(r.items.map(publicStone));
@@ -83,6 +83,15 @@ async function route(req, res, url) {
     const s = await nivoda.getDiamond(m[1]);
     if (!s) return send(res, 404, { error: 'not found' }, h);
     return send(res, 200, await publicStone(s), h);
+  }
+
+  // GET /setting-prices/<product id> -> { currency, prices: { <variant id>: <shop-currency price> } }
+  const sp = url.pathname.match(/^\/setting-prices\/(\d+)$/);
+  if (req.method === 'GET' && sp) {
+    if (!config.shopify.configured) return send(res, 503, { error: 'shop not connected' }, h);
+    const prices = await shopify.settingPrices(sp[1]);
+    if (!prices) return send(res, 404, { error: 'not found' }, h);
+    return send(res, 200, { currency: config.shopify.shopCurrency, prices }, { ...h, 'Cache-Control': 'public, max-age=300' });
   }
 
   // POST /cart-line {diamond_id} -> { variant_id, price } to add to the Shopify cart next to the setting
