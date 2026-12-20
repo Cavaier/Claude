@@ -19,7 +19,8 @@ Read this first when continuing Andersson Stone work in a new session or channel
 | Campaign | ID | Status | Notes |
 |---|---|---|---|
 | S-SE / S-DE / S-NL / S-DK \| Non-brand (Search) | 24348441967 / 24342394688 / 24342393722 / 24342393731 | **Paused 22 Oct** | Manual CPC, exact + phrase. Budgets when paused: DE 200, SE 150, DK 100, NL 50 kr/day. |
-| SH-DE \| Earrings (Standard Shopping) | 24380363469 | Enabled, **but has no products** | Germany only, feed label `EUR_106462478667`, 150 kr/day, manual CPC. Earrings were deleted from Shopify on 23 Oct. |
+| SH-DE \| Earrings (Standard Shopping) | 24380363469 | Paused (by someone else, late Oct) | Lifetime 7 impressions, 0 clicks. Earrings were deleted 23 Oct and are back in Shopify since mid-Dec. Leave it paused. |
+| **SH-DE \| Engagement Rings** (Standard Shopping) | 24660920308 | **Paused, built 20 Dec for owner review**; planned launch about 2 Jan (Valentine's run-up) | Germany presence, feed label `EUR_106462478667`, budget `16186845104` 150 kr/day, manual CPC, shared negatives attached. Ad group `206808501590`: custom_label_0 `forlovningsring` 6 kr, `ring` 2 kr, everything else excluded. |
 | PMAX | 23460547174 | Paused | Old campaign; leave it. |
 
 - **Shared negative list:** "AS \| Shared negatives", ID 12269552252, about 245 phrase terms. Attached to all campaigns.
@@ -61,7 +62,10 @@ Read this first when continuing Andersson Stone work in a new session or channel
 4. **No reviews, launch offer or trust proof** on the site. Payment methods for Germany (PayPal, Klarna) haven't been checked.
 5. **Buy-in prices for rings** are unknown, so ring ROAS targets can't be set.
 
-## Suggested next step (pending the owner's answer)
+## Suggested next step (as of 20 Dec)
+- Owner: skip reviews for now; payments for Germany work. Launch SH-DE | Engagement Rings when the owner says go. After a week, check search terms, the CPC level and which rings get clicks.
+
+## Older next steps (Oct, superseded)
 - **If earrings are gone for good:** pause SH-DE \| Earrings and build a Germany engagement-ring Shopping campaign (the 16 rings in `engagement-rings`, about 150 kr/day, real offer IDs). Show it to the owner paused before enabling. Tidy the menu.
 - **If earrings come back:** re-import them, then fix the SH-DE price tiers using real offer IDs.
 
