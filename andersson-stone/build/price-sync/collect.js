@@ -37,7 +37,8 @@ async function open(ctx, url) {
     m.variants = await p.evaluate(async (handles) => {
       const res = {};
       for (const h of handles) {
-        let r; for (let i = 0; i < 3; i++) { r = await fetch('/products/' + h + '.js'); if (r.ok) break; await new Promise(z => setTimeout(z, 3000)); }
+        let r; for (let i = 0; i < 8; i++) { r = await fetch('/products/' + h + '.js'); if (r.ok) break; await new Promise(z => setTimeout(z, 5000 * (i + 1))); }   // 429 = storefront rate limit: back off
+        await new Promise(z => setTimeout(z, 400));
         if (!r.ok) throw new Error('product ' + h + ' ' + r.status);
         const j = await r.json();
         for (const v of j.variants) res[v.id] = { handle: h, price: v.price, available: v.available, options: v.options };
