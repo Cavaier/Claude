@@ -1,10 +1,12 @@
 import { config } from './config.js';
 // Retail price = Nivoda price (USD) × multiplier for its bracket.
 // Brackets: [upToUsd, multiplier]; first bracket whose upToUsd >= cost applies; null = no upper limit.
-// PLACEHOLDER brackets until the owner's Nivoda markup table is copied in (MARKUPS_JSON).
+// Copied from Nivoda → Markups → "By price" (USD), 20 Dec 2026. Override with MARKUPS_JSON.
 export const DEFAULT_MARKUPS = {
-  lab: [[300, 2.3], [null, 2.3]],
-  natural: [[null, 1.5]],
+  lab: [[300, 2.30], [500, 2.10], [1000, 1.90], [2000, 1.75], [3000, 1.65], [5000, 1.55],
+        [10000, 1.40], [15000, 1.28], [30000, 1.26], [100000, 1.25], [null, 1.25]],
+  natural: [[300, 2.90], [500, 2.70], [1000, 2.50], [2000, 2.35], [3000, 2.25], [5000, 2.10],
+            [10000, 1.85], [15000, 1.50], [30000, 1.35], [100000, 1.30], [null, 1.27]],
 };
 export function multiplier(costUsd, lab, markups = config.markups || DEFAULT_MARKUPS) {
   const table = markups[lab ? 'lab' : 'natural'];

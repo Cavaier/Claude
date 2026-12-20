@@ -33,3 +33,11 @@ test('webhook signature', async () => {
   assert.equal(verifyWebhook(body, undefined), false);
   assert.equal(verifyWebhook(body, 'short'), false);
 });
+
+test('owner brackets (Nivoda By price)', () => {
+  assert.equal(multiplier(250, true), 2.30);
+  assert.equal(multiplier(800, true), 1.90);
+  assert.equal(multiplier(250, false), 2.90);
+  assert.equal(multiplier(200000, false), 1.27);
+  assert.equal(retailUsd(29900, true), 688);  // $299 lab -> $688
+});
