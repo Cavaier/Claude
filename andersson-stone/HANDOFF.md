@@ -115,8 +115,12 @@ Read this first when continuing Andersson Stone work in a new session or channel
     - shape change, metal change, choosing a diamond, and the mobile price on the photo all behave as intended.
 - **Diamond price finding (not fixed, the owner's call; the owner hit it too on 20 Dec, "€10 less in the cart"):**
   - The diamond app's list (`/v2/feed` and the detail call) prices a stone at e.g. €146, but its add-to-cart step creates the diamond product at **about 6.3% less** (€137). The cart line is setting + that lower price.
-  - The shop currency is EUR and the app's currency factor for EUR is exactly 1, so it is not currency conversion. It is the same ratio in every market.
-  - Customers pay less than shown, which is lost margin. Which number is intended is a setting in the diamond app (markup / price rules), or a question for its support. The theme can't change what the app charges.
+  - **Likely cause: currency, not markup.** The diamond list returns the stone price as a **USD number**, and the page shows it as EUR (the shop currency).
+    - At add-to-cart, the app converts USD → EUR with Shopify's rates (`Currency.rates`, which the theme sends; 1 EUR = 1.06697 USD on 20 Dec).
+    - Evidence: €146 ÷ 1.06697 = €136.8 → €137 charged. The SE and DE cart tests show a ratio of 0.937 = 1/1.067.
+    - The owner's markups (lab-grown $0–300: +130% = 2.30×) apply on both paths and are not the cause.
+  - **Fix to check:** the currency of the Shopify feed in the diamond app's Setup (feed configuration). If it is USD and is set to EUR, the list and the cart should agree. Page prices would then drop to what customers are already charged.
+  - Other currencies have a further ~2% gap: the cart's "Completed Ring" is one EUR product that Shopify converts and rounds, while the page adds the market's setting price plus the converted diamond.
   - Every add-to-bag also creates **two ACTIVE products**: a "… Lab Grown Diamond" product and a "Completed Ring (Europe Size …)" product.
 - **Test products from the cart QC:** 10 "Completed Ring (Europe Size 54.00)" products, handles `completed-ring-europe-size-54-00` and `-54-1` … `-54-9`, IDs 16401559552331 … 16401561616715. The owner may delete them.
   - Each add-to-cart makes the diamond app create such a product, so run cart QC sparingly.
