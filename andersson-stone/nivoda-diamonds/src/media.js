@@ -34,11 +34,12 @@ export async function withMedia(s) {
 // Pages through the supplier until `limit` stones with working pictures are found.
 // Returns { items, next_offset, done }: next_offset is the supplier position to continue from.
 export async function searchShown(search, f) {
-  const want = f.limit || 24, start = f.offset || 0, MAX_PAGES = 4;
+  // Looks through up to MAX_SCAN stones, BATCH at a time (the supplier's maximum), to fill the list.
+  const want = f.limit || 24, start = f.offset || 0, MAX_SCAN = 600, BATCH = 50;
   const items = [];
   let off = start, done = false, total = null, dropped = 0;
-  for (let page = 0; page < MAX_PAGES && items.length < want && !done; page++) {
-    const r = await search({ ...f, offset: off, limit: want, count: page === 0 ? f.count : false });
+  for (let page = 0; off - start < MAX_SCAN && items.length < want && !done; page++) {
+    const r = await search({ ...f, offset: off, limit: BATCH, count: page === 0 ? f.count : false });
     if (page === 0) total = r.total;
     const checked = await Promise.all(r.items.map(withMedia));
     let used = 0;
@@ -48,7 +49,7 @@ export async function searchShown(search, f) {
       if (items.length >= want) break;
     }
     off += used;
-    if (r.items.length < want) done = done || used >= r.items.length;
+    if (r.items.length < BATCH && used >= r.items.length) done = true;
   }
   if (dropped) log('info', 'stones without pictures left out', { dropped, shown: items.length });
   return { total, items, next_offset: off, done };
