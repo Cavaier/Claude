@@ -107,12 +107,17 @@ Read this first when continuing Andersson Stone work in a new session or channel
     - on a shape change, keeps the previous "From" price until the new one is known;
     - falls back to the setting price after 4 s.
   - `sections/main-product.liquid`: CSS hides the ring price until it's ready. A pure-CSS fallback shows it after 4 s even if the script fails.
+  - **Add-to-bag button** (`as-ring.js` + `as-ring.css`, 20 Dec): the button used the theme's `.loading` class, which makes the text transparent and expects a spinner this button doesn't have. During the few seconds the diamond app needs to build the ring, the button was a blank black bar. It now uses its own `is-adding` state: "Adding to bag…" with animated dots, and the price is hidden while adding.
   - **Tested 20 Dec,** live vs test in SE, DE, DK, CH, NO, GB, US, CA, AU, NZ:
     - same final price everywhere;
     - no setting-only price ever visible;
     - correct price at about 2.0–2.7 s instead of 2.7–3.4 s;
     - shape change, metal change, choosing a diamond, and the mobile price on the photo all behave as intended.
-- **Diamond price finding (not fixed, the owner's call):** in the 20 Dec cart tests the cart charged the **diamond 6–9% below the price on its card** (DE €146 shown → €137 charged). The setting is charged correctly. This is a diamond-app pricing setting.
+- **Diamond price finding (not fixed, the owner's call; the owner hit it too on 20 Dec, "€10 less in the cart"):**
+  - The diamond app's list (`/v2/feed` and the detail call) prices a stone at e.g. €146, but its add-to-cart step creates the diamond product at **about 6.3% less** (€137). The cart line is setting + that lower price.
+  - The shop currency is EUR and the app's currency factor for EUR is exactly 1, so it is not currency conversion. It is the same ratio in every market.
+  - Customers pay less than shown, which is lost margin. Which number is intended is a setting in the diamond app (markup / price rules), or a question for its support. The theme can't change what the app charges.
+  - Every add-to-bag also creates **two ACTIVE products**: a "… Lab Grown Diamond" product and a "Completed Ring (Europe Size …)" product.
 - **Test products from the cart QC:** 10 "Completed Ring (Europe Size 54.00)" products, handles `completed-ring-europe-size-54-00` and `-54-1` … `-54-9`, IDs 16401559552331 … 16401561616715. The owner may delete them.
   - Each add-to-cart makes the diamond app create such a product, so run cart QC sparingly.
 - **Sync code (dormant):** `build/price-sync/` holds `collect.js`, `sync.py` (with safety checks), `qc_cart.js`, `qc_report.py`, `run_daily.sh` and `clear_prices.py`.

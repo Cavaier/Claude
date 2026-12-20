@@ -652,7 +652,7 @@
     var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
     if (!v || !d || size == null || this.busy) return;
     this.busy = true; this.err.hidden = true;
-    this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('loading');
+    this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('is-adding'); // not the theme's .loading: that hides the text and expects a spinner this button doesn't have
     this.cta.querySelector('span').textContent = t.adding + ' ';
     var region = 'Europe', ringSize = Number(size).toFixed(2);
     var setting;
@@ -698,7 +698,7 @@
       console.error('[as-ring] add to bag', e);
       self.err.textContent = t.add_error; self.err.hidden = false;
     }).then(function () {
-      self.busy = false; self.cta.removeAttribute('aria-disabled'); self.cta.classList.remove('loading'); self.renderCta();
+      self.busy = false; self.cta.removeAttribute('aria-disabled'); self.cta.classList.remove('is-adding'); self.renderCta();
     });
   };
 

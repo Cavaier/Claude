@@ -1,0 +1,199 @@
+/* Ring product page (snippets/as-ring.liquid, assets/as-ring.js). Builds on the theme's own product page parts
+   (as-shape, as-swatch, as-seg, as-cards, as-sz pop-ups, as-cert); only the ring-specific pieces are here. */
+
+/* Gallery */
+.as-ring-gallery { position: relative; background: var(--as-ring-media-bg, #f8f8f8); }
+.as-ring-gallery .rg-stage { position: relative; aspect-ratio: 1 / 1; max-width: 100%; overflow: hidden; }
+/* Variant change: the next photo waits on top, invisible, until decoded, then fades in over the current one */
+.as-ring-gallery .rg-stage.is-next { position: absolute; top: 0; left: 0; width: 100%; opacity: 0; transition: opacity .3s; background: var(--as-ring-media-bg, #f8f8f8); pointer-events: none; }
+.as-ring-gallery .rg-stage.is-next.is-in { opacity: 1; }
+.as-ring-gallery .rg-stage.is-next .rg-img { transition: none; }
+.as-ring-gallery .rg-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .35s; }
+.as-ring-gallery .rg-img.is-on { opacity: 1; }
+.as-ring-gallery .rg-img.ring { padding: var(--as-ring-photo-pad, 17%); }
+.as-ring-gallery .rg-img.ring.front { padding: calc(var(--as-ring-photo-pad, 17%) + 4%); }
+.as-ring-gallery .rg-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: none; border: 0; color: rgb(var(--color-foreground)); cursor: pointer; opacity: .6; }
+.as-ring-gallery .rg-prev { left: 8px; }
+.as-ring-gallery .rg-next { right: 8px; }
+.as-ring-gallery .rg-count { position: absolute; right: 16px; bottom: 14px; font-size: 1.2rem; opacity: .55; }
+@media screen and (max-width: 749px) {
+  .as-ring-gallery { padding-bottom: var(--as-ring-over-space, 9rem); }
+  .as-ring-gallery .rg-count { bottom: calc(var(--as-ring-over-space, 9rem) + .6rem); }
+  .as-ring-gallery .rg-arrow { top: calc(50% - var(--as-ring-over-space, 9rem) / 2); }
+}
+@media (prefers-reduced-motion: reduce) { .as-ring-gallery .rg-img, .as-ring-gallery .rg-stage.is-next { transition: none; } }
+
+/* Info column */
+.as-dot--platinum { background: linear-gradient(135deg, #eef0f1, #b9bdc0 55%, #f2f3f4); }
+product-info button.as-shape, product-info button.as-card { background: none; font: inherit; color: inherit; width: 100%; }
+product-info button.as-shape { cursor: pointer; text-align: center; }
+product-info button.as-card { text-align: left; }
+.as-ring-card .as-cards { grid-template-columns: minmax(0, 1fr); }
+.as-ring-card .as-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; }
+.as-ring-card .as-card__title { margin: 0; }
+.as-ring-card .as-card.is-on { border-color: var(--as-line-color); box-shadow: inset 0 0 0 var(--as-line-width) var(--as-line-color); }
+.as-card__price { font-size: 1.3rem; text-align: right; white-space: nowrap; }
+.as-ring-card .as-card .as-card__text { grid-column: 1 / 2; }
+.as-card__change { grid-column: 1 / -1; font-size: 1.2rem; text-decoration: underline; text-underline-offset: 3px; margin-top: .6rem; }
+.as-ring-error { margin: 1rem 0 0; font-size: 1.3rem; color: rgb(var(--color-foreground)); }
+.asr-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+/* Pop-ups */
+.asr-dia { width: min(150rem, 95vw); max-height: 94vh; }
+.asr-size { width: min(86rem, 94vw); }
+.asr-small { width: min(76rem, 94vw); }
+@media screen and (min-width: 990px) { .asr-dia .as-sz__box { padding: 4.8rem 5.6rem 0; } }
+.asr-dia .as-sz__box { padding-bottom: 0; }
+.asr-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin: 2.2rem 0 .4rem; }
+.asr-filters .as-seg { display: inline-flex; box-shadow: inset 0 0 0 var(--as-line-width) var(--as-line-color); }
+.asr-filters .as-seg__item { min-height: 40px; white-space: nowrap; }
+.asr-count { margin-left: auto; font-size: 1.2rem; opacity: .6; }
+.asr-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3.2rem 2.4rem; margin-top: 2.8rem; padding-bottom: 3.2rem; }
+.asr-empty { grid-column: 1 / -1; margin: 2rem 0 3rem; font-size: 1.3rem; opacity: .7; }
+.asr-card { position: relative; cursor: pointer; padding: 0 0 1.6rem; gap: .4rem; }
+.asr-card:hover { border-color: rgb(var(--color-foreground)); }
+.asr-card__pick { position: absolute; inset: 0; background: none; border: 0; cursor: pointer; z-index: 1; }
+.asr-card:not(.is-on) .as-szc__mark { display: none; }
+.asr-card.is-on { border-color: rgb(var(--color-foreground)); box-shadow: inset 0 0 0 var(--as-line-width, .5px) rgb(var(--color-foreground)); }
+.asr-fig { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; background: #ececec; margin-bottom: 1rem; }
+/* The diamond photo and its 360° frames exactly as supplied: square, uncropped, nothing layered on top */
+.asr-fig__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.asr-360 { position: absolute; right: .8rem; bottom: .8rem; z-index: 1; padding: .2rem .6rem; background: rgb(var(--color-background) / .82); font-size: 1rem; letter-spacing: .08em; line-height: 1.4; pointer-events: none; }
+.asr-card { touch-action: pan-y; }
+/* photos: scrolling and turning both handled in as-ring.js (bindTurn), so a sideways turn never moves the page */
+.asr-card .asr-fig, .asr-detail__fig { touch-action: none; }
+.asr-card .asr-fig { z-index: 2; cursor: pointer; }
+.asr-fig img, .asr-fig canvas { -webkit-user-drag: none; user-select: none; }
+@media (hover: hover) { .asr-card .asr-fig:has(img[data-spin]), .asr-detail__fig:has(img[data-spin]) { cursor: grab; } .asr-card .asr-fig:has(img[data-spin]):active, .asr-detail__fig:has(img[data-spin]):active { cursor: grabbing; } }
+.asr-detail__fig { cursor: ew-resize; }
+.asr-tag { position: absolute; left: 1rem; top: 1rem; padding: .3rem .8rem; background: rgb(var(--color-background) / .88); font-size: 1rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.4; }
+.asr-price { font-size: 1.4rem; margin-top: .4rem; }
+.asr-price small { font-size: 1.1rem; opacity: .6; margin-left: .3rem; }
+.asr-card .asr-ccert { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; gap: .8rem; margin: 1rem 1.2rem 0; padding-top: 1rem; border-top: var(--as-line-width, .5px) solid rgb(var(--color-foreground) / .12); width: calc(100% - 2.4rem); }
+.asr-ccert { font-size: 1.15rem; display: inline-flex; align-items: center; gap: .6rem; min-height: 16px; }
+.asr-ccert img { height: 16px; width: auto; }
+.asr-ccert__t { display: inline-flex; align-items: center; gap: .2rem; opacity: .75; font-variant-numeric: tabular-nums; }
+.asr-labtxt { font-family: var(--font-heading-family); font-size: 1.5rem; letter-spacing: .04em; line-height: 1; }
+.asr-copy { background: none; border: 0; padding: 0 .2rem; cursor: pointer; color: inherit; vertical-align: -1px; }
+.asr-links { position: relative; z-index: 2; display: flex; justify-content: center; gap: 2rem; margin-top: 1rem; }
+.asr-links .as-lab__link { font-size: 1.2rem; margin: 0; }
+.asr-more-wrap { display: flex; justify-content: center; padding: 0 0 3.2rem; }
+.asr-foot { position: sticky; bottom: 0; z-index: 5; background: rgb(var(--color-background)); border-top: var(--as-line-width, .5px) solid rgb(var(--color-foreground) / .16); display: flex; flex-wrap: wrap; gap: 1.2rem 2.4rem; align-items: center; justify-content: space-between; padding: 1.6rem 0 2.4rem; }
+.asr-foot .btn { min-width: 30rem; width: auto; }
+.asr-hint { margin: 0; font-size: 1.2rem; opacity: .6; }
+.asr-cert { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.6rem; margin: 0; padding: 1.2rem 1.6rem; }
+.asr-cert .as-cert__lab img { height: 34px; width: auto; }
+.asr-cert .asr-labtxt { font-size: 2.6rem; }
+.asr-cert .as-cert__text { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .8rem; }
+.asr-cert .asr-ccert img, .asr-cert .asr-ccert .asr-labtxt { display: none; }
+.asr-cert--foot { flex: 0 1 auto; border-color: rgb(var(--color-foreground) / .16); }
+.asr-cert__p { opacity: 1 !important; color: rgb(var(--color-foreground)); }
+.asr-choose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem; margin-top: 3.2rem; }
+.asr-type { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; text-align: left; padding: 3.2rem 3.2rem 2.8rem; background: none; border: var(--as-line-width, .5px) solid var(--as-soft-line, rgb(var(--color-foreground) / .18)); cursor: pointer; color: inherit; font: inherit; transition: border-color .2s; }
+.asr-type:focus-visible { border-color: rgb(var(--color-foreground)); box-shadow: inset 0 0 0 var(--as-line-width, .5px) rgb(var(--color-foreground)); }
+@media (hover: hover) { .asr-type:hover { border-color: rgb(var(--color-foreground)); box-shadow: inset 0 0 0 var(--as-line-width, .5px) rgb(var(--color-foreground)); } }
+.asr-type__t { font-family: var(--font-heading-family); font-size: 2.4rem; line-height: 1.25; }
+.asr-type__x { font-size: 1.3rem; line-height: 1.6; opacity: .7; max-width: 46ch; }
+.asr-type__p { font-size: 1.5rem; }
+/* Each type card ends in a clear call to action: the price, then a button-styled label (the whole card is the button) */
+.asr-choose__q { margin: 2.8rem 0 0; font-size: 1.4rem; }
+.asr-choose { margin-top: 1.6rem; }
+.asr-type__foot { margin-top: auto; padding-top: 2rem; width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; }
+.asr-type__cta { position: relative; z-index: 0; overflow: hidden; display: inline-flex; align-items: center; gap: 1rem; width: auto; min-width: 0; pointer-events: none; }
+.asr-type__arrow { transition: transform .3s; }
+@media (hover: hover) {
+  .asr-type:hover .asr-type__arrow { transform: translateX(4px); }
+  .asr-type:hover .asr-type__cta::before { transform-origin: var(--btn-transform-origin-hover); transform: var(--btn-transform-hover); opacity: var(--btn-opacity-hover); }
+  .asr-type:hover .asr-type__cta { color: rgb(var(--btn-solid-text-hover)); border-color: rgb(var(--btn-solid-border-hover)); }
+}
+.asr-choose__n { margin: 2.4rem 0 3.2rem; font-size: 1.3rem; opacity: .85; }
+.asr-choose__n .as-lab__link { font-size: 1.3rem; }
+.asr-back { margin: 2rem 0 0; display: inline-block; }
+.asr-detail { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 4.8rem; margin-top: 2.4rem; align-items: start; }
+.asr-detail__fig { margin: 0; position: sticky; top: 0; }
+.asr-detail__t { margin: .4rem 0 .6rem; }
+.asr-detail__p { font-size: 1.6rem; margin: 0 0 2rem; }
+.asr-detail__p span { display: block; font-size: 1.2rem; opacity: .6; margin-top: .2rem; }
+.asr-detail .asr-cert { margin-bottom: 2.4rem; }
+.asr-specs { width: 100%; }
+.asr-about { margin-top: 4.8rem; padding: 3.2rem 0; border-top: var(--as-line-width, .5px) solid rgb(var(--color-foreground) / .16); }
+.asr-about__t { margin: 0 0 2.4rem; }
+.asr-about__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.2rem; }
+.asr-scale__v { font-family: var(--font-heading-family); font-size: 3.2rem; line-height: 1.1; margin: .4rem 0 1.4rem; }
+.asr-scale__seg { display: flex; flex-wrap: wrap; box-shadow: inset 0 0 0 var(--as-line-width) var(--as-line-color); }
+.asr-scale__seg .as-seg__item { flex: 1 1 auto; text-align: center; padding: .9rem .6rem; font-size: 1.2rem; min-height: 0 !important; }
+.asr-scale__n { font-size: 1.3rem; line-height: 1.55; opacity: .75; margin-top: 1.4rem; }
+.asr-sizes { grid-template-columns: repeat(6, minmax(0, 1fr)); padding-bottom: 1rem; }
+.asr-sizes .as-szc__i { background: none; font: inherit; color: inherit; cursor: pointer; }
+.asr-sizes .as-szc__l { font-family: var(--font-heading-family); font-size: 2rem; }
+.asr-szhead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.2rem 2.4rem; }
+.asr-szhead .as-sz__intro { margin-bottom: 0; flex: 1 1 32rem; }
+.asr-szhead .as-lab__link { font-size: inherit; margin: 0; }
+.asr-sys .as-seg__item { min-width: 5.2rem; min-height: 40px; white-space: nowrap; }
+.asr-sizes { margin-top: 2rem; }
+.asr-guide { margin-top: 1.6rem; padding-top: 2.8rem; border-top: var(--as-line-width, .5px) solid rgb(var(--color-foreground) / .16); scroll-margin-top: 1.6rem; }
+.asr-guide__t { margin: 0 0 2rem; }
+.asr-guide.is-first { margin: 2rem 0 2.8rem; padding: 0 0 2.8rem; border-top: 0; border-bottom: var(--as-line-width, .5px) solid rgb(var(--color-foreground) / .16); }
+.asr-guide.is-first + .asr-szhead .as-sz__intro { display: none; }
+.asr-guide.is-first + .asr-szhead { justify-content: flex-end; }
+.asr-guide__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem; }
+.asr-guide__steps li { display: grid; grid-template-columns: 9.6rem minmax(0, 1fr); gap: 1.6rem; align-items: start; }
+.asr-guide__img { width: 100%; height: auto; opacity: .7; }
+.asr-guide__h { margin: 0 0 .6rem; font-size: 1.4rem; display: flex; align-items: center; gap: .8rem; }
+.asr-guide__n { display: inline-flex; align-items: center; justify-content: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; box-shadow: inset 0 0 0 var(--as-line-width, .5px) rgb(var(--color-foreground)); font-size: 1.1rem; }
+.asr-guide__x, .asr-guide__tip { margin: 0; font-size: 1.3rem; line-height: 1.6; opacity: .75; }
+.asr-guide__tip { margin-top: 2.4rem; padding-bottom: .8rem; }
+.as-ring-opts .as-metal { margin-bottom: 2.4rem; }
+@media screen and (max-width: 749px) {
+  .asr-grid { grid-template-columns: repeat(var(--asr-cols-m, 2), minmax(0, 1fr)); gap: .8rem; }
+  /* Compact phone grid (3-4 per row): photo, carat and price; grades, certificate and Details are in the bar below once tapped */
+  .asr-grid--compact { gap: .6rem; }
+  .asr-grid--compact .asr-card { padding-bottom: .9rem; gap: .2rem; }
+  .asr-grid--compact .asr-fig { margin-bottom: .6rem; }
+  .asr-grid--compact .asr-tag, .asr-grid--compact .as-szc__e, .asr-grid--compact .asr-ccert, .asr-grid--compact .asr-links, .asr-grid--compact .as-szc__mark, .asr-grid--compact .asr-price small { display: none !important; }
+  .asr-grid--compact .as-szc__l { font-size: 1.3rem; }
+  .asr-grid--compact .asr-price { font-size: 1.2rem; margin-top: 0; }
+  .asr-grid--compact .asr-360 { right: .4rem; bottom: .4rem; font-size: .9rem; padding: .1rem .4rem; }
+  .asr-count { display: none; }
+  .asr-filters { gap: .8rem; }
+  .asr-foot .btn { width: 100%; min-width: 0; }
+  .asr-cert--foot { flex: 1 1 100%; padding: 1rem 1.2rem; gap: 1.2rem; }
+  .asr-cert .as-cert__lab img { height: 26px; }
+  .asr-choose { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; margin-top: 2rem; }
+  .asr-type { padding: 2rem; }
+  .asr-type__cta { width: 100%; justify-content: center; }
+  .asr-type__t { font-size: 2rem; }
+  .asr-detail { grid-template-columns: minmax(0, 1fr); gap: 2.4rem; }
+  .asr-detail__fig { position: relative; }
+  .asr-about__grid { grid-template-columns: minmax(0, 1fr); }
+  .asr-sizes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .asr-guide__steps { grid-template-columns: minmax(0, 1fr); }
+  .asr-guide__steps li { grid-template-columns: 7.2rem minmax(0, 1fr); }
+  /* Pop-ups: full width sheets like the theme's own; the diamond chooser takes the whole screen */
+  .asr-dlg { width: 100vw; }
+  .asr-dia { height: 100dvh; max-height: 100dvh; }
+  /* Metal: karats get their own full-width row under the colours, with room to tap */
+  .as-ring-opts .as-metal__row { gap: 1.4rem; }
+  .as-ring-opts .as-metal__colours { gap: 1.4rem; flex-wrap: wrap; }
+  .as-ring-opts .as-swatch { min-height: 44px; }
+  .as-ring-opts .as-metal__row .as-seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
+  .asr-card .asr-ccert { margin: 1rem .6rem 0; width: calc(100% - 1.2rem); }
+}
+/* Framed diamond photo (as-ring.js, Diamond photo framing): the canvas replaces the plain photo once measured */
+.asr-fig__cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.asr-fig.is-framed .asr-fig__img { opacity: 0; }
+
+.asr-foot__more .as-lab__link { font-size: 1.2rem; margin: 0; }
+
+/* Ring certificate card before a diamond is chosen: the IGI and GIA logos side by side */
+.as-cert__lab--duo { display: flex; align-items: center; gap: 1.2rem; }
+.as-cert__lab--duo img { height: calc(var(--as-cert-logo-h, 34px) * .82); width: auto; }
+
+.asr-more-note { margin: 0; font-size: 1.2rem; opacity: .6; text-align: center; }
+
+/* Add to bag in progress (the diamond app builds the ring, a few seconds): label stays readable, dots show it's working */
+[data-as-ring-cta].is-adding { cursor: progress; }
+[data-as-ring-cta].is-adding .buttonPrice { display: none; }
+[data-as-ring-cta].is-adding span:first-child::after { content: '...'; display: inline-block; width: 1.2em; text-align: left; overflow: hidden; vertical-align: bottom; animation: asr-dots 1.2s steps(4, end) infinite; }
+@keyframes asr-dots { from { width: 0; } to { width: 1.2em; } }
+@media (prefers-reduced-motion: reduce) { [data-as-ring-cta].is-adding span:first-child::after { animation: none; } }

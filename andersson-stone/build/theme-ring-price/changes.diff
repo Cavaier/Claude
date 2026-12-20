@@ -1,5 +1,5 @@
 --- theme/assets/as-ring.js	2026-12-18 19:37:40.097354888 +0000
-+++ theme_b/assets/as-ring.js	2026-12-20 14:59:47.034997929 +0000
++++ theme_b/assets/as-ring.js	2026-12-20 15:09:48.424530505 +0000
 @@ -49,6 +49,9 @@
      this.factor = this.rate;
      this.sys = this.sysHome = SYS_BY_COUNTRY[cfg.country] || 'eu';
@@ -74,6 +74,37 @@
      var eta = this.col.querySelector('.as-eta__t');
      if (eta) eta.textContent = d ? fill(t.eta_ready, { days: d.days }) : t.eta_pending;
      // the page's own certificate card, never the small one inside the diamond pop-up
+@@ -633,7 +652,7 @@
+     var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
+     if (!v || !d || size == null || this.busy) return;
+     this.busy = true; this.err.hidden = true;
+-    this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('loading');
++    this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('is-adding'); // not the theme's .loading: that hides the text and expects a spinner this button doesn't have
+     this.cta.querySelector('span').textContent = t.adding + ' ';
+     var region = 'Europe', ringSize = Number(size).toFixed(2);
+     var setting;
+@@ -679,7 +698,7 @@
+       console.error('[as-ring] add to bag', e);
+       self.err.textContent = t.add_error; self.err.hidden = false;
+     }).then(function () {
+-      self.busy = false; self.cta.removeAttribute('aria-disabled'); self.cta.classList.remove('loading'); self.renderCta();
++      self.busy = false; self.cta.removeAttribute('aria-disabled'); self.cta.classList.remove('is-adding'); self.renderCta();
+     });
+   };
+ 
+--- theme/assets/as-ring.css	2026-12-18 19:37:40.097282648 +0000
++++ theme_b/assets/as-ring.css	2026-12-20 15:10:45.549048069 +0000
+@@ -190,3 +190,10 @@
+ .as-cert__lab--duo img { height: calc(var(--as-cert-logo-h, 34px) * .82); width: auto; }
+ 
+ .asr-more-note { margin: 0; font-size: 1.2rem; opacity: .6; text-align: center; }
++
++/* Add to bag in progress (the diamond app builds the ring, a few seconds): label stays readable, dots show it's working */
++[data-as-ring-cta].is-adding { cursor: progress; }
++[data-as-ring-cta].is-adding .buttonPrice { display: none; }
++[data-as-ring-cta].is-adding span:first-child::after { content: '...'; display: inline-block; width: 1.2em; text-align: left; overflow: hidden; vertical-align: bottom; animation: asr-dots 1.2s steps(4, end) infinite; }
++@keyframes asr-dots { from { width: 0; } to { width: 1.2em; } }
++@media (prefers-reduced-motion: reduce) { [data-as-ring-cta].is-adding span:first-child::after { animation: none; } }
 --- theme/sections/main-product.liquid	2026-12-20 11:56:45.209473609 +0000
 +++ theme_b/sections/main-product.liquid	2026-12-20 14:59:14.123303904 +0000
 @@ -191,6 +191,14 @@
