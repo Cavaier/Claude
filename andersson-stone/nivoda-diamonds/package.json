@@ -1,0 +1,13 @@
+{
+  "name": "andersson-stone-nivoda-diamonds",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Andersson Stone: loose diamonds from the Nivoda API (search, cart line, auto-order on paid Shopify orders)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
