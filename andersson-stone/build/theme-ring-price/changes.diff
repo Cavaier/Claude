@@ -1,26 +1,28 @@
 --- theme/assets/as-ring.js	2026-12-18 19:37:40.097354888 +0000
-+++ theme_b/assets/as-ring.js	2026-12-20 15:24:53.730114472 +0000
-@@ -49,6 +49,10 @@
++++ theme_b/assets/as-ring.js	2026-12-20 15:43:11.834722561 +0000
+@@ -49,6 +49,11 @@
      this.factor = this.rate;
      this.sys = this.sysHome = SYS_BY_COUNTRY[cfg.country] || 'eu';
      this.feeds = {}; this.details = {}; this.mins = {};
 +    // "From" price readiness: the page shows no price until the factor and the cheapest lab diamond are known (4 s at most)
 +    this.minDone = {}; this.waitOver = {}; this.shown = false; this.factorDone = !cfg.currency;
++    this.inBag = {}; // diamond ids already in the bag (one physical stone can only be bought once)
 +    this.base = {}; this.baseP = {}; this.M = null; this.same = false; this.noExact = false; // see ringCents
 +    this.pre = (window.AsRingPre || {})[cfg.section] || null; // lookups the snippet already started
      var iShape = -1, iMetal = -1;
      cfg.optionNames.forEach(function (n, i) { var k = String(n).toLowerCase(); if (k === 'shape') iShape = i; if (k === 'metal') iMetal = i; });
      this.iShape = iShape; this.iMetal = iMetal;
-@@ -64,7 +68,7 @@
+@@ -64,7 +69,8 @@
      this.buildDialogs();
      this.bind();
      this.render();
 -    this.loadFactor().then(function () { self.loadMins(); });
-+    this.loadFactor(); this.loadMins(); // in parallel: the diamond list comes in the shop currency, the factor only converts it
++    this.loadFactor(); this.loadMins(); this.refreshBag();
++    if (typeof subscribe === 'function' && window.PUB_SUB_EVENTS) subscribe(PUB_SUB_EVENTS.cartUpdate, function () { self.refreshBag(); }); // in parallel: the diamond list comes in the shop currency, the factor only converts it
    }
  
    Ring.prototype.sysName = function (sys) { sys = sys || this.sys; return sys === 'dia' ? 'Ø mm' : sys === 'it' ? (this.cfg.country === 'ES' ? 'ES' : 'IT') : sys.toUpperCase(); };
-@@ -94,19 +98,71 @@
+@@ -94,19 +100,71 @@
      return this.cfg.variants.filter(function (v) { return v.options[iM] === mv && (iS < 0 || v.options[iS] === st.shape); })[0] || null;
    };
    Ring.prototype.money = function (amount, inShopCurrency) {
@@ -97,7 +99,7 @@
    };
  
    // ---------- Diamond feed ----------
-@@ -134,7 +190,11 @@
+@@ -134,7 +192,11 @@
      var cache = this.feeds[key] || (this.feeds[key] = { items: [], offset: 0, done: false, p: null });
      if (cache.p) return cache.p;
      if (cache.items.length && !more) return Promise.resolve(cache);
@@ -110,7 +112,7 @@
        .then(function (list) {
          list = Array.isArray(list) ? list : [];
          list.map(self.parse.bind(self)).forEach(function (d) { if (d.img && !cache.items.some(function (x) { return x.id === d.id; })) cache.items.push(d); });
-@@ -150,7 +210,8 @@
+@@ -150,7 +212,8 @@
        if (self.mins[key] != null) return;
        self.mins[key] = 0;
        var saved = self.st.ct; self.st.ct = 'all';
@@ -120,7 +122,7 @@
        self.st.ct = saved;
      });
    };
-@@ -171,7 +232,7 @@
+@@ -171,7 +234,7 @@
    };
  
    // ---------- Rendering ----------
@@ -129,7 +131,7 @@
    Ring.prototype.fit = function () { window.dispatchEvent(new Event('resize')); };
    Ring.prototype.syncUrl = function () {
      var v = this.variant(); if (!v || !window.history || !history.replaceState) return;
-@@ -270,8 +331,17 @@
+@@ -270,8 +333,17 @@
    };
    Ring.prototype.renderPrice = function () {
      var sp = this.setPrice(), d = this.st.diamond, t = this.t, mLab = this.mins['lab|' + this.st.shape];
@@ -149,16 +151,32 @@
      var eta = this.col.querySelector('.as-eta__t');
      if (eta) eta.textContent = d ? fill(t.eta_ready, { days: d.days }) : t.eta_pending;
      // the page's own certificate card, never the small one inside the diamond pop-up
-@@ -290,7 +360,7 @@
+@@ -288,9 +360,23 @@
+     }
+   };
    Ring.prototype.step = function () { return !this.st.diamond ? 'diamond' : this.st.size == null ? 'size' : 'done'; };
++  // ---------- Bag ----------
++  Ring.prototype.refreshBag = function () {
++    var self = this;
++    return getJSON((window.routes && routes.cart_url ? routes.cart_url : '/cart') + '.js').then(function (c) {
++      var m = {}; (c.items || []).forEach(function (it) { var id = it.properties && it.properties._stone_id; if (id) m[id] = true; });
++      self.inBag = m; self.renderCta(); return m;
++    }).catch(function () { return self.inBag; });
++  };
++  Ring.prototype.openBag = function () {
++    var cart = document.querySelector('cart-drawer');
++    if (cart && typeof cart.open === 'function') { if (cart.classList.contains('is-empty')) cart.classList.remove('is-empty'); cart.open(this.cta); }
++    else location.href = (window.routes && routes.cart_url) || '/cart';
++  };
    Ring.prototype.renderCta = function () {
      var s = this.step(), t = this.t, sp = this.setPrice(), d = this.st.diamond;
 -    this.cta.innerHTML = '<span>' + esc(s === 'diamond' ? t.choose_diamond : s === 'size' ? t.cta_size : t.cta_add) + ' </span>' + (s === 'done' ? '<span class="buttonPrice">— ' + this.money(sp + this.diaPrice(d)) + '</span>' : '');
++    if (s === 'done' && d && this.inBag[d.id] && !this.busy) { this.cta.innerHTML = '<span>' + esc(t.in_bag) + '</span>'; return; }
 +    this.cta.innerHTML = '<span>' + esc(s === 'diamond' ? t.choose_diamond : s === 'size' ? t.cta_size : t.cta_add) + ' </span>' + (s === 'done' ? '<span class="buttonPrice">— ' + this.money(this.ringCents(d.price)) + '</span>' : '');
    };
  
    // ---------- Dialogs ----------
-@@ -327,8 +397,8 @@
+@@ -327,8 +413,8 @@
      if (row) {
        row.hidden = !(mLab && mNat);
        if (mLab && mNat) {
@@ -169,7 +187,7 @@
        }
      }
      this.dXp.showModal();
-@@ -452,7 +522,7 @@
+@@ -452,7 +538,7 @@
        if (!v) return '';
        return '<div class="asr-scale"><p class="sub-heading as-sz__eyebrow">' + esc(k) + '</p><p class="asr-scale__v">' + esc(v) + '</p><div class="as-seg asr-scale__seg" aria-hidden="true">' + items.map(function (i) { return '<span class="as-seg__item' + (i === v ? ' is-on' : '') + '">' + esc(i) + '</span>'; }).join('') + '</div><p class="asr-scale__n">' + esc(note) + '</p></div>';
      };
@@ -178,7 +196,7 @@
      return '<button type="button" class="as-lab__link asr-back" data-act="back">← ' + esc(t.back) + '</button>' +
        '<div class="asr-detail"><div class="asr-detail__fig asr-fig">' + this.figure(d, true) + '<span class="asr-tag">' + esc(d.nat ? t.natural : t.lab_grown) + '</span></div>' +
        '<div class="asr-detail__info"><p class="sub-heading as-sz__eyebrow">' + esc(d.nat ? t.detail_nat : t.detail_lab) + '</p><h3 class="h4 asr-detail__t">' + esc(num(d.ct.toFixed(2))) + ' ct ' + esc(shp) + '</h3>' +
-@@ -474,7 +544,7 @@
+@@ -474,7 +560,7 @@
      el.innerHTML = '<div class="as-cert asr-cert asr-cert--foot"><div class="as-cert__lab as-cert__lab--logo">' + this.labMark(p) + '</div><div><span class="as-cert__title">' + esc(num(p.ct.toFixed(2))) + ' ct ' + esc(shp) + ' · ' + esc(this.grades(p)) + '</span>' +
        '<span class="as-cert__text">' + this.certLine(p) + '<a class="asr-link" data-certlink="' + esc(p.id) + '" href="' + esc(p.certUrl || '#') + '" target="_blank" rel="noopener noreferrer"' + (p.certUrl ? '' : ' hidden') + '>' + esc(t.view_certificate) + '</a></span>' +
        '<span class="as-cert__text asr-foot__more"><button type="button" class="as-lab__link" data-view="' + esc(p.id) + '">' + esc(t.details) + '</button></span>' +
@@ -187,16 +205,37 @@
        '<button type="button" class="product-form__submit btn btn-primary" data-act="confirm"><span>' + esc(t.select_diamond) + '</span> <span class="buttonPrice">— ' + this.money(p.price, true) + '</span></button>';
      this.loadCert(p);
    };
-@@ -633,7 +703,7 @@
+@@ -632,8 +718,11 @@
+   Ring.prototype.add = function () {
      var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
      if (!v || !d || size == null || this.busy) return;
++    // The chosen diamond is already in the bag: show the bag instead of building a second ring with the same stone
++    // (checked against the live cart, in case it was removed in the meantime)
++    if (this.inBag[d.id]) { this.refreshBag().then(function (m) { if (m[d.id]) self.openBag(); else self.add(); }); return; }
      this.busy = true; this.err.hidden = true;
 -    this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('loading');
 +    this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('is-adding'); // not the theme's .loading: that hides the text and expects a spinner this button doesn't have
      this.cta.querySelector('span').textContent = t.adding + ' ';
      var region = 'Europe', ringSize = Number(size).toFixed(2);
      var setting;
-@@ -679,7 +749,7 @@
+@@ -658,7 +747,7 @@
+       return postJSON(PROXY + '/ring', { setting: s, stone: stoneOut });
+     }).then(function (ring) {
+       if (!ring || !ring.ringVariantId) throw new Error('ring');
+-      var props = { '_Ring Size Region': region, '_Ring Size': ringSize, '_detail_page_url': location.pathname + location.search, '_as_item': String(v.id) };
++      var props = { '_Ring Size Region': region, '_Ring Size': ringSize, '_detail_page_url': location.pathname + location.search, '_as_item': String(v.id), '_stone_id': String(d.id) };
+       props[t.prop_region] = region; props[t.prop_size] = ringSize; props[t.prop_setting] = setting.title; props[t.prop_variant] = setting.variant; props[t.prop_diamond] = d.title;
+       var cart = document.querySelector('cart-drawer') || document.querySelector('cart-notification');
+       var body = { items: [{ id: ring.ringVariantId, quantity: 1, properties: props }] };
+@@ -672,6 +761,7 @@
+         if (it && it.final_line_price != null) { ev.value = it.final_line_price / 100; ev.currency = self.cfg.currency; }
+         AsMeta.custom('RingAddToCart', ev);
+       }
++      self.inBag[d.id] = true;
+       if (typeof publish === 'function' && window.PUB_SUB_EVENTS) publish(PUB_SUB_EVENTS.cartUpdate, { source: 'as-ring', cartData: res.j });
+       if (res.cart && res.cart.renderContents && res.j.sections) { if (res.cart.classList.contains('is-empty')) res.cart.classList.remove('is-empty'); res.cart.renderContents(res.j); }
+       else location.href = (window.routes && routes.cart_url) || '/cart';
+@@ -679,7 +769,7 @@
        console.error('[as-ring] add to bag', e);
        self.err.textContent = t.add_error; self.err.hidden = false;
      }).then(function () {
@@ -236,7 +275,7 @@
          {%- if product.media.size > 0 -%}
            {%- if as_is_ring -%}
 --- theme/snippets/as-ring.liquid	2026-12-20 11:56:46.720051460 +0000
-+++ theme_b/snippets/as-ring.liquid	2026-12-20 15:24:53.731065027 +0000
++++ theme_b/snippets/as-ring.liquid	2026-12-20 15:43:11.833378061 +0000
 @@ -56,6 +56,7 @@
        "GIA": {% if asr_gia %}{{ asr_gia | image_url: width: 240 | json }}{% else %}null{% endif %}
      },
@@ -245,6 +284,15 @@
      "country": {{ localization.country.iso_code | json }},
      "locale": {{ request.locale.iso_code | json }},
      "moneyFormat": {{ shop.money_format | json }},
+@@ -82,7 +83,7 @@
+       {%- endfor -%}
+     },
+     "t": {
+-      {%- assign asr_keys = 'label,from,centre_diamond,lab_or_natural,choose_diamond,diamond_from,carat_range,ring_size,size_guide,choose_size,size_hint,size_systems,size_title,size_other,change,cta_size,cta_add,adding,add_error,dialog_intro,lab_title,lab_text,nat_title,nat_text,both_real,compare_link,all,count,diamond_only,view_certificate,details,selected,copy,certificate,certified,select_diamond,foot_prices,foot_hint,back,detail_lab,detail_nat,ring_with,ready_days,about,empty,load_more,loading,load_error,size_intro,eta_pending,eta_ready,cert_default,cert_chosen,prop_region,prop_size,prop_setting,prop_variant,prop_diamond,s_type,s_shape,s_carat,s_colour,s_clarity,s_cut,s_polish,s_symmetry,s_fluorescence,s_measurements,s_ratio,s_table,s_depth,s_certificate,s_cert_number,s_cert_report,s_ready,n_colourless,n_near,n_faint,n_fl,n_vvs,n_vs,n_si,n_cut_top,n_cut_vg,n_cut_good,n_polish_ex,n_polish_other,v_excellent,v_very_good,v_good,v_fair,v_ideal,v_none,v_faint,v_medium,v_strong,v_very_strong,dia_alt,spinning,size_pick_intro,size_how,guide_title,guide_m1_t,guide_m1_x,guide_m2_t,guide_m2_x,guide_tip,sys_label,type_prompt,see_lab,see_nat' | split: ',' -%}
++      {%- assign asr_keys = 'label,in_bag,from,centre_diamond,lab_or_natural,choose_diamond,diamond_from,carat_range,ring_size,size_guide,choose_size,size_hint,size_systems,size_title,size_other,change,cta_size,cta_add,adding,add_error,dialog_intro,lab_title,lab_text,nat_title,nat_text,both_real,compare_link,all,count,diamond_only,view_certificate,details,selected,copy,certificate,certified,select_diamond,foot_prices,foot_hint,back,detail_lab,detail_nat,ring_with,ready_days,about,empty,load_more,loading,load_error,size_intro,eta_pending,eta_ready,cert_default,cert_chosen,prop_region,prop_size,prop_setting,prop_variant,prop_diamond,s_type,s_shape,s_carat,s_colour,s_clarity,s_cut,s_polish,s_symmetry,s_fluorescence,s_measurements,s_ratio,s_table,s_depth,s_certificate,s_cert_number,s_cert_report,s_ready,n_colourless,n_near,n_faint,n_fl,n_vvs,n_vs,n_si,n_cut_top,n_cut_vg,n_cut_good,n_polish_ex,n_polish_other,v_excellent,v_very_good,v_good,v_fair,v_ideal,v_none,v_faint,v_medium,v_strong,v_very_strong,dia_alt,spinning,size_pick_intro,size_how,guide_title,guide_m1_t,guide_m1_x,guide_m2_t,guide_m2_x,guide_tip,sys_label,type_prompt,see_lab,see_nat' | split: ',' -%}
+       {%- for k in asr_keys -%}{%- assign kk = 'as.ring.' | append: k -%}{{ k | json }}: {{ kk | t | json }},{%- endfor -%}
+       "shape_label": {{ 'as.option.shape' | t | json }},
+       "metal_label": {{ 'as.option.metal' | t | json }},
 @@ -101,6 +102,27 @@
      }
    }
@@ -273,3 +321,83 @@
  <div class="product__info-inner as-shape-picker as-ring-row" id="AsRingShape-{{ section.id }}" data-as-ring-shape></div>
  <div class="as-ring-opts" id="AsRingOpts-{{ section.id }}" data-as-ring-opts></div>
  <div class="as-ring-cta"><div class="product-form"><div class="product-form__buttons grid gap-5 grid-cols-1">
+--- theme/locales/da.json	2026-12-20 11:56:42.191895008 +0000
++++ theme_b/locales/da.json	2026-12-20 15:43:11.831230681 +0000
+@@ -714,6 +714,7 @@
+       "change": "Skift",
+       "cta_size": "Vælg ringstørrelse",
+       "cta_add": "Læg i kurv",
++      "in_bag": "I kurven – se kurven",
+       "adding": "Lægger i kurv",
+       "add_error": "Vi kunne ikke lægge ringen i kurven. Prøv igen, eller kontakt os, så hjælper vi.",
+       "dialog_intro": "Ægte diamanter i formen [shape] på lager nu, hver især graderet og certificeret. Indfatningen laves omkring den sten, du vælger.",
+--- theme/locales/de.json	2026-12-20 11:56:42.191944599 +0000
++++ theme_b/locales/de.json	2026-12-20 15:43:11.830946487 +0000
+@@ -714,6 +714,7 @@
+       "change": "Ändern",
+       "cta_size": "Ringgröße wählen",
+       "cta_add": "In den Warenkorb",
++      "in_bag": "Im Warenkorb – ansehen",
+       "adding": "Wird hinzugefügt",
+       "add_error": "Wir konnten diesen Ring nicht in den Warenkorb legen. Bitte versuchen Sie es erneut oder kontaktieren Sie uns, wir helfen gern.",
+       "dialog_intro": "Echte Diamanten in der Form [shape], jetzt auf Lager, jeder graduiert und zertifiziert. Die Fassung wird um den Stein gefertigt, den Sie wählen.",
+--- theme/locales/en.default.json	2026-12-20 11:56:42.192049980 +0000
++++ theme_b/locales/en.default.json	2026-12-20 15:43:11.829754073 +0000
+@@ -714,6 +714,7 @@
+       "change": "Change",
+       "cta_size": "Choose your ring size",
+       "cta_add": "Add to bag",
++      "in_bag": "In your bag – view bag",
+       "adding": "Adding to bag",
+       "add_error": "We couldn't add this ring to your bag. Please try again, or contact us and we'll help.",
+       "dialog_intro": "Real [shape] diamonds in stock now, each graded and certified. The setting is made around the stone you choose.",
+--- theme/locales/es.json	2026-12-20 11:56:42.192097187 +0000
++++ theme_b/locales/es.json	2026-12-20 15:43:11.832779498 +0000
+@@ -714,6 +714,7 @@
+       "change": "Cambiar",
+       "cta_size": "Elige la talla del anillo",
+       "cta_add": "Añadir a la cesta",
++      "in_bag": "En tu cesta – ver la cesta",
+       "adding": "Añadiendo a la cesta",
+       "add_error": "No hemos podido añadir este anillo a tu cesta. Inténtalo de nuevo o contáctanos y te ayudaremos.",
+       "dialog_intro": "Diamantes reales de forma [shape] disponibles ahora, cada uno graduado y certificado. El engaste se hace en torno a la piedra que elijas.",
+--- theme/locales/fr.json	2026-12-20 11:56:42.192189693 +0000
++++ theme_b/locales/fr.json	2026-12-20 15:43:11.831565686 +0000
+@@ -714,6 +714,7 @@
+       "change": "Modifier",
+       "cta_size": "Choisir votre taille de bague",
+       "cta_add": "Ajouter au panier",
++      "in_bag": "Dans votre panier – voir le panier",
+       "adding": "Ajout au panier",
+       "add_error": "Nous n'avons pas pu ajouter cette bague à votre panier. Réessayez, ou contactez-nous et nous vous aiderons.",
+       "dialog_intro": "De vrais diamants de forme [shape] en stock, chacun gradé et certifié. La monture est réalisée autour de la pierre que vous choisissez.",
+--- theme/locales/it.json	2026-12-20 11:56:42.192445993 +0000
++++ theme_b/locales/it.json	2026-12-20 15:43:11.831830394 +0000
+@@ -714,6 +714,7 @@
+       "change": "Cambia",
+       "cta_size": "Scegli la misura",
+       "cta_add": "Aggiungi al carrello",
++      "in_bag": "Nel carrello – vedi il carrello",
+       "adding": "Aggiunta in corso",
+       "add_error": "Non siamo riusciti ad aggiungere questo anello al carrello. Riprova oppure contattaci e ti aiuteremo.",
+       "dialog_intro": "Veri diamanti di forma [shape] disponibili ora, ognuno valutato e certificato. La montatura viene realizzata intorno alla pietra che scegli.",
+--- theme/locales/nl.json	2026-12-20 11:56:42.192684412 +0000
++++ theme_b/locales/nl.json	2026-12-20 15:43:11.832086026 +0000
+@@ -714,6 +714,7 @@
+       "change": "Wijzigen",
+       "cta_size": "Kies je ringmaat",
+       "cta_add": "In winkeltas",
++      "in_bag": "In je winkeltas – bekijken",
+       "adding": "Wordt toegevoegd",
+       "add_error": "We konden deze ring niet aan je winkeltas toevoegen. Probeer het opnieuw of neem contact met ons op, dan helpen we je.",
+       "dialog_intro": "Echte diamanten in de vorm [shape], nu op voorraad, elk gegradeerd en gecertificeerd. De zetting wordt gemaakt rond de steen die je kiest.",
+--- theme/locales/sv.json	2026-12-18 19:37:40.097508192 +0000
++++ theme_b/locales/sv.json	2026-12-20 15:43:11.830286813 +0000
+@@ -714,6 +714,7 @@
+       "change": "Ändra",
+       "cta_size": "Välj ringstorlek",
+       "cta_add": "Lägg i varukorgen",
++      "in_bag": "I varukorgen – visa varukorgen",
+       "adding": "Lägger i varukorgen",
+       "add_error": "Vi kunde inte lägga ringen i varukorgen. Försök igen, eller kontakta oss så hjälper vi dig.",
+       "dialog_intro": "Riktiga diamanter i formen [shape] i lager nu, var och en graderad och certifierad. Infattningen görs runt stenen du väljer.",

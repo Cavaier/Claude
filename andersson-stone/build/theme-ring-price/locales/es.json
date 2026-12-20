@@ -1,0 +1,863 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "general": {
+    "password_page": {
+      "login_form_heading": "Entra en la tienda con la contraseña:",
+      "login_password_button": "Entrar con contraseña",
+      "login_form_password_label": "Contraseña",
+      "login_form_password_placeholder": "Tu contraseña",
+      "login_form_error": "¡Contraseña incorrecta!",
+      "login_form_submit": "Entrar",
+      "admin_link_html": "¿Eres el propietario de la tienda? <a href=\"/admin\" class=\"link underlined-link\">Inicia sesión aquí</a>",
+      "powered_by_shopify_html": "Esta tienda funcionará con {{ shopify }}"
+    },
+    "social": {
+      "alt_text": {
+        "share_on_facebook": "Compartir en Facebook",
+        "share_on_twitter": "Compartir en X",
+        "share_on_pinterest": "Guardar en Pinterest",
+        "share_on_whatsapp": "Compartir en WhatsApp"
+      },
+      "links": {
+        "twitter": "X (Twitter)",
+        "facebook": "Facebook",
+        "pinterest": "Pinterest",
+        "instagram": "Instagram",
+        "tumblr": "Tumblr",
+        "snapchat": "Snapchat",
+        "youtube": "YouTube",
+        "vimeo": "Vimeo",
+        "tiktok": "TikTok",
+        "linkedin": "LinkedIn"
+      }
+    },
+    "continue_shopping": "Seguir comprando",
+    "pagination": {
+      "label": "Paginación",
+      "page": "Página {{ number }}",
+      "next": "Página siguiente",
+      "previous": "Página anterior",
+      "load_more": "Cargar más"
+    },
+    "search": {
+      "search": "Buscar",
+      "reset": "Borrar búsqueda",
+      "trending": "Búsquedas populares",
+      "recommend": "Productos recomendados"
+    },
+    "cart": {
+      "view": "Ver cesta ({{ count }})",
+      "view_empty_cart": "Ver cesta",
+      "item_added": "Artículo añadido a tu cesta"
+    },
+    "share": {
+      "close": "Cerrar el panel de compartir",
+      "copy_to_clipboard": "Copiar enlace",
+      "share_url": "Enlace",
+      "success_message": "Copiado al portapapeles"
+    },
+    "slider": {
+      "of": "de",
+      "next_slide": "Desliza hacia la derecha",
+      "previous_slide": "Desliza hacia la izquierda",
+      "name": "Control deslizante"
+    }
+  },
+  "newsletter": {
+    "label": "Correo electrónico",
+    "success": "Gracias por suscribirte",
+    "button_label": "Suscribirme",
+    "error": "Introduce una dirección de correo electrónico válida."
+  },
+  "accessibility": {
+    "skip_to_text": "Saltar al contenido",
+    "skip_to_product_info": "Saltar a la información del producto",
+    "close": "Cerrar",
+    "unit_price_separator": "por",
+    "vendor": "Proveedor:",
+    "error": "Error",
+    "refresh_page": "Al elegir una opción, se recarga la página completa.",
+    "link_messages": {
+      "new_window": "Se abre en una nueva ventana.",
+      "external": "Abre un sitio web externo."
+    },
+    "loading": "Cargando...",
+    "total_reviews": "opiniones en total",
+    "star_reviews_info": "{{ rating_value }} de {{ rating_max }} estrellas",
+    "collapsible_content_title": "Contenido desplegable",
+    "complementary_products": "Productos complementarios",
+    "scroll_to_top": "Volver arriba",
+    "show_more": "Mostrar más",
+    "show_less": "Mostrar menos"
+  },
+  "blogs": {
+    "general": {
+      "all_pots": "Todas las entradas"
+    },
+    "article": {
+      "blog": "Blog",
+      "read_more": "Ver detalles",
+      "read_more_title": "Leer más: {{ title }}",
+      "comments": {
+        "one": "{{ count }} comentario",
+        "other": "{{ count }} comentarios"
+      },
+      "moderated": "Ten en cuenta que los comentarios deben aprobarse antes de publicarse.",
+      "comment_form_title": "Deja un comentario",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "message": "Comentario",
+      "post": "Publicar comentario",
+      "back_to_blog": "Volver al blog",
+      "share": "Comparte este artículo",
+      "success": "¡Tu comentario se ha publicado correctamente! ¡Gracias!",
+      "success_moderated": "Tu comentario se ha enviado correctamente. Lo publicaremos en breve, ya que el blog está moderado.",
+      "previous_article": "Artículo anterior",
+      "next_article": "Artículo siguiente"
+    }
+  },
+  "onboarding": {
+    "product_title": "Título de producto de ejemplo",
+    "collection_title": "Nombre de tu colección",
+    "collection_product_count": "2 productos"
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "Añadir a la cesta",
+      "pre_order": "Reservar",
+      "sibling_color": "Color: ",
+      "choose_options": "Vista rápida",
+      "quick_add": "Añadir",
+      "choose_product_options": "Elige opciones para {{ product_name }}",
+      "description": "Descripción",
+      "inventory_in_stock": "En stock",
+      "inventory_in_stock_show_count": "{{ quantity }} en stock",
+      "inventory_low_stock": "Pocas existencias",
+      "inventory_low_stock_show_count": "Pocas existencias: quedan {{ quantity }}",
+      "inventory_out_of_stock": "Agotado",
+      "inventory_out_of_stock_continue_selling": "En stock",
+      "sku": "SKU",
+      "on_sale": "Oferta",
+      "save_html": "Ahorra {{ save_amount }}",
+      "product_variants": "Variantes de producto",
+      "product_information_tab": "Pestañas de información del producto",
+      "back_in_stock": {
+        "name_product": "Nombre del producto",
+        "description": "Recibe un aviso cuando este producto vuelva a estar disponible.",
+        "variant": "Variante",
+        "text_button": "Avísame",
+        "email": "Correo electrónico"
+      },
+      "media": {
+        "gallery_viewer": "Visor de galería",
+        "load_image": "Cargar la imagen {{ index }} en la vista de galería",
+        "load_model": "Cargar el modelo 3D {{ index }} en la vista de galería",
+        "load_video": "Reproducir el vídeo {{ index }} en la vista de galería",
+        "image_available": "La imagen {{ index }} ya está disponible en la vista de galería",
+        "open_media": "Abrir el elemento multimedia {{ index }} en una ventana modal",
+        "play_model": "Abrir el visor 3D",
+        "play_video": "Reproducir vídeo"
+      },
+      "quantity": {
+        "label": "Cantidad",
+        "input_label": "Cantidad de {{ product }}",
+        "increase": "Aumentar la cantidad de {{ product }}",
+        "decrease": "Reducir la cantidad de {{ product }}",
+        "minimum_of": "Mínimo de {{ quantity }}",
+        "maximum_of": "Máximo de {{ quantity }}",
+        "multiples_of": "Múltiplos de {{ quantity }}",
+        "min_of": "Mín. {{ quantity }}",
+        "max_of": "Máx. {{ quantity }}",
+        "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> en la cesta",
+        "note": "Ver reglas de cantidad"
+      },
+      "volume_pricing": {
+        "title": "Precios por volumen",
+        "note": "Precios por volumen disponibles",
+        "minimum": "{{ quantity }}+",
+        "price_at_each": "a {{ price }}/ud.",
+        "price_range": "{{ minimum }} - {{ maximum }}"
+      },
+      "pickup_availability": {
+        "view_store_info": "Ver información de la tienda",
+        "check_other_stores": "Consultar disponibilidad en otras tiendas",
+        "pick_up_available": "Recogida disponible",
+        "pick_up_available_at_html": "Recogida disponible en <strong>{{ location_name }}</strong>",
+        "pick_up_unavailable_at_html": "Recogida no disponible actualmente en <strong>{{ location_name }}</strong>",
+        "unavailable": "No se pudo cargar la disponibilidad de recogida",
+        "refresh": "Actualizar"
+      },
+      "price": {
+        "from_price_html": "Desde {{ price }}",
+        "regular_price": "Precio habitual",
+        "sale_price": "Precio de oferta",
+        "unit_price": "Precio unitario"
+      },
+      "share": "Comparte este producto",
+      "sold_out": "Agotado",
+      "unavailable": "No disponible",
+      "vendor": "Proveedor",
+      "size_chart": "Guía de tallas",
+      "value_unavailable": "{{ option_value }} – No disponible",
+      "change_variant": "Cambiar variante",
+      "variant_sold_out_or_unavailable": "Variante agotada o no disponible",
+      "video_exit_message": "{{ title }} abre el vídeo en pantalla completa en la misma ventana.",
+      "view_full_details": "Ver todos los detalles",
+      "xr_button": "Ver en tu espacio",
+      "xr_button_label": "Ver en tu espacio, carga el artículo en una ventana de realidad aumentada",
+      "include_taxes": "Impuestos incluidos.",
+      "shipping_policy_html": "Gastos de <a href=\"{{ link }}\">envío</a> calculados al finalizar la compra.",
+      "available": {
+        "one": "{{ count }} color disponible",
+        "other": "{{ count }} colores disponibles"
+      }
+    },
+    "modal": {
+      "label": "Galería multimedia"
+    },
+    "facets": {
+      "filter_and_operator_subtitle": "Coincidir con todos",
+      "apply": "Aplicar",
+      "clear": "Borrar",
+      "clear_all": "Borrar todo",
+      "from": "Desde",
+      "filter_and_sort": "Filtrar y ordenar:",
+      "filter_by_label": "Filtros:",
+      "filter_button": "Filtros",
+      "filters_selected": {
+        "one": "{{ count }} seleccionado",
+        "other": "{{ count }} seleccionados"
+      },
+      "filter_selected_accessibility": "{{ type }} ({{ count }} filtros seleccionados)",
+      "show_more": "Mostrar más",
+      "show_less": "Mostrar menos",
+      "max_price": "El precio más alto es {{ price }}",
+      "product_count": {
+        "one": "{{ product_count }} producto",
+        "other": "{{ product_count }} productos"
+      },
+      "product_count_simple": {
+        "one": "{{ count }} producto",
+        "other": "{{ count }} productos"
+      },
+      "reset": "Restablecer",
+      "sort_button": "Ordenar",
+      "sort_by_label": "Ordenar por:",
+      "to": "Hasta",
+      "clear_filter": "Quitar filtro"
+    }
+  },
+  "templates": {
+    "404": {
+      "title": "Lo sentimos, no se ha encontrado la página",
+      "subtext": "Prueba a explorar nuestras categorías más populares o vuelve a la página de inicio"
+    },
+    "search": {
+      "no_results": "No se han encontrado resultados para “{{ terms }}”. Comprueba la ortografía o utiliza otra palabra o frase.",
+      "page": "Página",
+      "products": "Productos",
+      "results_pages_with_count": {
+        "one": "{{ count }} página",
+        "other": "{{ count }} páginas"
+      },
+      "results_suggestions_with_count": {
+        "one": "{{ count }} sugerencia",
+        "other": "{{ count }} sugerencias"
+      },
+      "results_products_with_count": {
+        "one": "{{ count }} producto",
+        "other": "{{ count }} productos"
+      },
+      "results_with_count": {
+        "one": "{{ count }} resultado",
+        "other": "{{ count }} resultados"
+      },
+      "results_with_count_and_term": {
+        "one": "{{ count }} resultado encontrado para “{{ terms }}”",
+        "other": "{{ count }} resultados encontrados para “{{ terms }}”"
+      },
+      "title": "Resultados de búsqueda",
+      "search_for": "Buscar “{{ terms }}”",
+      "suggestions": "Sugerencias",
+      "pages": "Páginas"
+    },
+    "cart": {
+      "cart": "Cesta"
+    },
+    "contact": {
+      "form": {
+        "title": "Formulario de contacto",
+        "name": "Nombre",
+        "email": "Correo electrónico",
+        "phone": "Número de teléfono",
+        "comment": "Comentario",
+        "send": "Enviar mensaje",
+        "post_success": "Gracias por ponerte en contacto con nosotros. Te responderemos lo antes posible.",
+        "error_heading": "Por favor, corrige lo siguiente:"
+      }
+    }
+  },
+  "sections": {
+    "announcements": {
+      "previous_announcement": "Anuncio anterior",
+      "next_announcement": "Anuncio siguiente",
+      "carousel": "Carrusel",
+      "announcement": "Anuncio",
+      "announcement_bar": "Barra de anuncios"
+    },
+    "header": {
+      "announcement": "Anuncio",
+      "menu": "Menú",
+      "cart_count": {
+        "one": "{{ count }} artículo",
+        "other": "{{ count }} artículos"
+      }
+    },
+    "cart": {
+      "title": "Tu cesta",
+      "caption": "Artículos de la cesta",
+      "remove_title": "Eliminar {{ title }}",
+      "estimated_total": "Total estimado",
+      "new_estimated_total": "Nuevo total estimado",
+      "note": "Nota del pedido",
+      "note_special": "Instrucciones especiales para el pedido",
+      "save_note": "Guardar",
+      "shipping": "Envío",
+      "shipping_estimate": "Calcular gastos de envío",
+      "shipping_estimate_button": "Calcular",
+      "we_accept": "Aceptamos",
+      "checkout": "Finalizar compra",
+      "empty": "Tu cesta está vacía",
+      "empty_collection": "Descubre nuestras colecciones",
+      "cart_error": "Se ha producido un error al actualizar tu cesta. Inténtalo de nuevo.",
+      "cart_quantity_error_html": "Solo puedes añadir {{ quantity }} de este artículo a tu cesta.",
+      "taxes_and_shipping_policy_at_checkout_html": "Impuestos, descuentos y <a href=\"{{ link }}\">gastos de envío</a> calculados al finalizar la compra",
+      "taxes_included_but_shipping_at_checkout": "Impuestos incluidos; gastos de envío y descuentos calculados al finalizar la compra.",
+      "taxes_included_and_shipping_policy_html": "Impuestos incluidos. <a href=\"{{ link }}\">Gastos de envío</a> y descuentos calculados al finalizar la compra.",
+      "taxes_and_shipping_at_checkout": "Impuestos, descuentos y gastos de envío calculados al finalizar la compra",
+      "view_cart": "Ver cesta",
+      "remove": "Eliminar",
+      "headings": {
+        "product": "Producto",
+        "price": "Precio",
+        "total": "Total",
+        "quantity": "Cantidad",
+        "image": "Imagen del producto"
+      },
+      "update": "Actualizar",
+      "login": {
+        "title": "¿Tienes una cuenta?",
+        "paragraph_html": "<a href=\"{{ link }}\" class=\"link underlined-link\">Inicia sesión</a> para pagar más rápido."
+      },
+      "free_shipping": {
+        "eligibility_notice": "Se aplica una oferta de envío especial a tu pedido."
+      },
+      "terms_checkbox": "Acepto las condiciones del servicio",
+      "terms_checkbox_html": "Acepto las <a href=\"{{ link }}\" target=\"_blank\" class=\"link\">condiciones del servicio</a>",
+      "terms_checkbox_notify": "Debes aceptar las condiciones del servicio para finalizar la compra",
+      "discounts": "Descuentos",
+      "discount_code": "Código de descuento",
+      "discount_code_error": "No se puede aplicar el código de descuento a tu cesta",
+      "shipping_discount_error": "Los descuentos de envío se muestran al finalizar la compra, después de añadir una dirección",
+      "discount_apply": "Aplicar",
+      "discount_applied": "Código de descuento aplicado: {{ code }}",
+      "remove_discount": "Eliminar código de descuento: {{ code }}",
+      "taxes_included_discounts_at_checkout": "Impuestos incluidos. Descuentos calculados al finalizar la compra.",
+      "taxes_discounts_at_checkout": "Impuestos y descuentos calculados al finalizar la compra."
+    },
+    "breadcrumbs": {
+      "home": "Inicio",
+      "shop": "Tienda",
+      "collection_list": "Colecciones",
+      "cart": "Cesta",
+      "search": "Buscar",
+      "account": "Cuenta"
+    },
+    "countdown": {
+      "days": "Días",
+      "hours": "Horas",
+      "minutes": "Minutos",
+      "seconds": "Segundos",
+      "days_short": "d",
+      "hours_short": "h",
+      "minutes_short": "min",
+      "seconds_short": "s"
+    },
+    "logo_list": {
+      "description_link": "Marca"
+    },
+    "footer": {
+      "payment": "Métodos de pago"
+    },
+    "featured_blog": {
+      "onboarding_author": "Autor",
+      "onboarding_title": "Título de la entrada de ejemplo",
+      "onboarding_content": "Ofrece a tus clientes un resumen de tu entrada del blog"
+    },
+    "featured_collection": {
+      "view_all": "Ver todo",
+      "view_all_label": "Ver todos los productos de la colección {{ collection_name }}"
+    },
+    "collection_list": {
+      "view_all": "Ver todo",
+      "product_count": {
+        "one": "{{ count }} producto",
+        "other": "{{ count }} productos"
+      }
+    },
+    "collection_template": {
+      "empty": "No se encontraron productos",
+      "title": "Colección",
+      "use_fewer_filters_html": "Usa menos filtros o <a class=\"{{ class }}\" href=\"{{ link }}\">elimínalos todos</a>"
+    },
+    "video": {
+      "load_video": "Cargar vídeo: {{ description }}"
+    },
+    "slideshow": {
+      "load_slide": "Cargar diapositiva",
+      "previous_slideshow": "Diapositiva anterior",
+      "next_slideshow": "Siguiente diapositiva",
+      "pause_slideshow": "Pausar la presentación",
+      "play_slideshow": "Reproducir la presentación",
+      "carousel": "Carrusel",
+      "slide": "Diapositiva"
+    },
+    "page": {
+      "title": "Título de la página"
+    },
+    "quick_order_list": {
+      "product_total": "Subtotal del producto",
+      "view_cart": "Ver cesta",
+      "each": "{{ money }}/ud.",
+      "product": "Producto",
+      "variant": "Variante",
+      "variant_total": "Total de la variante",
+      "items_added": {
+        "one": "{{ quantity }} artículo añadido",
+        "other": "{{ quantity }} artículos añadidos"
+      },
+      "items_removed": {
+        "one": "{{ quantity }} artículo eliminado",
+        "other": "{{ quantity }} artículos eliminados"
+      },
+      "product_variants": "Variantes de producto",
+      "total_items": "Artículos totales",
+      "remove_all_single_item_confirmation": "¿Quitar 1 artículo de tu cesta?",
+      "remove_all_items_confirmation": "¿Quitar los {{ quantity }} artículos de tu cesta?",
+      "remove_all": "Quitar todo",
+      "cancel": "Cancelar",
+      "min_error": "Este artículo tiene un mínimo de {{ min }}",
+      "max_error": "Este artículo tiene un máximo de {{ max }}",
+      "step_error": "Solo puedes añadir este artículo en múltiplos de {{ step }}"
+    }
+  },
+  "localization": {
+    "country_label": "País/región",
+    "language_label": "Idioma",
+    "update_language": "Actualizar idioma",
+    "update_country": "Actualizar país/región",
+    "search": "Buscar país de envío",
+    "popular_countries_regions": "Países/regiones populares",
+    "country_results_count": "{{ count }} países/regiones encontrados"
+  },
+  "customer": {
+    "account": {
+      "title": "Cuenta",
+      "details": "Detalles de la cuenta",
+      "view_addresses": "Ver direcciones",
+      "return": "Volver a la cuenta"
+    },
+    "account_fallback": "Cuenta",
+    "activate_account": {
+      "title": "Activar cuenta",
+      "subtext": "Crea tu contraseña para activar tu cuenta.",
+      "password": "Contraseña",
+      "password_confirm": "Confirmar contraseña",
+      "submit": "Activar cuenta",
+      "cancel": "Rechazar invitación"
+    },
+    "addresses": {
+      "title": "Direcciones",
+      "default": "Predeterminada",
+      "add_new": "Añadir una nueva dirección",
+      "edit_address": "Editar dirección",
+      "first_name": "Nombre",
+      "last_name": "Apellidos",
+      "company": "Empresa",
+      "address1": "Dirección 1",
+      "address2": "Dirección 2",
+      "city": "Ciudad",
+      "country": "País/región",
+      "province": "Provincia",
+      "zip": "Código postal/ZIP",
+      "phone": "Teléfono",
+      "set_default": "Establecer como dirección predeterminada",
+      "add": "Añadir dirección",
+      "update": "Actualizar dirección",
+      "cancel": "Cancelar",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "delete_confirm": "¿Seguro que quieres eliminar esta dirección?"
+    },
+    "log_in": "Iniciar sesión",
+    "log_out": "Cerrar sesión",
+    "login_page": {
+      "cancel": "Volver a iniciar sesión",
+      "create_account": "Crear cuenta",
+      "email": "Correo electrónico",
+      "forgot_password": "¿Olvidaste tu contraseña?",
+      "guest_continue": "Continuar",
+      "guest_title": "Continuar como invitado",
+      "password": "Contraseña",
+      "title": "Iniciar sesión",
+      "sign_in": "Iniciar sesión",
+      "submit": "Recuperar",
+      "alternate_provider_separator": "o"
+    },
+    "order": {
+      "title": "Pedido {{ name }}",
+      "title_page": "Pedidos",
+      "title_address": "Direcciones",
+      "date_html": "Realizado el {{ date }}",
+      "cancelled_html": "Pedido cancelado el {{ date }}",
+      "cancelled_reason": "Motivo: {{ reason }}",
+      "billing_address": "Dirección de facturación",
+      "payment_status": "Estado de pago",
+      "shipping_address": "Dirección de envío",
+      "fulfillment_status": "Estado del envío",
+      "discount": "Descuento",
+      "shipping": "Envío",
+      "tax": "Impuesto",
+      "product": "Producto",
+      "sku": "SKU",
+      "price": "Precio",
+      "quantity": "Cantidad",
+      "total": "Total",
+      "total_refunded": "Reintegrado",
+      "fulfilled_at_html": "Enviado {{ date }}",
+      "track_shipment": "Seguimiento del envío",
+      "tracking_url": "Enlace de seguimiento",
+      "tracking_company": "Transportista",
+      "tracking_number": "Número de seguimiento",
+      "subtotal": "Total parcial",
+      "total_duties": "Aranceles"
+    },
+    "orders": {
+      "title": "Historial de pedidos",
+      "order_number": "Pedido",
+      "order_number_link": "Pedido número {{ number }}",
+      "date": "Fecha",
+      "payment_status": "Estado de pago",
+      "fulfillment_status": "Estado del envío",
+      "total": "Total",
+      "none": "Aún no has realizado ningún pedido."
+    },
+    "recover_password": {
+      "title": "Restablece tu contraseña",
+      "subtext": "Te enviaremos un correo electrónico para restablecer tu contraseña",
+      "success": "Te hemos enviado un correo electrónico con un enlace para actualizar tu contraseña."
+    },
+    "register": {
+      "title": "Registrarse",
+      "first_name": "Nombre",
+      "last_name": "Apellidos",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "submit": "Crear cuenta",
+      "login": "Iniciar sesión"
+    },
+    "reset_password": {
+      "title": "Restablecer la contraseña de la cuenta",
+      "subtext": "Introduce una nueva contraseña",
+      "password": "Contraseña",
+      "password_confirm": "Confirmar contraseña",
+      "submit": "Restablecer contraseña"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "how_to_use_gift_card": "Utiliza el código de la tarjeta regalo en línea o el código QR en la tienda",
+      "title": "¡Este es el saldo de tu tarjeta regalo de {{ value }} para {{ shop }}!",
+      "subtext": "Tu tarjeta regalo",
+      "gift_card_code": "Código de la tarjeta regalo",
+      "shop_link": "Visitar la tienda online",
+      "add_to_apple_wallet": "Añadir a Apple Wallet",
+      "qr_image_alt": "Código QR: escanéalo para canjear la tarjeta regalo",
+      "copy_code": "Copiar el código de la tarjeta regalo",
+      "expiration_date": "Caduca el {{ expires_on }}",
+      "copy_code_success": "Código copiado correctamente",
+      "expired": "Caducada",
+      "print_gift_card": "Imprimir tarjeta regalo"
+    }
+  },
+  "recipient": {
+    "form": {
+      "checkbox": "Quiero enviarlo como regalo",
+      "expanded": "Formulario del destinatario de la tarjeta regalo desplegado",
+      "collapsed": "Formulario del destinatario de la tarjeta regalo plegado",
+      "email_label": "Correo electrónico del destinatario",
+      "email_label_optional_for_no_js_behavior": "Correo electrónico del destinatario (opcional)",
+      "email": "Correo electrónico",
+      "name_label": "Nombre del destinatario (opcional)",
+      "name": "Nombre",
+      "message_label": "Mensaje (opcional)",
+      "message": "Mensaje",
+      "max_characters": "Máximo {{ max_chars }} caracteres",
+      "send_on": "AAAA-MM-DD",
+      "send_on_label": "Fecha de envío (opcional)"
+    }
+  },
+  "as": {
+    "shape": {
+      "round": "Redondo",
+      "oval": "Ovalado",
+      "emerald": "Esmeralda",
+      "princess": "Princesa",
+      "pear": "Pera",
+      "cushion": "Cojín",
+      "radiant": "Radiante",
+      "marquise": "Marquesa",
+      "asscher": "Asscher",
+      "heart": "Corazón"
+    },
+    "metal": {
+      "yellow": "Amarillo",
+      "white": "Blanco",
+      "rose": "Rosa",
+      "yellow_gold": "oro amarillo",
+      "white_gold": "oro blanco",
+      "rose_gold": "oro rosa",
+      "yellow_short": "Amarillo",
+      "white_short": "Blanco",
+      "rose_short": "Rosa",
+      "platinum": "Platino"
+    },
+    "option": {
+      "metal": "Metal",
+      "length": "Longitud",
+      "diamond_type": "Tipo de diamante",
+      "size": "Tamaño",
+      "carat": "Quilates",
+      "shape": "Forma",
+      "karat": "Quilates"
+    },
+    "decimal": ",",
+    "metal_text": {
+      "yellow": "oro amarillo",
+      "white": "oro blanco",
+      "rose": "oro rosa",
+      "yellow_short": "amarillo",
+      "white_short": "blanco",
+      "rose_short": "rosa",
+      "yellow_label": "Oro amarillo",
+      "white_label": "Oro blanco",
+      "rose_label": "Oro rosa",
+      "in_karat": "en [karat]",
+      "platinum": "platino",
+      "platinum_label": "Platino"
+    },
+    "unit": {
+      "cm": "centímetros",
+      "in": "pulgadas",
+      "label": "Unidad",
+      "drawing": "Dibujo técnico"
+    },
+    "diamond": {
+      "lab_grown": "De laboratorio",
+      "natural": "Natural"
+    },
+    "sticky": {
+      "add_to_cart": "Añadir"
+    },
+    "media": {
+      "top": "vista superior",
+      "flat": "vista en plano",
+      "angled": "vista en ángulo",
+      "video": "vídeo"
+    },
+    "breadcrumbs": "Ruta de navegación",
+    "search": {
+      "popular": "Lo más popular"
+    },
+    "grade": {
+      "colour": "Color",
+      "clarity": "Pureza",
+      "cut": "Talla",
+      "growth": "Método de crecimiento",
+      "cut_excellent": "Excelente",
+      "cut_very_good": "Muy buena",
+      "cut_good": "Buena"
+    },
+    "ring": {
+      "label": "Anillo",
+      "from": "Desde [price]",
+      "centre_diamond": "Diamante central",
+      "lab_or_natural": "¿De laboratorio o natural?",
+      "choose_diamond": "Elige tu diamante",
+      "diamond_from": "De laboratorio desde [lab] · natural desde [natural]",
+      "carat_range": "[min]–[max] ct",
+      "ring_size": "Talla de anillo",
+      "size_guide": "Guía de tallas",
+      "choose_size": "Elige tu talla",
+      "size_hint": "¿Dudas? La guía explica cómo medir en casa",
+      "size_systems": "EU · US · UK",
+      "size_title": "Talla [size]",
+      "size_other": "US [us] · UK [uk]",
+      "change": "Cambiar",
+      "cta_size": "Elige la talla del anillo",
+      "cta_add": "Añadir a la cesta",
+      "in_bag": "En tu cesta – ver la cesta",
+      "adding": "Añadiendo a la cesta",
+      "add_error": "No hemos podido añadir este anillo a tu cesta. Inténtalo de nuevo o contáctanos y te ayudaremos.",
+      "dialog_intro": "Diamantes reales de forma [shape] disponibles ahora, cada uno graduado y certificado. El engaste se hace en torno a la piedra que elijas.",
+      "lab_title": "Creado con precisión moderna",
+      "lab_text": "El mismo cristal, fuego y dureza que un diamante natural, por una fracción del precio. Certificado IGI.",
+      "nat_title": "Creado por la naturaleza",
+      "nat_text": "Cada uno raro y único, extraído y tallado con el mismo estándar. Certificado GIA o IGI.",
+      "both_real": "Ambos son diamantes reales y se ven idénticos a simple vista.",
+      "compare_link": "Comparar de laboratorio y natural",
+      "all": "Todos",
+      "count": "[count] diamantes · precio de menor a mayor",
+      "diamond_only": "solo el diamante",
+      "view_certificate": "Ver certificado",
+      "details": "Detalles",
+      "selected": "Elegido",
+      "copy": "Copiar número de certificado",
+      "certificate": "Certificado del diamante [lab]",
+      "certified": "Certificado [lab]",
+      "select_diamond": "Elegir diamante",
+      "foot_prices": "Diamante [diamond] · tu anillo [ring]",
+      "foot_hint": "Toca un diamante para elegirlo, o abre sus detalles.",
+      "back": "Todos los diamantes",
+      "detail_lab": "Diamante de laboratorio",
+      "detail_nat": "Diamante natural",
+      "ring_with": "solo el diamante · anillo con este diamante [ring]",
+      "ready_days": "listo en [days] días laborables",
+      "about": "Sobre este diamante",
+      "empty": "Ahora no hay diamantes que coincidan. Prueba otra talla.",
+      "load_more": "Ver más diamantes",
+      "loading": "Cargando diamantes",
+      "load_error": "No se han podido cargar los diamantes. Inténtalo de nuevo.",
+      "size_intro": "Rodea con una tira de papel el dedo en el que llevarás el anillo y marca dónde se une. La longitud en milímetros es tu talla EU. Entre dos tallas, elige la mayor.",
+      "eta_pending": "Fecha de entrega al elegir el diamante",
+      "eta_ready": "Diamante listo en [days] días laborables",
+      "cert_default": "Para el diamante central, entregado con tu anillo",
+      "cert_chosen": "Ver certificado · el certificado se entrega con tu anillo",
+      "prop_region": "Región de la talla",
+      "prop_size": "Talla del anillo",
+      "prop_setting": "Montura",
+      "prop_variant": "Variante de montura",
+      "prop_diamond": "Diamante",
+      "s_type": "Tipo",
+      "s_shape": "Forma",
+      "s_carat": "Quilates",
+      "s_colour": "Color",
+      "s_clarity": "Pureza",
+      "s_cut": "Talla",
+      "s_polish": "Pulido",
+      "s_symmetry": "Simetría",
+      "s_fluorescence": "Fluorescencia",
+      "s_measurements": "Medidas",
+      "s_ratio": "Relación largo-ancho",
+      "s_table": "Mesa",
+      "s_depth": "Profundidad",
+      "s_certificate": "Certificado",
+      "s_cert_number": "Número de certificado",
+      "s_cert_report": "Informe del certificado",
+      "s_ready": "Listo para engastar",
+      "n_colourless": "Incoloro. Los mejores grados de color, sin tono visible.",
+      "n_near": "Casi incoloro. Sin tono a simple vista una vez engastado, sobre todo en oro blanco o platino.",
+      "n_faint": "Ligero color que puede notarse en metal blanco.",
+      "n_fl": "Puro o internamente puro. Sin inclusiones a 10 aumentos.",
+      "n_vvs": "Inclusiones muy, muy pequeñas. Difíciles de ver incluso a 10 aumentos.",
+      "n_vs": "Inclusiones muy pequeñas. Solo visibles con lupa, no a simple vista.",
+      "n_si": "Pequeñas inclusiones. Visibles con lupa y a veces a simple vista.",
+      "n_cut_top": "Refleja casi toda la luz que entra, para el máximo brillo y destello.",
+      "n_cut_vg": "Refleja la mayor parte de la luz, cerca de los mejores grados de brillo.",
+      "n_cut_good": "Refleja buena parte de la luz, con menos destello que los mejores grados.",
+      "n_polish_ex": "Facetas perfectamente lisas, la luz pasa limpia. El grado de talla solo se da a los diamantes redondos.",
+      "n_polish_other": "Facetas lisas con pequeñas marcas con lupa. El grado de talla solo se da a los diamantes redondos.",
+      "v_excellent": "Excelente",
+      "v_very_good": "Muy bueno",
+      "v_good": "Bueno",
+      "v_fair": "Regular",
+      "v_ideal": "Ideal",
+      "v_none": "Ninguna",
+      "v_faint": "Débil",
+      "v_medium": "Media",
+      "v_strong": "Fuerte",
+      "v_very_strong": "Muy fuerte",
+      "dia_alt": "Diamante de forma [shape] de [carat] ct",
+      "spinning": "girando",
+      "all_rings": "Todos los anillos",
+      "size_pick_intro": "¿No sabes tu talla? Medirla en casa lleva dos minutos.",
+      "size_how": "Cómo medir",
+      "guide_title": "Cómo encontrar tu talla",
+      "guide_m1_t": "Con un anillo que te quede bien",
+      "guide_m1_x": "Mide el diámetro interior de un anillo que lleves en el mismo dedo, de borde a borde. Elige la talla con el Ø más cercano.",
+      "guide_m2_t": "Con una tira de papel",
+      "guide_m2_x": "Rodea con ella la base del dedo, marca dónde se junta y mide la longitud en milímetros. Elige la talla con la longitud en mm más cercana.",
+      "guide_tip": "Mide al final del día, cuando los dedos están calientes. El anillo tiene que pasar por el nudillo: entre dos tallas, elige la mayor.",
+      "sys_label": "Sistema de tallas",
+      "type_prompt": "Elige primero el tipo de diamante",
+      "see_lab": "Ver diamantes de laboratorio",
+      "see_nat": "Ver diamantes naturales",
+      "cert_title": "Certificado del diamante IGI o GIA"
+    },
+    "track": {
+      "order_number": "Número de pedido",
+      "order_placeholder": "p. ej., 1001",
+      "email": "Correo electrónico",
+      "find": "Seguir mi pedido",
+      "finding": "Buscando tu pedido…",
+      "private": "Tus datos solo se usan para encontrar tu pedido.",
+      "missing": "Introduce tu número de pedido y tu correo electrónico.",
+      "not_found": "No encontramos ningún pedido con ese número y ese correo electrónico. Revisa ambos e inténtalo de nuevo.",
+      "too_many": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo.",
+      "error": "Algo ha fallado. Inténtalo de nuevo en un momento o contacta con nosotros.",
+      "order_placed": "Pedido [order] · realizado el [date]",
+      "arriving": "Entrega: [date]",
+      "expected": "Entrega prevista: [date]",
+      "delivered_on": "Entregado el [date]",
+      "cancelled": "Pedido cancelado",
+      "your_piece": "Tu joya",
+      "centre_diamond": "Diamante central",
+      "diamond": "Diamante",
+      "certificate": "Certificado",
+      "insured_value": "Valor asegurado",
+      "also_in_order": "También en este pedido",
+      "documents": "Documentos",
+      "doc_certificate": "Certificado del diamante",
+      "doc_jewellery_report": "Certificado de joyería",
+      "doc_download": "Descargar",
+      "journey": "El recorrido",
+      "now": "Ahora",
+      "delivery": "Entrega",
+      "delivering_to": "Entrega a",
+      "service": "Servicio",
+      "duties": "Aranceles e impuestos",
+      "on_delivery": "En la entrega",
+      "add_to_calendar": "Añadir al calendario",
+      "contact_team": "Contacta con nuestro equipo",
+      "contact_us": "Contacto",
+      "discreet_view": "Vista discreta",
+      "show_photo": "Mostrar foto",
+      "track_another": "Seguir otro pedido",
+      "calendar_title": "Entrega de [shop] ([order])",
+      "view": "Ver",
+      "download_pdf": "Descargar PDF",
+      "open_pdf": "Abrir PDF",
+      "verify_on": "Verificar en [site]",
+      "report_number": "Número de informe",
+      "close": "Cerrar"
+    }
+  }
+}

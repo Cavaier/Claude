@@ -51,6 +51,7 @@
     this.feeds = {}; this.details = {}; this.mins = {};
     // "From" price readiness: the page shows no price until the factor and the cheapest lab diamond are known (4 s at most)
     this.minDone = {}; this.waitOver = {}; this.shown = false; this.factorDone = !cfg.currency;
+    this.inBag = {}; // diamond ids already in the bag (one physical stone can only be bought once)
     this.base = {}; this.baseP = {}; this.M = null; this.same = false; this.noExact = false; // see ringCents
     this.pre = (window.AsRingPre || {})[cfg.section] || null; // lookups the snippet already started
     var iShape = -1, iMetal = -1;
@@ -68,7 +69,8 @@
     this.buildDialogs();
     this.bind();
     this.render();
-    this.loadFactor(); this.loadMins(); // in parallel: the diamond list comes in the shop currency, the factor only converts it
+    this.loadFactor(); this.loadMins(); this.refreshBag();
+    if (typeof subscribe === 'function' && window.PUB_SUB_EVENTS) subscribe(PUB_SUB_EVENTS.cartUpdate, function () { self.refreshBag(); }); // in parallel: the diamond list comes in the shop currency, the factor only converts it
   }
 
   Ring.prototype.sysName = function (sys) { sys = sys || this.sys; return sys === 'dia' ? 'Ø mm' : sys === 'it' ? (this.cfg.country === 'ES' ? 'ES' : 'IT') : sys.toUpperCase(); };
@@ -358,8 +360,22 @@
     }
   };
   Ring.prototype.step = function () { return !this.st.diamond ? 'diamond' : this.st.size == null ? 'size' : 'done'; };
+  // ---------- Bag ----------
+  Ring.prototype.refreshBag = function () {
+    var self = this;
+    return getJSON((window.routes && routes.cart_url ? routes.cart_url : '/cart') + '.js').then(function (c) {
+      var m = {}; (c.items || []).forEach(function (it) { var id = it.properties && it.properties._stone_id; if (id) m[id] = true; });
+      self.inBag = m; self.renderCta(); return m;
+    }).catch(function () { return self.inBag; });
+  };
+  Ring.prototype.openBag = function () {
+    var cart = document.querySelector('cart-drawer');
+    if (cart && typeof cart.open === 'function') { if (cart.classList.contains('is-empty')) cart.classList.remove('is-empty'); cart.open(this.cta); }
+    else location.href = (window.routes && routes.cart_url) || '/cart';
+  };
   Ring.prototype.renderCta = function () {
     var s = this.step(), t = this.t, sp = this.setPrice(), d = this.st.diamond;
+    if (s === 'done' && d && this.inBag[d.id] && !this.busy) { this.cta.innerHTML = '<span>' + esc(t.in_bag) + '</span>'; return; }
     this.cta.innerHTML = '<span>' + esc(s === 'diamond' ? t.choose_diamond : s === 'size' ? t.cta_size : t.cta_add) + ' </span>' + (s === 'done' ? '<span class="buttonPrice">— ' + this.money(this.ringCents(d.price)) + '</span>' : '');
   };
 
@@ -702,6 +718,9 @@
   Ring.prototype.add = function () {
     var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
     if (!v || !d || size == null || this.busy) return;
+    // The chosen diamond is already in the bag: show the bag instead of building a second ring with the same stone
+    // (checked against the live cart, in case it was removed in the meantime)
+    if (this.inBag[d.id]) { this.refreshBag().then(function (m) { if (m[d.id]) self.openBag(); else self.add(); }); return; }
     this.busy = true; this.err.hidden = true;
     this.cta.setAttribute('aria-disabled', 'true'); this.cta.classList.add('is-adding'); // not the theme's .loading: that hides the text and expects a spinner this button doesn't have
     this.cta.querySelector('span').textContent = t.adding + ' ';
@@ -728,7 +747,7 @@
       return postJSON(PROXY + '/ring', { setting: s, stone: stoneOut });
     }).then(function (ring) {
       if (!ring || !ring.ringVariantId) throw new Error('ring');
-      var props = { '_Ring Size Region': region, '_Ring Size': ringSize, '_detail_page_url': location.pathname + location.search, '_as_item': String(v.id) };
+      var props = { '_Ring Size Region': region, '_Ring Size': ringSize, '_detail_page_url': location.pathname + location.search, '_as_item': String(v.id), '_stone_id': String(d.id) };
       props[t.prop_region] = region; props[t.prop_size] = ringSize; props[t.prop_setting] = setting.title; props[t.prop_variant] = setting.variant; props[t.prop_diamond] = d.title;
       var cart = document.querySelector('cart-drawer') || document.querySelector('cart-notification');
       var body = { items: [{ id: ring.ringVariantId, quantity: 1, properties: props }] };
@@ -742,6 +761,7 @@
         if (it && it.final_line_price != null) { ev.value = it.final_line_price / 100; ev.currency = self.cfg.currency; }
         AsMeta.custom('RingAddToCart', ev);
       }
+      self.inBag[d.id] = true;
       if (typeof publish === 'function' && window.PUB_SUB_EVENTS) publish(PUB_SUB_EVENTS.cartUpdate, { source: 'as-ring', cartData: res.j });
       if (res.cart && res.cart.renderContents && res.j.sections) { if (res.cart.classList.contains('is-empty')) res.cart.classList.remove('is-empty'); res.cart.renderContents(res.j); }
       else location.href = (window.routes && routes.cart_url) || '/cart';
