@@ -53,13 +53,15 @@ async function route(req, res, url) {
   const h = cors(req);
   if (req.method === 'OPTIONS') return send(res, 204, {}, h);
 
-  if (req.method === 'GET' && (url.pathname === '/try' || url.pathname === '/')) {
+  // internal test page: admin key in the link (?key=...)
+  if (req.method === 'GET' && url.pathname === '/try' && config.adminKey && url.searchParams.get('key') === config.adminKey) {
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
     return res.end(fs.readFileSync(new URL('../public/try.html', import.meta.url)));
   }
 
   if (url.pathname === '/health') {
-    return send(res, 200, { ok: true, nivoda_env: config.nivoda.env, shopify_configured: config.shopify.configured,
+    if (!isAdmin(req) && url.searchParams.get('key') !== config.adminKey) return send(res, 200, { ok: true });
+    return send(res, 200, { ok: true, supplier_env: config.nivoda.env, shop_connected: config.shopify.configured,
       ordering_enabled: config.nivoda.orderingEnabled, destination_set: !!config.nivoda.destinationId });
   }
 

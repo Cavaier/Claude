@@ -62,6 +62,10 @@ function v360(d, c) {
   return { frames: v.frame_count, top: Number(v.top_index) || 0, base: FRAMES_HOST + key };
 }
 
+// Nothing that names the supplier may reach the storefront: their own image/PDF hosts are dropped.
+const SUPPLIER_HOST = /nivoda/i;
+const safe = u => (u && !SUPPLIER_HOST.test(u) ? u : null);
+
 export function normalize(item) {
   const d = item.diamond, c = d.certificate || {};
   const spin = v360(d, c);
@@ -75,13 +79,13 @@ export function normalize(item) {
     lab: !!c.labgrown,
     shape: c.shape, carat: c.carats, color: fancy || c.color, clarity: c.clarity,
     cut: c.cut, polish: c.polish, symmetry: c.symmetry, fluorescence: c.floInt,
-    certificate: { lab: c.lab, number: c.certNumber, pdf: c.pdfUrl },
+    certificate: { lab: c.lab, number: c.certNumber, pdf: safe(c.pdfUrl) },
     measurements: [c.length, c.width, c.depth].filter(Boolean).join(' x '),
     ratio: L > 0 && W > 0 ? (Math.max(L, W) / Math.min(L, W)).toFixed(2) : null,
     table: pct(c.table), depth: pct(c.depthPercentage),
     spin,                       // { frames, top, base } or null
-    image: spin ? `${spin.base}/${spin.top}.webp` : d.image,
-    still: d.image, video: d.video,
+    image: spin ? `${spin.base}/${spin.top}.webp` : safe(d.image),
+    still: safe(d.image), video: safe(d.video),
     delivery_days: d.delivery_time ? [d.delivery_time.min_business_days, d.delivery_time.max_business_days] : null,
   };
 }

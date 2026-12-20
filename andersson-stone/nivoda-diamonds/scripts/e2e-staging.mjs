@@ -77,7 +77,7 @@ console.log('variants', shop.variants.map(v => `${v.title} = ${v.price}`));
 const gid = 'gid://shopify/Order/555';
 shop.orders[gid] = { name: '#TEST-E2E', tags: [], status: 'PAID' };
 const payload = JSON.stringify({ name: '#TEST-E2E', admin_graphql_api_id: gid, line_items: [
-  { sku: 'RING-SETTING-1', quantity: 1 }, { sku: 'NIVODA-' + a.id, quantity: 1 } ] });
+  { sku: 'RING-SETTING-1', quantity: 1 }, { sku: 'AS-STONE-' + a.id, quantity: 1 } ] });
 const sig = crypto.createHmac('sha256', 'secret').update(payload).digest('base64');
 assert.equal((await post('/webhooks/orders-paid', payload, { 'x-shopify-hmac-sha256': 'bad' })).status, 401);
 assert.equal((await post('/webhooks/orders-paid', payload, { 'x-shopify-hmac-sha256': sig })).status, 200);
@@ -99,7 +99,7 @@ console.log('nivoda status', no.items[0].status, no.items[0].order_number, '| co
 // 5. unpaid order is ignored
 shop.orders['gid://shopify/Order/556'] = { name: '#TEST-UNPAID', tags: [], status: 'PENDING' };
 const { processPaidOrder } = await import('../src/orders.js');
-const r = await processPaidOrder('gid://shopify/Order/556', [{ sku: 'NIVODA-' + b2.id, quantity: 1 }]);
+const r = await processPaidOrder('gid://shopify/Order/556', [{ sku: 'AS-STONE-' + b2.id, quantity: 1 }]);
 assert.match(r.skipped, /not paid/);
 
 console.log('\nALL E2E CHECKS PASSED');

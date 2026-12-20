@@ -39,7 +39,8 @@ function userErrors(payload, what) {
 
 // ---------- the one hidden "Centre diamond" product ----------
 const HANDLE = 'centre-diamond';
-export const SKU_PREFIX = 'NIVODA-';
+// Neutral on purpose: SKUs show in the storefront's cart JSON, and the supplier's name must never appear there.
+export const SKU_PREFIX = 'AS-STONE-';
 let productId = null;
 
 async function onlineStorePublication() {
@@ -59,7 +60,7 @@ async function createProduct(v) {
   const d = await gql(`mutation($p:ProductCreateInput!){ productCreate(product:$p){ product { id variants(first:1){ nodes { id } } } userErrors { message } } }`, {
     p: {
       title: 'Centre diamond', handle: HANDLE, productType: 'diamond', vendor: 'Andersson Stone',
-      status: 'ACTIVE', tags: ['nivoda-api'],
+      status: 'ACTIVE', tags: ['centre-stone'],
       descriptionHtml: '<p>The centre diamond for your ring.</p>',
       productOptions: [{ name: 'Stone', values: [{ name: v.title }] }],
       metafields: [{ namespace: 'seo', key: 'hidden', type: 'number_integer', value: '1' }],
