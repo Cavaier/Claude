@@ -51,7 +51,7 @@
     this.feeds = {}; this.details = {}; this.mins = {};
     // "From" price readiness: the page shows no price until the factor and the cheapest lab diamond are known (4 s at most)
     this.minDone = {}; this.waitOver = {}; this.shown = false; this.factorDone = !cfg.currency;
-    this.inBag = {}; // diamond ids already in the bag (one physical stone can only be bought once)
+    this.inBag = {}; this.settingRaw = {}; this.metaP = null; // diamond ids already in the bag (one physical stone can only be bought once)
     this.base = {}; this.baseP = {}; this.M = null; this.same = false; this.noExact = false; // see ringCents
     this.pre = (window.AsRingPre || {})[cfg.section] || null; // lookups the snippet already started
     var iShape = -1, iMetal = -1;
@@ -150,7 +150,7 @@
       .then(function (r) {
         var b = Number(r && r.data && r.data.productVariant && r.data.productVariant.price);
         if (!(b > 0) || (r.shopCurrencyCode && r.shopCurrencyCode !== self.cfg.shopCurrency)) throw new Error('setting price');
-        self.base[v.id] = b; self.calibrate(v, b);
+        self.base[v.id] = b; self.settingRaw[v.id] = r; self.calibrate(v, b);
       })
       .catch(function () { self.base[v.id] = false; })
       .then(function () { self.renderOpts(); self.renderPrice(); self.renderCta(); });
@@ -419,7 +419,14 @@
     }
     this.dXp.showModal();
   };
+  // Add to bag needs the setting's metafields from the app: asked for once, as soon as the customer starts choosing
+  Ring.prototype.metaReq = function () {
+    var self = this;
+    return this.metaP || (this.metaP = postJSON(PROXY + '/setting-metafields', { gid: this.cfg.productGid, language: this.cfg.locale, country: this.cfg.country })
+      .catch(function (e) { self.metaP = null; throw e; }));
+  };
   Ring.prototype.openDia = function () {
+    this.metaReq().catch(function () {});
     var st = this.st, t = this.t;
     st.pending = st.diamond; st.view = null;
     if (st.diamond) st.dtype = st.diamond.nat ? 'nat' : 'lab';
@@ -715,6 +722,33 @@
     var key = (/{{\s*(\w+)\s*}}/.exec(fmt) || [])[1];
     return key ? fmt.replace('{{' + key + '}}', n).replace(/{{\s*\w+\s*}}/, n) : n;
   };
+  // The bag opens the moment Add to bag is pressed, with a "Preparing your ring" line; the diamond app then builds
+  // the ring (a few seconds) and the bag's own render replaces that line with the real one
+  Ring.prototype.showPrep = function (drawer, v, d, size) {
+    var inner = drawer && typeof drawer.open === 'function' && drawer.querySelector('.drawer__inner'), head = inner && inner.querySelector('.drawer__header');
+    if (!head) return null;
+    var old = inner.querySelector('[data-asr-prep]'); if (old) old.parentNode.removeChild(old);
+    var t = this.t, img = v.image || this.cfg.front, el = document.createElement('div');
+    el.className = 'asr-prep'; el.setAttribute('data-asr-prep', ''); el.setAttribute('role', 'status'); el.setAttribute('aria-live', 'polite');
+    el.innerHTML = (img ? '<img class="asr-prep__img" src="' + esc(img) + '" alt="" width="90" height="90">' : '') +
+      '<div class="asr-prep__body"><p class="asr-prep__title">' + esc(this.cfg.title) + '</p>' +
+      '<p class="asr-prep__meta">' + esc(this.metalLabel()) + ' · ' + esc(d.title) + ' · ' + esc(this.sizeLabel(size)) + ' (' + esc(this.sysName()) + ')</p>' +
+      '<p class="asr-prep__state"><span class="asr-prep__spin" aria-hidden="true"></span><span>' + esc(t.preparing) + '</span></p></div>' +
+      '<p class="asr-prep__price">' + this.money(this.ringCents(d.price)) + '</p>';
+    // same side spacing as the bag's own lines, so nothing shifts when the real line replaces this one
+    var form = inner.querySelector('#CartDrawer-Form'), fs = form && getComputedStyle(form);
+    if (fs) { el.style.paddingLeft = fs.paddingLeft; el.style.paddingRight = fs.paddingRight; el.style.paddingTop = fs.paddingTop; }
+    head.parentNode.insertBefore(el, head.nextSibling);
+    drawer.classList.add('asr-preparing');
+    drawer.open(this.cta);
+    return el;
+  };
+  Ring.prototype.prepFailed = function (drawer, prep) {
+    if (!prep) return;
+    prep.classList.add('is-error');
+    var st = prep.querySelector('.asr-prep__state'); if (st) st.textContent = this.t.add_error;
+    setTimeout(function () { if (prep.parentNode) prep.parentNode.removeChild(prep); if (drawer) drawer.classList.remove('asr-preparing'); }, 6000);
+  };
   Ring.prototype.add = function () {
     var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
     if (!v || !d || size == null || this.busy) return;
@@ -726,9 +760,10 @@
     this.cta.querySelector('span').textContent = t.adding + ' ';
     var region = 'Europe', ringSize = Number(size).toFixed(2);
     var setting;
+    var drawer = document.querySelector('cart-drawer'), prep = this.showPrep(drawer, v, d, size);
     Promise.all([
-      postJSON(PROXY + '/setting-metafields', { gid: this.cfg.productGid, language: this.cfg.locale, country: this.cfg.country }),
-      getJSON(PROXY + '/setting/' + v.id)
+      this.metaReq(),
+      this.settingRaw[v.id] ? Promise.resolve(this.settingRaw[v.id]) : getJSON(PROXY + '/setting/' + v.id)
     ]).then(function (r) {
       var g = r[0] && r[0].data && r[0].data.product, m = r[1] && r[1].data && r[1].data.productVariant;
       if (!g || !m) throw new Error('setting');
@@ -763,10 +798,11 @@
       }
       self.inBag[d.id] = true;
       if (typeof publish === 'function' && window.PUB_SUB_EVENTS) publish(PUB_SUB_EVENTS.cartUpdate, { source: 'as-ring', cartData: res.j });
-      if (res.cart && res.cart.renderContents && res.j.sections) { if (res.cart.classList.contains('is-empty')) res.cart.classList.remove('is-empty'); res.cart.renderContents(res.j); }
+      if (res.cart && res.cart.renderContents && res.j.sections) { if (res.cart.classList.contains('is-empty')) res.cart.classList.remove('is-empty'); res.cart.classList.remove('asr-preparing'); res.cart.renderContents(res.j); }
       else location.href = (window.routes && routes.cart_url) || '/cart';
     }).catch(function (e) {
       console.error('[as-ring] add to bag', e);
+      self.prepFailed(drawer, prep);
       self.err.textContent = t.add_error; self.err.hidden = false;
     }).then(function () {
       self.busy = false; self.cta.removeAttribute('aria-disabled'); self.cta.classList.remove('is-adding'); self.renderCta();
@@ -919,6 +955,7 @@
     ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S); ctx.drawImage(o, 0, 0);
   };
   Ring.prototype.openSize = function (guide) {
+    this.metaReq().catch(function () {});
     this.renderSizes(); this.dSize.showModal();
     // From the Size guide link the guide comes first; from the size card or button the sizes do
     var g = this.dSize.querySelector('[data-guide]'), grid = this.dSize.querySelector('[data-sizes]'), head = this.dSize.querySelector('.asr-szhead');
