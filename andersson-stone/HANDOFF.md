@@ -91,13 +91,27 @@ Read this first when continuing Andersson Stone work in a new session or channel
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
 - **Return policies** were recreated (with the owner's OK) as 30 days after delivery, NEW items only, label download-and-print, free return shipping: SE `9656192821` and the 93-country policy `9657692058`. They replace the old `8393131736` / `8397598565`, which had an empty return window.
 
-## Known open issue: ring feed price is setting-only (parked by owner on 20 Dec)
-- Ring feed prices (all countries) are the Shopify variant price, which is the **setting without the centre diamond**.
-- The PDP's "from" price is setting + the cheapest in-stock lab diamond for the shape, fetched live from `/apps/diamond-proxy/api/v2/feed` with price ASC and the product's carat, colour and clarity config, times the currency factor (`assets/as-ring.js`). Example DE, Classic Solitaire Platinum/Pear: feed €950, page "Ab €1.079".
-- **Risks:** Google price-mismatch flags, and shoppers expecting the lower ad price.
-- **Planned fix:** a daily job that sets the feed price to setting + cheapest lab diamond per product/shape/currency through the supplemental source.
-- Earrings and tennis prices are complete and match the page.
-- The owner wants to revisit this once sales start coming in.
+## Ring price sync (built 20 Dec, runs daily)
+- **What it does:** each ring's Google price = the ring page's "From" price, which is:
+  - the setting price in that market (`/products/<handle>.js` on the storefront), plus
+  - `round(cheapest in-stock lab diamond for the shape × Shopify.currency.rate × diamond-app currency-factor × 100)` cents.
+  - This is the same arithmetic as `assets/as-ring.js`.
+  - Covers all 51 rings × 22 feeds = 65,758 items.
+  - Only changed prices are PATCHed (`productAttributes.price`) into supplemental source `10805778141`, so titles etc. stay intact.
+- **Code:** `andersson-stone/build/price-sync/`
+  - `collect.js` reads the 10 markets with Playwright.
+  - `sync.py` has safety checks: aborts if markets, variants or diamond minimums are missing, or a price is implausible.
+  - `qc_cart.js` does page and cart QC.
+  - `qc_report.py` checks within ±0.3% because of FX drift.
+  - `run_daily.sh` runs everything.
+- **Schedule:** scheduled task `trig_01Ko5u9omxeJJtBBxNPvBynC`, daily 04:17 Stockholm, fresh session with a push notification.
+  - A full first run takes about 35 minutes. Daily runs only touch prices whose FX rate or cheapest diamond moved.
+- **QC 20 Dec:**
+  - Feed = page "From" in all 10 currencies (20 random pages, PASS).
+  - Cart test, cheapest lab diamond + size 54, in all 10 currencies.
+- **Finding (not fixed, the owner's call):** the cart charges the **diamond 6–9% below the price shown on its card** (DE €146 shown → €137 charged; the setting is charged correctly). This is a diamond-app pricing setting and gives away margin on every ring.
+- **Test products created by the cart QC:** 10 "Completed Ring (Europe Size 54.00)" products, handles `completed-ring-europe-size-54-00` and `-54-1` … `-54-9`, IDs 16401559552331 … 16401561616715. The owner may delete them.
+- Each add-to-cart makes the diamond app create such a product, so don't run the cart QC daily. `run_daily.sh` uses `--no-cart`.
 
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |
