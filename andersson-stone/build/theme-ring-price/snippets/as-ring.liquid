@@ -56,6 +56,7 @@
       "GIA": {% if asr_gia %}{{ asr_gia | image_url: width: 240 | json }}{% else %}null{% endif %}
     },
     "currency": {{ cart.currency.iso_code | json }},
+    "shopCurrency": {{ shop.currency | json }},
     "country": {{ localization.country.iso_code | json }},
     "locale": {{ request.locale.iso_code | json }},
     "moneyFormat": {{ shop.money_format | json }},
@@ -102,7 +103,7 @@
   }
 </script>
 <script>
-  // Start the two lookups the "From" price needs (currency factor, cheapest lab diamond for the selected shape)
+  // Start the lookups the "From" price needs (currency factor, cheapest lab diamond for the selected shape, the setting's shop-currency price)
   // straight away, before as-ring.js has downloaded; as-ring.js picks the answers up from AsRingPre
   (function (el) {
     try {
@@ -114,6 +115,8 @@
       window.AsRingPre = window.AsRingPre || {};
       AsRingPre[c.section] = {
         shape: shape,
+        vid: v.id,
+        setting: fetch(P + '/setting/' + v.id, { headers: { 'Content-Type': 'application/json' } }).then(j),
         factor: c.currency ? fetch(P + '/currency-factor?currencyCode=' + encodeURIComponent(c.currency) + (c.country ? '&country=' + encodeURIComponent(c.country) : ''), { headers: { 'Content-Type': 'application/json' } }).then(j) : null,
         lab: fetch(P + '/v2/feed', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ callFrom: 'ring_builder_sws', query: { labgrown: true, shapes: [String(shape || 'round').toUpperCase()], sizes: [{ from: Number(c.caratsMin) || 0.5, to: Number(c.caratsMax) || 5 }], color: c.colours, clarity: c.clarities, certificate_lab: c.labsLab }, offset: 0, order: { type: 'price', direction: 'ASC' }, showTarrifFreeFeeds: false }) }).then(j)
       };
