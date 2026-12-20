@@ -176,7 +176,7 @@ export function verifyWebhook(rawBody, hmacHeader) {
 
 // ---------- order state (kept on the Shopify order itself) ----------
 export async function getOrderState(orderGid) {
-  const d = await gql(`query($id:ID!){ order(id:$id){ id name tags displayFinancialStatus metafield(namespace:"nivoda", key:"orders"){ value } } }`, { id: orderGid });
+  const d = await gql(`query($id:ID!){ order(id:$id){ id name tags note displayFinancialStatus metafield(namespace:"nivoda", key:"orders"){ value } } }`, { id: orderGid });
   const o = d.order;
   return o && { ...o, placed: o.metafield ? JSON.parse(o.metafield.value) : {} };
 }
@@ -190,6 +190,13 @@ export async function saveOrderState(orderGid, placed, tags) {
     const t = await gql(`mutation($id:ID!,$t:[String!]!){ tagsAdd(id:$id, tags:$t){ userErrors { message } } }`, { id: orderGid, t: tags });
     userErrors(t.tagsAdd, 'order tags');
   }
+}
+
+// Adds lines to the order's internal note (shown on the order page in Shopify admin).
+export async function appendOrderNote(orderGid, current, lines) {
+  const note = [current || '', ...lines].filter(Boolean).join('\n');
+  const r = await gql(`mutation($i:OrderInput!){ orderUpdate(input:$i){ userErrors { message } } }`, { i: { id: orderGid, note } });
+  userErrors(r.orderUpdate, 'order note');
 }
 
 export async function removeOrderTag(orderGid, tag) {

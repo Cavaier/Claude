@@ -35,7 +35,7 @@ async function login() {
   return token.value;
 }
 
-async function call(query, variables) {
+export async function call(query, variables) {
   try { return await post(query, variables); }
   catch (e) {
     if (e.status === 401 || /auth|token/i.test(e.message)) { token.value = null; return post(query, variables); }
@@ -125,6 +125,20 @@ export async function createOrder({ offerId, orderNumber, comment }) {
   if (config.nivoda.destinationId) item.destinationId = config.nivoda.destinationId;
   const d = await call(`mutation($items:[OrderItemInput!]!){ create_order(items:$items) }`, { items: [item] });
   return d.create_order;
+}
+
+// Reserves a stone without buying it. Returns { id, until (ms) }; throws if the supplier refuses.
+export async function createHold(diamondId) {
+  const d = await call(`mutation($id:ID!){ create_hold(ProductId:$id, ProductType:Diamond){ id denied until } }`, { id: diamondId });
+  const h = d.create_hold;
+  if (!h || !h.id || h.denied) throw new Error('hold refused' + (h && h.denied ? ' (denied)' : ''));
+  const u = Number(h.until);
+  return { id: h.id, until: u > 1e12 ? u : u * 1000 };
+}
+
+export async function cancelHold(holdId) {
+  const d = await call(`mutation($id:ID!){ cancel_hold(hold_id:$id){ id } }`, { id: holdId });
+  return d.cancel_hold;
 }
 
 export async function getOrder(id) {

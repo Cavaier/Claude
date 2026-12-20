@@ -1,5 +1,5 @@
 // End-to-end check against the Nivoda STAGING system with a fake Shopify (no real shop touched).
-// Run: node scripts/e2e-staging.mjs   (places one real staging order on Nivoda's test system)
+// Run: node scripts/e2e-staging.mjs   (places one hold on the supplier's TEST system, then cancels it)
 import http from 'node:http';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -36,10 +36,11 @@ const fake = http.createServer((req, res) => {
     }
     if (q.includes('order(id')) {
       const o = shop.orders[v.id];
-      return json({ data: { order: o && { id: v.id, name: o.name, tags: o.tags, displayFinancialStatus: o.status, metafield: o.meta ? { value: o.meta } : null } } });
+      return json({ data: { order: o && { id: v.id, name: o.name, tags: o.tags, note: o.note || null, displayFinancialStatus: o.status, metafield: o.meta ? { value: o.meta } : null } } });
     }
     if (q.includes('metafieldsSet')) { shop.orders[v.m[0].ownerId].meta = v.m[0].value; return json({ data: { metafieldsSet: { userErrors: [] } } }); }
     if (q.includes('tagsAdd')) { shop.orders[v.id].tags.push(...v.t); return json({ data: { tagsAdd: { userErrors: [] } } }); }
+    if (q.includes('orderUpdate')) { shop.orders[v.i.id].note = v.i.note; return json({ data: { orderUpdate: { userErrors: [] } } }); }
     if (q.includes('tagsRemove')) { const o = shop.orders[v.id]; o.tags = o.tags.filter(t => !v.t.includes(t)); return json({ data: { tagsRemove: { userErrors: [] } } }); }
     json({ errors: [{ message: 'fake: unhandled ' + op }] });
   });
@@ -81,20 +82,38 @@ const payload = JSON.stringify({ name: '#TEST-E2E', admin_graphql_api_id: gid, l
 const sig = crypto.createHmac('sha256', 'secret').update(payload).digest('base64');
 assert.equal((await post('/webhooks/orders-paid', payload, { 'x-shopify-hmac-sha256': 'bad' })).status, 401);
 assert.equal((await post('/webhooks/orders-paid', payload, { 'x-shopify-hmac-sha256': sig })).status, 200);
-for (let i = 0; i < 40 && !shop.orders[gid].tags.includes('nivoda-ordered'); i++) await new Promise(r => setTimeout(r, 500));
+for (let i = 0; i < 40 && !shop.orders[gid].tags.includes('diamond-on-hold'); i++) await new Promise(r => setTimeout(r, 500));
 const placed = JSON.parse(shop.orders[gid].meta);
-assert.ok(placed[a.id], 'nivoda order id saved on the Shopify order');
-assert.deepEqual(shop.orders[gid].tags, ['nivoda-ordered']);
-console.log('nivoda order', placed[a.id]);
+assert.ok(placed[a.id] && placed[a.id].hold, 'hold id saved on the Shopify order');
+assert.ok(placed[a.id].until > Date.now(), 'hold end time saved');
+assert.deepEqual(shop.orders[gid].tags, ['diamond-on-hold']);
+assert.match(shop.orders[gid].note, /Diamond ON HOLD until .*Hong Kong office/);
+console.log('order note:', shop.orders[gid].note);
 await post('/webhooks/orders-paid', payload, { 'x-shopify-hmac-sha256': sig });
 await post('/webhooks/orders-paid', payload, { 'x-shopify-hmac-sha256': sig });
 await new Promise(r => setTimeout(r, 2500));
-assert.deepEqual(JSON.parse(shop.orders[gid].meta), placed, 'no second order');
+assert.deepEqual(JSON.parse(shop.orders[gid].meta), placed, 'no second hold');
+assert.equal(shop.orders[gid].note.split('ON HOLD').length, 2, 'note written once');
 
-// 4. read it back from Nivoda
-const no = await fetch(B + '/admin/nivoda-order/' + placed[a.id], { headers: { 'x-admin-key': 'k' } }).then(r => r.json());
-assert.equal(no.items[0].diamond.id, a.id);
-console.log('nivoda status', no.items[0].status, no.items[0].order_number, '| comment ok');
+// 4. clean up: cancel the test hold
+const nv = await import('../src/nivoda.js');
+await nv.cancelHold(placed[a.id].hold);
+console.log('test hold cancelled', placed[a.id].hold);
+
+// 4b. a stone from a seller that does not allow holds -> tagged diamond-buy-now
+{
+  // a stone from a seller known (20 Dec) to refuse holds on the test system; skipped if it is gone
+  const nid = (await nv.getDiamond('d587ab13-cd21-47bb-964c-db3d4132259e').catch(() => null))?.id;
+  if (nid) {
+    const g2 = 'gid://shopify/Order/557';
+    shop.orders[g2] = { name: '#TEST-NOHOLD', tags: [], status: 'PAID' };
+    const { processPaidOrder } = await import('../src/orders.js');
+    const r2 = await processPaidOrder(g2, [{ sku: 'AS-STONE-' + nid, quantity: 1 }]);
+    console.log('no-hold seller:', JSON.stringify(r2.results));
+    assert.deepEqual(shop.orders[g2].tags, ['diamond-buy-now']);
+    assert.match(shop.orders[g2].note, /NOT ON HOLD .*still available/);
+  } else console.log('no-hold seller: (no such stone found on staging, skipped)');
+}
 
 // 5. unpaid order is ignored
 shop.orders['gid://shopify/Order/556'] = { name: '#TEST-UNPAID', tags: [], status: 'PENDING' };

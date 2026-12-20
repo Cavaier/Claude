@@ -15,6 +15,9 @@ export const config = {
     destinationId: env.NIVODA_DESTINATION_ID || '',
     // Orders are only placed when this is "true".
     orderingEnabled: env.NIVODA_ORDERING_ENABLED === 'true',
+    // 'hold' (default): paid orders put the stone on hold for the owner to review and buy on the supplier portal.
+    // 'buy': paid orders buy the stone directly, delivered to destinationId (Hong Kong office).
+    orderMode: env.NIVODA_ORDER_MODE === 'buy' ? 'buy' : 'hold',
   },
   shopify: {
     shop: env.SHOPIFY_SHOP || 'tdngxf-ev.myshopify.com',
