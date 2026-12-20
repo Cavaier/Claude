@@ -145,3 +145,11 @@ Read this first when continuing Andersson Stone work in a new session or channel
 - `search-plan.md`: the original Search plan.
 - `search-keywords.csv`, `negative-keywords.txt`, `keyword-planner/`, `research-autocomplete-queries.csv`: keyword research.
 - `build/`: build scripts for the Search campaigns.
+
+## Nivoda API service (replaces the Nivoda Shopify app) – built on STAGING 20 Dec, not connected to the shop
+* Railway project **Andersson Stone** (`7b2e46ca-bba3-485d-96e6-3541d399e5c0`, renamed by owner from astone-tracking): services `andersson-stone` (tracking) and **`nivoda-diamonds`** (`5a88adc6-1faa-4bce-bd41-c8cceace73c2`), https://nivoda-diamonds-production.up.railway.app. Code: `andersson-stone/nivoda-diamonds/` (README there). Deploys on push to `claude/kind-mayer-5ozhf3`. Admin key is in the service's Railway variables (ADMIN_KEY).
+* Runs against Nivoda **staging** (public sample login). Shopify credentials NOT set yet (ask owner first), so `/cart-line` answers 503 and no webhook exists.
+* Flow: page searches `/diamonds` → on add, `/cart-line` re-checks the stone and returns a variant of the one hidden "Centre diamond" product (SKU `NIVODA-<id>`) → cart = setting + stone, no Completed Ring products → `orders/paid` webhook → Nivoda `create_order` once per stone, to `NIVODA_DESTINATION_ID` (Hong Kong office; production refuses to order without it), reference = Shopify order number. State on the order: metafield `nivoda.orders`, tag `nivoda-ordered`/`nivoda-failed`. Reconcile every 6 h, stone-variant cleanup daily (30 days, not in any order).
+* Verified: unit tests; `scripts/e2e-staging.mjs` (fake Shopify + real staging): one variant for double press, one Nivoda order for 3 webhooks, unpaid ignored. Staging test orders placed: 4ce77576-…, 44f31bf0-… (test system only).
+* Still to do: owner's markup brackets → `MARKUPS_JSON` (placeholder: lab 2.3×, natural 1.5×); Shopify creds + webhook (needs `write_orders` scope check); HK location id from production account (`/admin/locations`); theme switch on a test theme; production keys from tech@nivoda.com; then cancel the $200 app.
+
