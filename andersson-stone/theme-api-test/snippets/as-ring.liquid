@@ -1,0 +1,173 @@
+{%- comment -%}
+  Ring product page (products whose type is listed in main product > Ring product types): shape, metal,
+  centre diamond (live from our diamond service, chosen in a pop-up), ring size and the add-to-bag button.
+  Rendered in place of the shape picker; the size picker, variant picker and buy buttons are skipped for rings.
+  The bag gets the setting and the stone as two lines that share _stone_id (shown as one ring in the bag).
+  The supplier's name must never appear on the storefront, not even in page source.
+  Accepts: product, section
+{%- endcomment -%}
+{%- liquid
+  assign asr_front = product.featured_media
+  for m in product.media
+    if m.media_type == 'image'
+      assign asr_used = false
+      for v in product.variants
+        if v.featured_media.id == m.id
+          assign asr_used = true
+          break
+        endif
+      endfor
+      unless asr_used
+        assign asr_front = m
+        break
+      endunless
+    endif
+  endfor
+  assign asr_igi = section.settings.ring_igi_logo
+  assign asr_gia = section.settings.ring_gia_logo
+-%}
+{{ 'as-ring.css' | asset_url | stylesheet_tag }}
+<script src="/services/javascripts/currencies.js" defer="defer"></script>
+<script type="application/json" id="AsRingData-{{ section.id }}">
+  {
+    "section": {{ section.id | json }},
+    "productId": {{ product.id }},
+    "productGid": "gid://shopify/Product/{{ product.id }}",
+    "title": {{ product.title | json }},
+    "url": {{ product.url | json }},
+    "selected": {{ product.selected_or_first_available_variant.id }},
+    "front": {% if asr_front %}{{ asr_front.preview_image | image_url: width: 1400 | json }}{% else %}null{% endif %},
+    "frontHd": {% if asr_front %}{{ asr_front.preview_image | image_url: width: 2880 | json }}{% else %}null{% endif %},
+    "caratsMin": {{ product.metafields.nivoda.caratsMin.value | default: 0.5 | json }},
+    "caratsMax": {{ product.metafields.nivoda.caratsMax.value | default: 5 | json }},
+    "colours": {{ section.settings.ring_colours | default: 'D,E,F,G,H' | remove: ' ' | split: ',' | json }},
+    "clarities": {{ section.settings.ring_clarities | default: 'FL,IF,VVS1,VVS2,VS1,VS2' | remove: ' ' | split: ',' | json }},
+    "labsLab": {{ section.settings.ring_labs_lab | default: 'IGI' | remove: ' ' | split: ',' | json }},
+    "labsNatural": {{ section.settings.ring_labs_natural | default: 'GIA,IGI' | remove: ' ' | split: ',' | json }},
+    "sizeMin": {{ section.settings.ring_size_min | default: 46 }},
+    "sizeMax": {{ section.settings.ring_size_max | default: 62 }},
+    "spin": {{ section.settings.ring_spin | json }},
+    "certLink": {{ section.settings.ring_cert_link | json }},
+    "colsMobile": {{ section.settings.ring_cols_mobile | default: 2 }},
+    "fit": {{ section.settings.ring_diamond_fit | default: 68 }},
+    "logos": {
+      "IGI": {% if asr_igi %}{{ asr_igi | image_url: width: 240 | json }}{% else %}null{% endif %},
+      "GIA": {% if asr_gia %}{{ asr_gia | image_url: width: 240 | json }}{% else %}null{% endif %}
+    },
+    "api": "https://as-diamonds.up.railway.app",
+    "currency": {{ cart.currency.iso_code | json }},
+    "shopCurrency": {{ shop.currency | json }},
+    "country": {{ localization.country.iso_code | json }},
+    "locale": {{ request.locale.iso_code | json }},
+    "moneyFormat": {{ shop.money_format | json }},
+    "moneyFormatCur": {{ shop.money_with_currency_format | json }},
+    "variants": [
+      {%- for v in product.variants -%}
+        {
+          "id": {{ v.id }},
+          "title": {{ v.title | json }},
+          "price": {{ v.price }},
+          "available": {{ v.available | json }},
+          "options": {{ v.options | json }},
+          "image": {% if v.featured_media %}{{ v.featured_media.preview_image | image_url: width: 1400 | json }}{% else %}null{% endif %},
+          "imageHd": {% if v.featured_media %}{{ v.featured_media.preview_image | image_url: width: 2880 | json }}{% else %}null{% endif %}
+        }{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ],
+    "optionNames": {{ product.options | json }},
+    "icons": {
+      {%- assign asr_shapes = 'round,oval,emerald,princess,pear,cushion,radiant,marquise,asscher,heart' | split: ',' -%}
+      {%- for s in asr_shapes -%}
+        {%- capture asr_icon -%}{% render 'as-shape-icon', shape: s %}{%- endcapture -%}
+        {{ s | json }}: {{ asr_icon | strip_newlines | json }}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    },
+    "t": {
+      {%- assign asr_keys = 'label,in_bag,preparing,sold_out,from,centre_diamond,lab_or_natural,choose_diamond,diamond_from,carat_range,ring_size,size_guide,choose_size,size_hint,size_systems,size_title,size_other,change,cta_size,cta_add,adding,add_error,dialog_intro,lab_title,lab_text,nat_title,nat_text,both_real,compare_link,all,count,diamond_only,view_certificate,details,selected,copy,certificate,certified,select_diamond,foot_prices,foot_hint,back,detail_lab,detail_nat,ring_with,ready_days,about,empty,load_more,loading,load_error,size_intro,eta_pending,eta_ready,cert_default,cert_chosen,prop_region,prop_size,prop_setting,prop_variant,prop_diamond,s_type,s_shape,s_carat,s_colour,s_clarity,s_cut,s_polish,s_symmetry,s_fluorescence,s_measurements,s_ratio,s_table,s_depth,s_certificate,s_cert_number,s_cert_report,s_ready,n_colourless,n_near,n_faint,n_fl,n_vvs,n_vs,n_si,n_cut_top,n_cut_vg,n_cut_good,n_polish_ex,n_polish_other,v_excellent,v_very_good,v_good,v_fair,v_ideal,v_none,v_faint,v_medium,v_strong,v_very_strong,dia_alt,spinning,size_pick_intro,size_how,guide_title,guide_m1_t,guide_m1_x,guide_m2_t,guide_m2_x,guide_tip,sys_label,type_prompt,see_lab,see_nat' | split: ',' -%}
+      {%- for k in asr_keys -%}{%- assign kk = 'as.ring.' | append: k -%}{{ k | json }}: {{ kk | t | json }},{%- endfor -%}
+      "shape_label": {{ 'as.option.shape' | t | json }},
+      "metal_label": {{ 'as.option.metal' | t | json }},
+      "lab_grown": {{ 'as.diamond.lab_grown' | t | json }},
+      "natural": {{ 'as.diamond.natural' | t | json }},
+      "white_gold": {{ 'as.metal.white_gold' | t | json }},
+      "yellow_gold": {{ 'as.metal.yellow_gold' | t | json }},
+      "rose_gold": {{ 'as.metal.rose_gold' | t | json }},
+      "white": {{ 'as.metal.white' | t | json }},
+      "yellow": {{ 'as.metal.yellow' | t | json }},
+      "rose": {{ 'as.metal.rose' | t | json }},
+      "platinum": {{ 'as.metal.platinum' | t | json }},
+      "close": {{ 'accessibility.close' | t | json }},
+      "previous": {{ 'general.slider.previous_slide' | t | json }},
+      "next": {{ 'general.slider.next_slide' | t | json }}
+    }
+  }
+</script>
+<script>
+  // Start the lookups the "From" price needs (cheapest lab diamond for the selected shape, the setting's shop-currency
+  // prices) straight away, before as-ring.js has downloaded; as-ring.js picks the answers up from AsRingPre
+  (function (el) {
+    try {
+      var c = JSON.parse(el.textContent), iS = -1, A = c.api;
+      c.optionNames.forEach(function (n, i) { if (String(n).toLowerCase() === 'shape') iS = i; });
+      var v = c.variants.filter(function (x) { return x.id === c.selected; })[0] || c.variants[0];
+      var shape = iS >= 0 ? v.options[iS] : null;
+      var j = function (r) { if (!r.ok) throw new Error(r.status); return r.json(); };
+      // same query string as Ring.prototype.query in as-ring.js (lab, all carats, first page)
+      var q = { lab: 1, shape: String(shape || 'round').toUpperCase(), carat_min: Number(c.caratsMin) || 0.5, carat_max: Number(c.caratsMax) || 5, color: (c.colours || []).join(','), clarity: (c.clarities || []).join(','), cert: (c.labsLab || []).join(','), video: 1, sort: 'price', dir: 'asc', limit: 20, count: 0 };
+      var qs = Object.keys(q).filter(function (k) { return q[k] !== ''; }).map(function (k) { return k + '=' + encodeURIComponent(q[k]); }).join('&');
+      window.AsRingPre = window.AsRingPre || {};
+      AsRingPre[c.section] = {
+        shape: shape,
+        vid: v.id,
+        setting: fetch(A + '/setting-prices/' + c.productId).then(j),
+        lab: fetch(A + '/diamonds?' + qs + '&offset=0').then(j)
+      };
+    } catch (e) {}
+  })(document.getElementById('AsRingData-{{ section.id }}'));
+</script>
+<div class="product__info-inner as-shape-picker as-ring-row" id="AsRingShape-{{ section.id }}" data-as-ring-shape></div>
+<div class="as-ring-opts" id="AsRingOpts-{{ section.id }}" data-as-ring-opts></div>
+<div class="as-ring-cta"><div class="product-form"><div class="product-form__buttons grid gap-5 grid-cols-1">
+  <button type="button" class="product-form__submit btn button--full-width btn btn-primary" id="AsRingCta-{{ section.id }}" data-as-ring-cta><span>{{ 'as.ring.choose_diamond' | t }}</span></button>
+  <p class="as-ring-error" role="alert" hidden></p>
+</div></div></div>
+<div class="as-ring-dialogs" id="AsRingDialogs-{{ section.id }}" data-as-ring-dialogs></div>
+{%- comment -%}
+  Lab-grown or natural pop-up: heading, intro and column titles from the variant picker's comparison,
+  rows from main product > Rings > Lab-grown or natural comparison (or the variant picker's rows when empty).
+{%- endcomment -%}
+{%- liquid
+  assign asr_cmp = blank
+  for b in section.blocks
+    if b.settings.compare_title != blank and b.settings.card_1_title != blank
+      assign asr_cmp = b
+      break
+    endif
+  endfor
+  assign asr_rows = section.settings.ring_compare_rows | default: asr_cmp.settings.compare_rows
+-%}
+{%- if asr_cmp != blank -%}
+  <template data-as-ring-xp>
+    {%- if asr_cmp.settings.compare_eyebrow != blank -%}<p class="sub-heading as-sz__eyebrow">{{ asr_cmp.settings.compare_eyebrow }}</p>{%- endif -%}
+    <h2 class="as-sz__title h4" id="AsRingXpT-{{ section.id }}">{{ asr_cmp.settings.compare_title }}</h2>
+    {%- if asr_cmp.settings.compare_intro != blank -%}<p class="as-sz__intro">{{ asr_cmp.settings.compare_intro }}</p>{%- endif -%}
+    <div class="as-sz__table-wrap">
+      <table class="as-sz__table as-cmp__table">
+        <thead><tr><td></td><th scope="col">{{ asr_cmp.settings.card_1_title }}</th><th scope="col">{{ asr_cmp.settings.card_2_title }}</th></tr></thead>
+        <tbody>
+          {%- assign asr_lines = asr_rows | newline_to_br | split: '<br />' -%}
+          {%- for asr_line in asr_lines -%}
+            {%- assign asr_cells = asr_line | strip_newlines | split: '|' -%}
+            {%- if asr_cells.size > 1 -%}
+              <tr><th scope="row">{{ asr_cells[0] | strip }}</th><td>{{ asr_cells[1] | strip }}</td><td>{{ asr_cells[2] | strip }}</td></tr>
+            {%- endif -%}
+          {%- endfor -%}
+          {%- if asr_cmp.settings.compare_show_price and asr_cmp.settings.compare_price_label != blank -%}
+            <tr data-xp-price hidden><th scope="row">{{ asr_cmp.settings.compare_price_label }}</th><td data-xp-lab></td><td data-xp-nat></td></tr>
+          {%- endif -%}
+        </tbody>
+      </table>
+    </div>
+  </template>
+{%- endif -%}
+<script src="{{ 'as-ring.js' | asset_url }}" defer="defer"></script>

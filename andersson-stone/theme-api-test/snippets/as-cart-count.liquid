@@ -1,0 +1,15 @@
+{%- comment -%} Number of items in the bag, counting a ring (setting + centre diamond lines sharing _stone_id) once {%- endcomment -%}
+{%- liquid
+  assign asr_n = cart.item_count
+  for asr_i in cart.items
+    if asr_i.properties._as_role == 'stone'
+      for asr_o in cart.items
+        if asr_o.properties._stone_id == asr_i.properties._stone_id and asr_o.properties._as_role != 'stone'
+          assign asr_n = asr_n | minus: asr_i.quantity
+          break
+        endif
+      endfor
+    endif
+  endfor
+  echo asr_n
+-%}

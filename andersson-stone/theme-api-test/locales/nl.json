@@ -1,0 +1,865 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "general": {
+    "password_page": {
+      "login_form_heading": "Toegang tot de winkel met wachtwoord:",
+      "login_password_button": "Openen met wachtwoord",
+      "login_form_password_label": "Wachtwoord",
+      "login_form_password_placeholder": "Jouw wachtwoord",
+      "login_form_error": "Onjuist wachtwoord.",
+      "login_form_submit": "Openen",
+      "admin_link_html": "Ben je de winkeleigenaar? <a href=\"/admin\" class=\"link underlined-link\">Log hier in</a>",
+      "powered_by_shopify_html": "Deze winkel draait binnenkort op {{ shopify }}"
+    },
+    "social": {
+      "alt_text": {
+        "share_on_facebook": "Delen op Facebook",
+        "share_on_twitter": "Delen op X",
+        "share_on_pinterest": "Pinnen op Pinterest",
+        "share_on_whatsapp": "Delen via WhatsApp"
+      },
+      "links": {
+        "twitter": "X (Twitter)",
+        "facebook": "Facebook",
+        "pinterest": "Pinterest",
+        "instagram": "Instagram",
+        "tumblr": "Tumblr",
+        "snapchat": "Snapchat",
+        "youtube": "YouTube",
+        "vimeo": "Vimeo",
+        "tiktok": "TikTok",
+        "linkedin": "LinkedIn"
+      }
+    },
+    "continue_shopping": "Verder winkelen",
+    "pagination": {
+      "label": "Paginering",
+      "page": "Pagina {{ number }}",
+      "next": "Volgende pagina",
+      "previous": "Vorige pagina",
+      "load_more": "Meer laden"
+    },
+    "search": {
+      "search": "Zoeken",
+      "reset": "Zoekterm wissen",
+      "trending": "Populaire zoekopdrachten",
+      "recommend": "Aanbevolen producten"
+    },
+    "cart": {
+      "view": "Winkelwagen bekijken ({{ count }})",
+      "view_empty_cart": "Winkelwagen bekijken",
+      "item_added": "Toegevoegd aan je winkelwagen"
+    },
+    "share": {
+      "close": "Sluiten",
+      "copy_to_clipboard": "Link kopiëren",
+      "share_url": "Link",
+      "success_message": "Gekopieerd"
+    },
+    "slider": {
+      "of": "van",
+      "next_slide": "Volgende",
+      "previous_slide": "Vorige",
+      "name": "Diashow"
+    }
+  },
+  "newsletter": {
+    "label": "E-mailadres",
+    "success": "Bedankt voor je aanmelding",
+    "button_label": "Aanmelden",
+    "error": "Voer een geldig e-mailadres in."
+  },
+  "accessibility": {
+    "skip_to_text": "Direct naar de inhoud",
+    "skip_to_product_info": "Direct naar de productinformatie",
+    "close": "Sluiten",
+    "unit_price_separator": "per",
+    "vendor": "Merk:",
+    "error": "Fout",
+    "refresh_page": "Als je een keuze maakt, wordt de pagina opnieuw geladen.",
+    "link_messages": {
+      "new_window": "Opent in een nieuw venster.",
+      "external": "Opent een externe website."
+    },
+    "loading": "Laden …",
+    "total_reviews": "beoordelingen in totaal",
+    "star_reviews_info": "{{ rating_value }} van {{ rating_max }} sterren",
+    "collapsible_content_title": "Uitklapbare inhoud",
+    "complementary_products": "Aanvullende producten",
+    "scroll_to_top": "Naar boven",
+    "show_more": "Meer tonen",
+    "show_less": "Minder tonen"
+  },
+  "blogs": {
+    "general": {
+      "all_pots": "Alle berichten"
+    },
+    "article": {
+      "blog": "Blog",
+      "read_more": "Lees meer",
+      "read_more_title": "Lees meer: {{ title }}",
+      "comments": {
+        "one": "{{ count }} reactie",
+        "other": "{{ count }} reacties"
+      },
+      "moderated": "Let op: reacties moeten worden goedgekeurd voordat ze worden geplaatst.",
+      "comment_form_title": "Laat een reactie achter",
+      "name": "Naam",
+      "email": "E-mailadres",
+      "message": "Reactie",
+      "post": "Reactie plaatsen",
+      "back_to_blog": "Terug naar de blog",
+      "share": "Deel dit artikel",
+      "success": "Je reactie is geplaatst. Bedankt!",
+      "success_moderated": "Je reactie is geplaatst. We publiceren die binnenkort, want onze blog wordt gemodereerd.",
+      "previous_article": "Vorig artikel",
+      "next_article": "Volgend artikel"
+    }
+  },
+  "onboarding": {
+    "product_title": "Titel van voorbeeldproduct",
+    "collection_title": "Naam van je collectie",
+    "collection_product_count": "2 producten"
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "Toevoegen aan winkelwagen",
+      "pre_order": "Vooraf bestellen",
+      "change_variant": "Wijzigen",
+      "sibling_color": "Kleur: ",
+      "choose_options": "Snel bekijken",
+      "quick_add": "Toevoegen",
+      "choose_product_options": "Kies opties voor {{ product_name }}",
+      "description": "Beschrijving",
+      "inventory_in_stock": "Op voorraad",
+      "inventory_in_stock_show_count": "{{ quantity }} op voorraad",
+      "inventory_low_stock": "Beperkte voorraad",
+      "inventory_low_stock_show_count": "Nog maar {{ quantity }} op voorraad",
+      "inventory_out_of_stock": "Niet op voorraad",
+      "inventory_out_of_stock_continue_selling": "Op voorraad",
+      "sku": "SKU",
+      "on_sale": "Aanbieding",
+      "save_html": "Bespaar {{ save_amount }}",
+      "product_variants": "Productvarianten",
+      "product_information_tab": "Tabbladen met productinformatie",
+      "back_in_stock": {
+        "name_product": "Productnaam",
+        "description": "Ontvang een bericht zodra dit product weer op voorraad is.",
+        "variant": "Variant",
+        "text_button": "Houd me op de hoogte",
+        "email": "E-mailadres"
+      },
+      "media": {
+        "gallery_viewer": "Galerijweergave",
+        "load_image": "Afbeelding {{ index }} tonen in de galerij",
+        "load_model": "3D-model {{ index }} tonen in de galerij",
+        "load_video": "Video {{ index }} afspelen in de galerij",
+        "image_available": "Afbeelding {{ index }} wordt nu getoond in de galerij",
+        "open_media": "Media {{ index }} openen op volledig scherm",
+        "play_model": "3D-weergave starten",
+        "play_video": "Video afspelen"
+      },
+      "quantity": {
+        "label": "Aantal",
+        "input_label": "Aantal voor {{ product }}",
+        "increase": "Aantal verhogen voor {{ product }}",
+        "decrease": "Aantal verlagen voor {{ product }}",
+        "minimum_of": "Minimaal {{ quantity }}",
+        "maximum_of": "Maximaal {{ quantity }}",
+        "multiples_of": "In stappen van {{ quantity }}",
+        "min_of": "Min. {{ quantity }}",
+        "max_of": "Max. {{ quantity }}",
+        "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> in winkelwagen",
+        "note": "Regels voor aantallen bekijken"
+      },
+      "volume_pricing": {
+        "title": "Staffelprijzen",
+        "note": "Staffelprijzen beschikbaar",
+        "minimum": "{{ quantity }}+",
+        "price_at_each": "à {{ price }}/stuk",
+        "price_range": "{{ minimum }} - {{ maximum }}"
+      },
+      "pickup_availability": {
+        "view_store_info": "Winkelinformatie bekijken",
+        "check_other_stores": "Beschikbaarheid in andere winkels controleren",
+        "pick_up_available": "Ophalen mogelijk",
+        "pick_up_available_at_html": "Ophalen mogelijk bij <strong>{{ location_name }}</strong>",
+        "pick_up_unavailable_at_html": "Ophalen momenteel niet mogelijk bij <strong>{{ location_name }}</strong>",
+        "unavailable": "De beschikbaarheid voor ophalen kon niet worden geladen",
+        "refresh": "Vernieuwen"
+      },
+      "price": {
+        "from_price_html": "Vanaf {{ price }}",
+        "regular_price": "Normale prijs",
+        "sale_price": "Actieprijs",
+        "unit_price": "Prijs per eenheid"
+      },
+      "share": "Dit product delen",
+      "sold_out": "Uitverkocht",
+      "unavailable": "Niet beschikbaar",
+      "vendor": "Merk",
+      "size_chart": "Maattabel",
+      "value_unavailable": "{{ option_value }} – niet beschikbaar",
+      "variant_sold_out_or_unavailable": "Variant uitverkocht of niet beschikbaar",
+      "video_exit_message": "{{ title }} opent de video op volledig scherm in hetzelfde venster.",
+      "view_full_details": "Alle details bekijken",
+      "xr_button": "Bekijk in je eigen ruimte",
+      "xr_button_label": "Bekijk in je eigen ruimte; opent het sieraad in een augmented-realityvenster",
+      "include_taxes": "Inclusief btw.",
+      "shipping_policy_html": "<a href=\"{{ link }}\">Verzendkosten</a> worden berekend bij het afrekenen.",
+      "available": {
+        "one": "{{ count }} kleur beschikbaar",
+        "other": "{{ count }} kleuren beschikbaar"
+      }
+    },
+    "modal": {
+      "label": "Mediagalerij"
+    },
+    "facets": {
+      "filter_and_operator_subtitle": "Alles moet overeenkomen",
+      "apply": "Toepassen",
+      "clear": "Wissen",
+      "clear_all": "Alles wissen",
+      "from": "Van",
+      "filter_and_sort": "Filteren en sorteren:",
+      "filter_by_label": "Filters:",
+      "filter_button": "Filters",
+      "filters_selected": {
+        "one": "{{ count }} geselecteerd",
+        "other": "{{ count }} geselecteerd"
+      },
+      "filter_selected_accessibility": "{{ type }} ({{ count }} filters geselecteerd)",
+      "show_more": "Meer tonen",
+      "show_less": "Minder tonen",
+      "max_price": "De hoogste prijs is {{ price }}",
+      "product_count": {
+        "one": "{{ product_count }} product",
+        "other": "{{ product_count }} producten"
+      },
+      "product_count_simple": {
+        "one": "{{ count }} product",
+        "other": "{{ count }} producten"
+      },
+      "reset": "Herstellen",
+      "sort_button": "Sorteren",
+      "sort_by_label": "Sorteren op:",
+      "to": "Tot",
+      "clear_filter": "Filter verwijderen"
+    }
+  },
+  "templates": {
+    "404": {
+      "title": "Sorry, deze pagina bestaat niet",
+      "subtext": "Bekijk onze populaire categorieën of ga naar de startpagina."
+    },
+    "search": {
+      "no_results": "Geen resultaten gevonden voor „{{ terms }}”. Controleer de spelling of probeer een ander woord of een andere zin.",
+      "page": "Pagina",
+      "products": "Producten",
+      "results_pages_with_count": {
+        "one": "{{ count }} pagina",
+        "other": "{{ count }} pagina’s"
+      },
+      "results_suggestions_with_count": {
+        "one": "{{ count }} suggestie",
+        "other": "{{ count }} suggesties"
+      },
+      "results_products_with_count": {
+        "one": "{{ count }} product",
+        "other": "{{ count }} producten"
+      },
+      "results_with_count": {
+        "one": "{{ count }} resultaat",
+        "other": "{{ count }} resultaten"
+      },
+      "results_with_count_and_term": {
+        "one": "{{ count }} resultaat gevonden voor „{{ terms }}”",
+        "other": "{{ count }} resultaten gevonden voor „{{ terms }}”"
+      },
+      "title": "Zoekresultaten",
+      "search_for": "Zoeken naar „{{ terms }}”",
+      "suggestions": "Suggesties",
+      "pages": "Pagina’s"
+    },
+    "cart": {
+      "cart": "Winkelwagen"
+    },
+    "contact": {
+      "form": {
+        "title": "Contactformulier",
+        "name": "Naam",
+        "email": "E-mailadres",
+        "phone": "Telefoonnummer",
+        "comment": "Opmerking",
+        "send": "Bericht verzenden",
+        "post_success": "Bedankt voor je bericht. We nemen zo snel mogelijk contact met je op.",
+        "error_heading": "Pas het volgende aan:"
+      }
+    }
+  },
+  "sections": {
+    "announcements": {
+      "previous_announcement": "Vorige mededeling",
+      "next_announcement": "Volgende mededeling",
+      "carousel": "Carrousel",
+      "announcement": "Mededeling",
+      "announcement_bar": "Mededelingenbalk"
+    },
+    "header": {
+      "announcement": "Mededeling",
+      "menu": "Menu",
+      "cart_count": {
+        "one": "{{ count }} artikel",
+        "other": "{{ count }} artikelen"
+      }
+    },
+    "cart": {
+      "title": "Je winkelwagen",
+      "caption": "Artikelen in je winkelwagen",
+      "remove_title": "{{ title }} verwijderen",
+      "estimated_total": "Geschat totaal",
+      "new_estimated_total": "Nieuw geschat totaal",
+      "note": "Opmerking bij je bestelling",
+      "note_special": "Speciale wensen voor je bestelling",
+      "save_note": "Opslaan",
+      "shipping": "Verzending",
+      "shipping_estimate": "Verzendkosten berekenen",
+      "shipping_estimate_button": "Berekenen",
+      "we_accept": "Wij accepteren",
+      "checkout": "Afrekenen",
+      "empty": "Je winkelwagen is leeg",
+      "empty_collection": "Ontdek onze collecties",
+      "cart_error": "Er ging iets mis bij het bijwerken van je winkelwagen. Probeer het opnieuw.",
+      "cart_quantity_error_html": "Je kunt maximaal {{ quantity }} van dit artikel aan je winkelwagen toevoegen.",
+      "taxes_and_shipping_policy_at_checkout_html": "Btw, kortingen en <a href=\"{{ link }}\">verzendkosten</a> worden berekend bij het afrekenen",
+      "taxes_included_but_shipping_at_checkout": "Inclusief btw. Verzendkosten en kortingen worden berekend bij het afrekenen",
+      "taxes_included_and_shipping_policy_html": "Inclusief btw. <a href=\"{{ link }}\">Verzendkosten</a> en kortingen worden berekend bij het afrekenen.",
+      "taxes_and_shipping_at_checkout": "Btw, kortingen en verzendkosten worden berekend bij het afrekenen",
+      "view_cart": "Winkelwagen bekijken",
+      "remove": "Verwijderen",
+      "headings": {
+        "product": "Product",
+        "price": "Prijs",
+        "total": "Totaal",
+        "quantity": "Aantal",
+        "image": "Productafbeelding"
+      },
+      "update": "Bijwerken",
+      "login": {
+        "title": "Heb je een account?",
+        "paragraph_html": "<a href=\"{{ link }}\" class=\"link underlined-link\">Log in</a> om sneller af te rekenen."
+      },
+      "free_shipping": {
+        "eligibility_notice": "Er geldt een speciaal verzendaanbod voor je bestelling."
+      },
+      "terms_checkbox": "Ik ga akkoord met de voorwaarden",
+      "terms_checkbox_html": "Ik ga akkoord met de <a href='{{ link }}' target='_blank' class='link'>voorwaarden</a>",
+      "terms_checkbox_notify": "Je moet akkoord gaan met de voorwaarden om af te rekenen",
+      "discounts": "Kortingen",
+      "discount_code": "Kortingscode",
+      "discount_code_error": "De kortingscode kan niet op je winkelwagen worden toegepast",
+      "shipping_discount_error": "Kortingen op verzending worden bij het afrekenen getoond zodra je een adres hebt ingevoerd",
+      "discount_apply": "Toepassen",
+      "discount_applied": "Toegepaste kortingscode: {{ code }}",
+      "remove_discount": "Kortingscode verwijderen: {{ code }}",
+      "taxes_included_discounts_at_checkout": "Inclusief btw. Kortingen worden berekend bij het afrekenen.",
+      "taxes_discounts_at_checkout": "Belastingen en kortingen worden berekend bij het afrekenen."
+    },
+    "breadcrumbs": {
+      "home": "Home",
+      "shop": "Winkel",
+      "collection_list": "Collecties",
+      "cart": "Winkelwagen",
+      "search": "Zoeken",
+      "account": "Account"
+    },
+    "countdown": {
+      "days": "Dagen",
+      "hours": "Uren",
+      "minutes": "Minuten",
+      "seconds": "Seconden",
+      "days_short": "D",
+      "hours_short": "U",
+      "minutes_short": "M",
+      "seconds_short": "S"
+    },
+    "logo_list": {
+      "description_link": "Merk"
+    },
+    "footer": {
+      "payment": "Betaalmethoden"
+    },
+    "featured_blog": {
+      "onboarding_author": "Auteur",
+      "onboarding_title": "Titel van voorbeeldbericht",
+      "onboarding_content": "Geef je klanten een korte samenvatting van je blogbericht"
+    },
+    "featured_collection": {
+      "view_all": "Alles bekijken",
+      "view_all_label": "Alle producten in de collectie {{ collection_name }} bekijken"
+    },
+    "collection_list": {
+      "view_all": "Alles bekijken",
+      "product_count": {
+        "one": "{{ count }} product",
+        "other": "{{ count }} producten"
+      }
+    },
+    "collection_template": {
+      "empty": "Geen producten gevonden",
+      "title": "Collectie",
+      "use_fewer_filters_html": "Gebruik minder filters of <a class=\"{{ class }}\" href=\"{{ link }}\">verwijder alles</a>"
+    },
+    "video": {
+      "load_video": "Video laden: {{ description }}"
+    },
+    "slideshow": {
+      "load_slide": "Dia tonen",
+      "previous_slideshow": "Vorige dia",
+      "next_slideshow": "Volgende dia",
+      "pause_slideshow": "Diashow pauzeren",
+      "play_slideshow": "Diashow afspelen",
+      "carousel": "Carrousel",
+      "slide": "Dia"
+    },
+    "page": {
+      "title": "Paginatitel"
+    },
+    "quick_order_list": {
+      "product_total": "Subtotaal product",
+      "view_cart": "Winkelwagen bekijken",
+      "each": "{{ money }}/stuk",
+      "product": "Product",
+      "variant": "Variant",
+      "variant_total": "Totaal variant",
+      "items_added": {
+        "one": "{{ quantity }} artikel toegevoegd",
+        "other": "{{ quantity }} artikelen toegevoegd"
+      },
+      "items_removed": {
+        "one": "{{ quantity }} artikel verwijderd",
+        "other": "{{ quantity }} artikelen verwijderd"
+      },
+      "product_variants": "Productvarianten",
+      "total_items": "Totaal aantal artikelen",
+      "remove_all_single_item_confirmation": "1 artikel uit je winkelwagen verwijderen?",
+      "remove_all_items_confirmation": "Alle {{ quantity }} artikelen uit je winkelwagen verwijderen?",
+      "remove_all": "Alles verwijderen",
+      "cancel": "Annuleren",
+      "min_error": "Van dit artikel moet je minimaal {{ min }} bestellen",
+      "max_error": "Van dit artikel kun je maximaal {{ max }} bestellen",
+      "step_error": "Je kunt dit artikel alleen toevoegen in stappen van {{ step }}"
+    }
+  },
+  "localization": {
+    "country_label": "Land/regio",
+    "language_label": "Taal",
+    "update_language": "Taal bijwerken",
+    "update_country": "Land/regio bijwerken",
+    "search": "Zoek een land van verzending",
+    "popular_countries_regions": "Populaire landen/regio’s",
+    "country_results_count": "{{ count }} landen/regio’s gevonden"
+  },
+  "customer": {
+    "account": {
+      "title": "Account",
+      "details": "Accountgegevens",
+      "view_addresses": "Adressen bekijken",
+      "return": "Terug naar account"
+    },
+    "account_fallback": "Account",
+    "activate_account": {
+      "title": "Account activeren",
+      "subtext": "Kies een wachtwoord om je account te activeren.",
+      "password": "Wachtwoord",
+      "password_confirm": "Wachtwoord bevestigen",
+      "submit": "Account activeren",
+      "cancel": "Uitnodiging afwijzen"
+    },
+    "addresses": {
+      "title": "Adressen",
+      "default": "Standaard",
+      "add_new": "Nieuw adres toevoegen",
+      "edit_address": "Adres bewerken",
+      "first_name": "Voornaam",
+      "last_name": "Achternaam",
+      "company": "Bedrijf",
+      "address1": "Adres 1",
+      "address2": "Adres 2",
+      "city": "Plaats",
+      "country": "Land/regio",
+      "province": "Provincie",
+      "zip": "Postcode",
+      "phone": "Telefoon",
+      "set_default": "Instellen als standaardadres",
+      "add": "Adres toevoegen",
+      "update": "Adres bijwerken",
+      "cancel": "Annuleren",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "delete_confirm": "Weet je zeker dat je dit adres wilt verwijderen?"
+    },
+    "log_in": "Inloggen",
+    "log_out": "Uitloggen",
+    "login_page": {
+      "cancel": "Terug naar inloggen",
+      "create_account": "Account aanmaken",
+      "email": "E-mailadres",
+      "forgot_password": "Wachtwoord vergeten?",
+      "guest_continue": "Doorgaan",
+      "guest_title": "Doorgaan als gast",
+      "password": "Wachtwoord",
+      "title": "Inloggen",
+      "sign_in": "Inloggen",
+      "submit": "Versturen",
+      "alternate_provider_separator": "of"
+    },
+    "order": {
+      "title": "Bestelling {{ name }}",
+      "title_page": "Bestellingen",
+      "title_address": "Adressen",
+      "date_html": "Geplaatst op {{ date }}",
+      "cancelled_html": "Bestelling geannuleerd op {{ date }}",
+      "cancelled_reason": "Reden: {{ reason }}",
+      "billing_address": "Factuuradres",
+      "payment_status": "Betalingsstatus",
+      "shipping_address": "Verzendadres",
+      "fulfillment_status": "Verzendstatus",
+      "discount": "Korting",
+      "shipping": "Verzending",
+      "tax": "Btw",
+      "product": "Product",
+      "sku": "SKU",
+      "price": "Prijs",
+      "quantity": "Aantal",
+      "total": "Totaal",
+      "total_refunded": "Terugbetaald",
+      "fulfilled_at_html": "Verzonden op {{ date }}",
+      "track_shipment": "Zending volgen",
+      "tracking_url": "Trackinglink",
+      "tracking_company": "Vervoerder",
+      "tracking_number": "Trackingnummer",
+      "subtotal": "Subtotaal",
+      "total_duties": "Invoerrechten"
+    },
+    "orders": {
+      "title": "Bestelgeschiedenis",
+      "order_number": "Bestelling",
+      "order_number_link": "Bestelnummer {{ number }}",
+      "date": "Datum",
+      "payment_status": "Betalingsstatus",
+      "fulfillment_status": "Verzendstatus",
+      "total": "Totaal",
+      "none": "Je hebt nog geen bestellingen geplaatst."
+    },
+    "recover_password": {
+      "title": "Wachtwoord opnieuw instellen",
+      "subtext": "We sturen je een e-mail om je wachtwoord opnieuw in te stellen",
+      "success": "We hebben je een e-mail gestuurd met een link om je wachtwoord bij te werken."
+    },
+    "register": {
+      "title": "Account aanmaken",
+      "first_name": "Voornaam",
+      "last_name": "Achternaam",
+      "email": "E-mailadres",
+      "password": "Wachtwoord",
+      "submit": "Account aanmaken",
+      "login": "Inloggen"
+    },
+    "reset_password": {
+      "title": "Accountwachtwoord opnieuw instellen",
+      "subtext": "Voer een nieuw wachtwoord in",
+      "password": "Wachtwoord",
+      "password_confirm": "Wachtwoord bevestigen",
+      "submit": "Wachtwoord opnieuw instellen"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "how_to_use_gift_card": "Gebruik de code van de cadeaubon online of de QR-code in de winkel",
+      "title": "Dit is je cadeaubon van {{ value }} voor {{ shop }}",
+      "subtext": "Je cadeaubon",
+      "gift_card_code": "Code van de cadeaubon",
+      "shop_link": "Naar de webshop",
+      "add_to_apple_wallet": "Toevoegen aan Apple Wallet",
+      "qr_image_alt": "QR-code: scan om de cadeaubon te verzilveren",
+      "copy_code": "Code van de cadeaubon kopiëren",
+      "expiration_date": "Verloopt op {{ expires_on }}",
+      "copy_code_success": "Code gekopieerd",
+      "expired": "Verlopen",
+      "print_gift_card": "Cadeaubon afdrukken"
+    }
+  },
+  "recipient": {
+    "form": {
+      "checkbox": "Ik wil dit als cadeau versturen",
+      "expanded": "Formulier voor de ontvanger van de cadeaubon uitgevouwen",
+      "collapsed": "Formulier voor de ontvanger van de cadeaubon samengevouwen",
+      "email_label": "E-mailadres van de ontvanger",
+      "email_label_optional_for_no_js_behavior": "E-mailadres van de ontvanger (optioneel)",
+      "email": "E-mailadres",
+      "name_label": "Naam van de ontvanger (optioneel)",
+      "name": "Naam",
+      "message_label": "Bericht (optioneel)",
+      "message": "Bericht",
+      "max_characters": "maximaal {{ max_chars }} tekens",
+      "send_on": "JJJJ-MM-DD",
+      "send_on_label": "Verzenden op (optioneel)"
+    }
+  },
+  "as": {
+    "shape": {
+      "round": "Rond",
+      "oval": "Ovaal",
+      "emerald": "Smaragd",
+      "princess": "Prinses",
+      "pear": "Peer",
+      "cushion": "Cushion",
+      "radiant": "Radiant",
+      "marquise": "Marquise",
+      "asscher": "Asscher",
+      "heart": "Hart"
+    },
+    "metal": {
+      "yellow": "Geel",
+      "white": "Wit",
+      "rose": "Rosé",
+      "yellow_gold": "geelgoud",
+      "white_gold": "witgoud",
+      "rose_gold": "roségoud",
+      "yellow_short": "geel",
+      "white_short": "wit",
+      "rose_short": "rosé",
+      "platinum": "Platina"
+    },
+    "option": {
+      "metal": "Metaal",
+      "length": "Lengte",
+      "diamond_type": "Diamanttype",
+      "size": "Maat",
+      "carat": "Karaat",
+      "shape": "Vorm",
+      "karat": "Karaat"
+    },
+    "decimal": ",",
+    "metal_text": {
+      "yellow": "geelgoud",
+      "white": "witgoud",
+      "rose": "roségoud",
+      "yellow_short": "geel",
+      "white_short": "wit",
+      "rose_short": "rosé",
+      "yellow_label": "Geelgoud",
+      "white_label": "Witgoud",
+      "rose_label": "Roségoud",
+      "in_karat": "in [karat]",
+      "platinum": "platina",
+      "platinum_label": "Platina"
+    },
+    "unit": {
+      "cm": "centimeter",
+      "in": "inch",
+      "label": "Eenheid",
+      "drawing": "Technische tekening"
+    },
+    "diamond": {
+      "lab_grown": "Labgemaakt",
+      "natural": "Natuurlijk"
+    },
+    "sticky": {
+      "add_to_cart": "Toevoegen"
+    },
+    "media": {
+      "top": "bovenaanzicht",
+      "flat": "liggend",
+      "angled": "schuin aanzicht",
+      "video": "video"
+    },
+    "breadcrumbs": "Kruimelpad",
+    "search": {
+      "popular": "Populair"
+    },
+    "grade": {
+      "colour": "Kleur",
+      "clarity": "Zuiverheid",
+      "cut": "Slijpkwaliteit",
+      "growth": "Groeimethode",
+      "cut_excellent": "Uitstekend",
+      "cut_very_good": "Zeer goed",
+      "cut_good": "Goed"
+    },
+    "ring": {
+      "label": "Ring",
+      "from": "Vanaf [price]",
+      "centre_diamond": "Middensteen",
+      "lab_or_natural": "Labgekweekt of natuurlijk?",
+      "choose_diamond": "Kies je diamant",
+      "diamond_from": "Labgekweekt vanaf [lab] · natuurlijk vanaf [natural]",
+      "carat_range": "[min]–[max] ct",
+      "ring_size": "Ringmaat",
+      "size_guide": "Matengids",
+      "choose_size": "Kies je maat",
+      "size_hint": "Twijfel je? De gids laat zien hoe je thuis meet",
+      "size_systems": "EU · US · UK",
+      "size_title": "Maat [size]",
+      "size_other": "US [us] · UK [uk]",
+      "change": "Wijzigen",
+      "cta_size": "Kies je ringmaat",
+      "cta_add": "In winkeltas",
+      "sold_out": "Deze diamant is net verkocht. Kies een andere.",
+      "in_bag": "In je winkeltas – bekijken",
+      "preparing": "We maken je ring klaar",
+      "adding": "Wordt toegevoegd",
+      "add_error": "We konden deze ring niet aan je winkeltas toevoegen. Probeer het opnieuw of neem contact met ons op, dan helpen we je.",
+      "dialog_intro": "Echte diamanten in de vorm [shape], nu op voorraad, elk gegradeerd en gecertificeerd. De zetting wordt gemaakt rond de steen die je kiest.",
+      "lab_title": "Gemaakt met moderne precisie",
+      "lab_text": "Hetzelfde kristal, vuur en dezelfde hardheid als een natuurlijke diamant, voor een fractie van de prijs. IGI-gecertificeerd.",
+      "nat_title": "Gevormd door de natuur",
+      "nat_text": "Elk exemplaar zeldzaam en uniek, gedolven en geslepen volgens dezelfde norm. GIA- of IGI-gecertificeerd.",
+      "both_real": "Beide zijn echte diamanten en zien er voor het oog hetzelfde uit.",
+      "compare_link": "Vergelijk labgekweekt en natuurlijk",
+      "all": "Alle",
+      "count": "[count] diamanten · laagste prijs eerst",
+      "diamond_only": "alleen diamant",
+      "view_certificate": "Bekijk certificaat",
+      "details": "Details",
+      "selected": "Gekozen",
+      "copy": "Certificaatnummer kopiëren",
+      "certificate": "Diamantcertificaat [lab]",
+      "certified": "[lab]-gecertificeerd",
+      "select_diamond": "Kies deze diamant",
+      "foot_prices": "Diamant [diamond] · je ring [ring]",
+      "foot_hint": "Tik op een diamant om hem te kiezen, of open de details.",
+      "back": "Alle diamanten",
+      "detail_lab": "Labgekweekte diamant",
+      "detail_nat": "Natuurlijke diamant",
+      "ring_with": "alleen diamant · ring met deze diamant [ring]",
+      "ready_days": "klaar in [days] werkdagen",
+      "about": "Over deze diamant",
+      "empty": "Er zijn nu geen passende diamanten. Probeer een andere maat.",
+      "load_more": "Meer diamanten tonen",
+      "loading": "Diamanten laden",
+      "load_error": "De diamanten konden niet worden geladen. Probeer het opnieuw.",
+      "size_intro": "Wikkel een strookje papier om de vinger waaraan je de ring draagt en markeer waar het samenkomt. De lengte in millimeters is je EU-maat. Twijfel je tussen twee maten, kies dan de grootste.",
+      "eta_pending": "Leverdatum zodra je een diamant kiest",
+      "eta_ready": "Diamant klaar in [days] werkdagen",
+      "cert_default": "Voor de middensteen, geleverd bij je ring",
+      "cert_chosen": "Bekijk certificaat · het certificaat wordt met je ring meegeleverd",
+      "prop_region": "Regio ringmaat",
+      "prop_size": "Ringmaat",
+      "prop_setting": "Zetting",
+      "prop_variant": "Variant zetting",
+      "prop_diamond": "Diamant",
+      "s_type": "Type",
+      "s_shape": "Vorm",
+      "s_carat": "Karaat",
+      "s_colour": "Kleur",
+      "s_clarity": "Zuiverheid",
+      "s_cut": "Slijpkwaliteit",
+      "s_polish": "Polijsting",
+      "s_symmetry": "Symmetrie",
+      "s_fluorescence": "Fluorescentie",
+      "s_measurements": "Afmetingen",
+      "s_ratio": "Lengte-breedteverhouding",
+      "s_table": "Tafel",
+      "s_depth": "Diepte",
+      "s_certificate": "Certificaat",
+      "s_cert_number": "Certificaatnummer",
+      "s_cert_report": "Certificaatrapport",
+      "s_ready": "Klaar om te zetten",
+      "n_colourless": "Kleurloos. De hoogste kleurgraden, zonder zichtbare tint.",
+      "n_near": "Bijna kleurloos. Geen tint voor het oog eenmaal gezet, zeker in witgoud of platina.",
+      "n_faint": "Lichte kleur die in wit metaal zichtbaar kan zijn.",
+      "n_fl": "Lupezuiver of inwendig lupezuiver. Geen insluitsels bij 10× vergroting.",
+      "n_vvs": "Zeer, zeer kleine insluitsels. Zelfs bij 10× vergroting moeilijk te zien.",
+      "n_vs": "Zeer kleine insluitsels. Alleen zichtbaar onder vergroting, niet met het oog.",
+      "n_si": "Kleine insluitsels. Zichtbaar onder vergroting en soms met het oog.",
+      "n_cut_top": "Weerkaatst bijna al het licht dat erin valt, voor de meeste schittering en fonkeling.",
+      "n_cut_vg": "Weerkaatst het meeste licht, dicht bij de hoogste graden in schittering.",
+      "n_cut_good": "Weerkaatst een goed deel van het licht, met minder fonkeling dan de hoogste graden.",
+      "n_polish_ex": "Volkomen gladde facetten, zodat het licht zuiver doorvalt. Slijpgraden worden alleen aan ronde diamanten gegeven.",
+      "n_polish_other": "Gladde facetten met kleine sporen onder vergroting. Slijpgraden worden alleen aan ronde diamanten gegeven.",
+      "v_excellent": "Uitstekend",
+      "v_very_good": "Zeer goed",
+      "v_good": "Goed",
+      "v_fair": "Redelijk",
+      "v_ideal": "Ideaal",
+      "v_none": "Geen",
+      "v_faint": "Zwak",
+      "v_medium": "Gemiddeld",
+      "v_strong": "Sterk",
+      "v_very_strong": "Zeer sterk",
+      "dia_alt": "Diamant in de vorm [shape], [carat] ct",
+      "spinning": "draait",
+      "all_rings": "Alle ringen",
+      "size_pick_intro": "Twijfel je over je maat? Thuis meten duurt twee minuten.",
+      "size_how": "Zo meet je",
+      "guide_title": "Zo vind je je maat",
+      "guide_m1_t": "Met een ring die past",
+      "guide_m1_x": "Meet de binnendiameter van een ring die je aan dezelfde vinger draagt, van rand tot rand. Kies de maat met de dichtstbijzijnde Ø.",
+      "guide_m2_t": "Met een strookje papier",
+      "guide_m2_x": "Leg het om de basis van je vinger, markeer waar het samenkomt en meet de lengte in millimeters. Kies de maat met de dichtstbijzijnde lengte in mm.",
+      "guide_tip": "Meet aan het eind van de dag, als je vingers warm zijn. De ring moet over je knokkel passen, dus kies tussen twee maten de grotere.",
+      "sys_label": "Maatsysteem",
+      "type_prompt": "Kies eerst het soort diamant",
+      "see_lab": "Bekijk labgemaakte diamanten",
+      "see_nat": "Bekijk natuurlijke diamanten",
+      "cert_title": "Diamantcertificaat van IGI of GIA"
+    },
+    "track": {
+      "order_number": "Bestelnummer",
+      "order_placeholder": "bijv. 1001",
+      "email": "E-mailadres",
+      "find": "Volg mijn bestelling",
+      "finding": "We zoeken je bestelling…",
+      "private": "Je gegevens worden alleen gebruikt om je bestelling te vinden.",
+      "missing": "Vul je bestelnummer en je e-mailadres in.",
+      "not_found": "We vinden geen bestelling met dat nummer en dat e-mailadres. Controleer beide en probeer het opnieuw.",
+      "too_many": "Te veel pogingen. Wacht een paar minuten en probeer het opnieuw.",
+      "error": "Er ging iets mis. Probeer het zo opnieuw of neem contact met ons op.",
+      "order_placed": "Bestelling [order] · geplaatst op [date]",
+      "arriving": "Levering: [date]",
+      "expected": "Verwachte levering: [date]",
+      "delivered_on": "Bezorgd op [date]",
+      "cancelled": "Bestelling geannuleerd",
+      "your_piece": "Jouw sieraad",
+      "centre_diamond": "Middensteen",
+      "diamond": "Diamant",
+      "certificate": "Certificaat",
+      "insured_value": "Verzekerde waarde",
+      "also_in_order": "Ook in deze bestelling",
+      "documents": "Documenten",
+      "doc_certificate": "Diamantcertificaat",
+      "doc_jewellery_report": "Sieradencertificaat",
+      "doc_download": "Downloaden",
+      "journey": "De reis",
+      "now": "Nu",
+      "delivery": "Levering",
+      "delivering_to": "Levering aan",
+      "service": "Verzending",
+      "duties": "Invoerrechten en belastingen",
+      "on_delivery": "Bij bezorging",
+      "add_to_calendar": "Toevoegen aan agenda",
+      "contact_team": "Neem contact op",
+      "contact_us": "Contact",
+      "discreet_view": "Discrete weergave",
+      "show_photo": "Foto tonen",
+      "track_another": "Andere bestelling volgen",
+      "calendar_title": "Levering van [shop] ([order])",
+      "view": "Bekijken",
+      "download_pdf": "PDF downloaden",
+      "open_pdf": "PDF openen",
+      "verify_on": "Controleren op [site]",
+      "report_number": "Rapportnummer",
+      "close": "Sluiten"
+    }
+  }
+}
