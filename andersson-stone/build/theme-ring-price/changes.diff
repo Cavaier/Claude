@@ -1,5 +1,5 @@
 --- theme/assets/as-ring.js	2026-12-18 19:37:40.097354888 +0000
-+++ theme_b/assets/as-ring.js	2026-12-20 15:55:25.617419031 +0000
++++ theme_b/assets/as-ring.js	2026-12-20 16:02:42.593092495 +0000
 @@ -49,6 +49,11 @@
      this.factor = this.rate;
      this.sys = this.sysHome = SYS_BY_COUNTRY[cfg.country] || 'eu';
@@ -151,7 +151,7 @@
      var eta = this.col.querySelector('.as-eta__t');
      if (eta) eta.textContent = d ? fill(t.eta_ready, { days: d.days }) : t.eta_pending;
      // the page's own certificate card, never the small one inside the diamond pop-up
-@@ -288,9 +360,23 @@
+@@ -288,9 +360,24 @@
      }
    };
    Ring.prototype.step = function () { return !this.st.diamond ? 'diamond' : this.st.size == null ? 'size' : 'done'; };
@@ -159,6 +159,7 @@
 +  Ring.prototype.refreshBag = function () {
 +    var self = this;
 +    return getJSON((window.routes && routes.cart_url ? routes.cart_url : '/cart') + '.js').then(function (c) {
++      self.cartTotal = c.total_price || 0;
 +      var m = {}; (c.items || []).forEach(function (it) { var id = it.properties && it.properties._stone_id; if (id) m[id] = true; });
 +      self.inBag = m; self.renderCta(); return m;
 +    }).catch(function () { return self.inBag; });
@@ -176,7 +177,7 @@
    };
  
    // ---------- Dialogs ----------
-@@ -327,13 +413,20 @@
+@@ -327,13 +414,20 @@
      if (row) {
        row.hidden = !(mLab && mNat);
        if (mLab && mNat) {
@@ -199,7 +200,7 @@
      var st = this.st, t = this.t;
      st.pending = st.diamond; st.view = null;
      if (st.diamond) st.dtype = st.diamond.nat ? 'nat' : 'lab';
-@@ -452,7 +545,7 @@
+@@ -452,7 +546,7 @@
        if (!v) return '';
        return '<div class="asr-scale"><p class="sub-heading as-sz__eyebrow">' + esc(k) + '</p><p class="asr-scale__v">' + esc(v) + '</p><div class="as-seg asr-scale__seg" aria-hidden="true">' + items.map(function (i) { return '<span class="as-seg__item' + (i === v ? ' is-on' : '') + '">' + esc(i) + '</span>'; }).join('') + '</div><p class="asr-scale__n">' + esc(note) + '</p></div>';
      };
@@ -208,7 +209,7 @@
      return '<button type="button" class="as-lab__link asr-back" data-act="back">← ' + esc(t.back) + '</button>' +
        '<div class="asr-detail"><div class="asr-detail__fig asr-fig">' + this.figure(d, true) + '<span class="asr-tag">' + esc(d.nat ? t.natural : t.lab_grown) + '</span></div>' +
        '<div class="asr-detail__info"><p class="sub-heading as-sz__eyebrow">' + esc(d.nat ? t.detail_nat : t.detail_lab) + '</p><h3 class="h4 asr-detail__t">' + esc(num(d.ct.toFixed(2))) + ' ct ' + esc(shp) + '</h3>' +
-@@ -474,7 +567,7 @@
+@@ -474,7 +568,7 @@
      el.innerHTML = '<div class="as-cert asr-cert asr-cert--foot"><div class="as-cert__lab as-cert__lab--logo">' + this.labMark(p) + '</div><div><span class="as-cert__title">' + esc(num(p.ct.toFixed(2))) + ' ct ' + esc(shp) + ' · ' + esc(this.grades(p)) + '</span>' +
        '<span class="as-cert__text">' + this.certLine(p) + '<a class="asr-link" data-certlink="' + esc(p.id) + '" href="' + esc(p.certUrl || '#') + '" target="_blank" rel="noopener noreferrer"' + (p.certUrl ? '' : ' hidden') + '>' + esc(t.view_certificate) + '</a></span>' +
        '<span class="as-cert__text asr-foot__more"><button type="button" class="as-lab__link" data-view="' + esc(p.id) + '">' + esc(t.details) + '</button></span>' +
@@ -217,7 +218,7 @@
        '<button type="button" class="product-form__submit btn btn-primary" data-act="confirm"><span>' + esc(t.select_diamond) + '</span> <span class="buttonPrice">— ' + this.money(p.price, true) + '</span></button>';
      this.loadCert(p);
    };
-@@ -629,17 +722,48 @@
+@@ -629,17 +723,60 @@
      var key = (/{{\s*(\w+)\s*}}/.exec(fmt) || [])[1];
      return key ? fmt.replace('{{' + key + '}}', n).replace(/{{\s*\w+\s*}}/, n) : n;
    };
@@ -238,6 +239,13 @@
 +    var form = inner.querySelector('#CartDrawer-Form'), fs = form && getComputedStyle(form);
 +    if (fs) { el.style.paddingLeft = fs.paddingLeft; el.style.paddingRight = fs.paddingRight; el.style.paddingTop = fs.paddingTop; }
 +    head.parentNode.insertBefore(el, head.nextSibling);
++    // the bag's footer (estimated total, checkout, payment icons) shows as usual: new total, checkout disabled until
++    // the ring is really in the bag; all of it is redrawn by the bag's own render, or restored if the add fails
++    var tv = inner.querySelector('.totals__total-value'), co = inner.querySelector('#CartDrawer-Checkout');
++    el._restore = { empty: drawer.classList.contains('is-empty'), tv: tv, tvText: tv && tv.textContent, co: co, coDis: co && co.disabled };
++    if (tv) { var cur = /[A-Z]{3}\s*$/.test(tv.textContent) ? ' ' + this.cfg.currency : ''; tv.textContent = this.money((this.cartTotal || 0) + this.ringCents(d.price)) + cur; }
++    if (co) co.disabled = true;
++    drawer.classList.remove('is-empty');
 +    drawer.classList.add('asr-preparing');
 +    drawer.open(this.cta);
 +    return el;
@@ -246,7 +254,12 @@
 +    if (!prep) return;
 +    prep.classList.add('is-error');
 +    var st = prep.querySelector('.asr-prep__state'); if (st) st.textContent = this.t.add_error;
-+    setTimeout(function () { if (prep.parentNode) prep.parentNode.removeChild(prep); if (drawer) drawer.classList.remove('asr-preparing'); }, 6000);
++    setTimeout(function () {
++      var r = prep._restore || {};
++      if (prep.parentNode) prep.parentNode.removeChild(prep);
++      if (r.tv) r.tv.textContent = r.tvText; if (r.co) r.co.disabled = r.coDis;
++      if (drawer) { drawer.classList.remove('asr-preparing'); if (r.empty) drawer.classList.add('is-empty'); }
++    }, 6000);
 +  };
    Ring.prototype.add = function () {
      var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
@@ -269,7 +282,7 @@
      ]).then(function (r) {
        var g = r[0] && r[0].data && r[0].data.product, m = r[1] && r[1].data && r[1].data.productVariant;
        if (!g || !m) throw new Error('setting');
-@@ -658,7 +782,7 @@
+@@ -658,7 +795,7 @@
        return postJSON(PROXY + '/ring', { setting: s, stone: stoneOut });
      }).then(function (ring) {
        if (!ring || !ring.ringVariantId) throw new Error('ring');
@@ -278,7 +291,7 @@
        props[t.prop_region] = region; props[t.prop_size] = ringSize; props[t.prop_setting] = setting.title; props[t.prop_variant] = setting.variant; props[t.prop_diamond] = d.title;
        var cart = document.querySelector('cart-drawer') || document.querySelector('cart-notification');
        var body = { items: [{ id: ring.ringVariantId, quantity: 1, properties: props }] };
-@@ -672,14 +796,16 @@
+@@ -672,14 +809,16 @@
          if (it && it.final_line_price != null) { ev.value = it.final_line_price / 100; ev.currency = self.cfg.currency; }
          AsMeta.custom('RingAddToCart', ev);
        }
@@ -297,7 +310,7 @@
      });
    };
  
-@@ -829,6 +955,7 @@
+@@ -829,6 +968,7 @@
      ctx.fillStyle = bg; ctx.fillRect(0, 0, S, S); ctx.drawImage(o, 0, 0);
    };
    Ring.prototype.openSize = function (guide) {
@@ -306,8 +319,8 @@
      // From the Size guide link the guide comes first; from the size card or button the sizes do
      var g = this.dSize.querySelector('[data-guide]'), grid = this.dSize.querySelector('[data-sizes]'), head = this.dSize.querySelector('.asr-szhead');
 --- theme/assets/as-ring.css	2026-12-18 19:37:40.097282648 +0000
-+++ theme_b/assets/as-ring.css	2026-12-20 15:55:25.616717926 +0000
-@@ -190,3 +190,25 @@
++++ theme_b/assets/as-ring.css	2026-12-20 16:02:42.595560294 +0000
+@@ -190,3 +190,26 @@
  .as-cert__lab--duo img { height: calc(var(--as-cert-logo-h, 34px) * .82); width: auto; }
  
  .asr-more-note { margin: 0; font-size: 1.2rem; opacity: .6; text-align: center; }
@@ -321,6 +334,7 @@
 +
 +/* "Preparing your ring" line in the bag while the diamond app builds the ring (as-ring.js showPrep) */
 +cart-drawer.asr-preparing .drawer__inner-empty, cart-drawer.asr-preparing cart-drawer-items.is-empty { display: none !important; }
++cart-drawer.asr-preparing cart-drawer-items.is-empty + .drawer__footer { display: block; margin-top: auto; }
 +.asr-prep { display: grid; grid-template-columns: 90px 1fr auto; gap: 1.8rem; align-items: start; padding: 2.4rem 3.2rem 0; animation: asr-prep-in .25s ease-out; }
 +.asr-prep__img { width: 90px; height: 90px; object-fit: contain; background: rgba(var(--color-foreground), .04); }
 +.asr-prep__body p, .asr-prep__price { margin: 0; }

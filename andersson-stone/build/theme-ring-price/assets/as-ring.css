@@ -200,6 +200,7 @@ product-info button.as-card { text-align: left; }
 
 /* "Preparing your ring" line in the bag while the diamond app builds the ring (as-ring.js showPrep) */
 cart-drawer.asr-preparing .drawer__inner-empty, cart-drawer.asr-preparing cart-drawer-items.is-empty { display: none !important; }
+cart-drawer.asr-preparing cart-drawer-items.is-empty + .drawer__footer { display: block; margin-top: auto; }
 .asr-prep { display: grid; grid-template-columns: 90px 1fr auto; gap: 1.8rem; align-items: start; padding: 2.4rem 3.2rem 0; animation: asr-prep-in .25s ease-out; }
 .asr-prep__img { width: 90px; height: 90px; object-fit: contain; background: rgba(var(--color-foreground), .04); }
 .asr-prep__body p, .asr-prep__price { margin: 0; }

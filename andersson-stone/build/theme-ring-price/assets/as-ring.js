@@ -364,6 +364,7 @@
   Ring.prototype.refreshBag = function () {
     var self = this;
     return getJSON((window.routes && routes.cart_url ? routes.cart_url : '/cart') + '.js').then(function (c) {
+      self.cartTotal = c.total_price || 0;
       var m = {}; (c.items || []).forEach(function (it) { var id = it.properties && it.properties._stone_id; if (id) m[id] = true; });
       self.inBag = m; self.renderCta(); return m;
     }).catch(function () { return self.inBag; });
@@ -739,6 +740,13 @@
     var form = inner.querySelector('#CartDrawer-Form'), fs = form && getComputedStyle(form);
     if (fs) { el.style.paddingLeft = fs.paddingLeft; el.style.paddingRight = fs.paddingRight; el.style.paddingTop = fs.paddingTop; }
     head.parentNode.insertBefore(el, head.nextSibling);
+    // the bag's footer (estimated total, checkout, payment icons) shows as usual: new total, checkout disabled until
+    // the ring is really in the bag; all of it is redrawn by the bag's own render, or restored if the add fails
+    var tv = inner.querySelector('.totals__total-value'), co = inner.querySelector('#CartDrawer-Checkout');
+    el._restore = { empty: drawer.classList.contains('is-empty'), tv: tv, tvText: tv && tv.textContent, co: co, coDis: co && co.disabled };
+    if (tv) { var cur = /[A-Z]{3}\s*$/.test(tv.textContent) ? ' ' + this.cfg.currency : ''; tv.textContent = this.money((this.cartTotal || 0) + this.ringCents(d.price)) + cur; }
+    if (co) co.disabled = true;
+    drawer.classList.remove('is-empty');
     drawer.classList.add('asr-preparing');
     drawer.open(this.cta);
     return el;
@@ -747,7 +755,12 @@
     if (!prep) return;
     prep.classList.add('is-error');
     var st = prep.querySelector('.asr-prep__state'); if (st) st.textContent = this.t.add_error;
-    setTimeout(function () { if (prep.parentNode) prep.parentNode.removeChild(prep); if (drawer) drawer.classList.remove('asr-preparing'); }, 6000);
+    setTimeout(function () {
+      var r = prep._restore || {};
+      if (prep.parentNode) prep.parentNode.removeChild(prep);
+      if (r.tv) r.tv.textContent = r.tvText; if (r.co) r.co.disabled = r.coDis;
+      if (drawer) { drawer.classList.remove('asr-preparing'); if (r.empty) drawer.classList.add('is-empty'); }
+    }, 6000);
   };
   Ring.prototype.add = function () {
     var self = this, t = this.t, st = this.st, v = this.variant(), d = st.diamond, size = st.size;
