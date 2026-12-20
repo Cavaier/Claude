@@ -124,6 +124,12 @@ Read this first when continuing Andersson Stone work in a new session or channel
   - Every add-to-bag also creates **two ACTIVE products**: a "… Lab Grown Diamond" product and a "Completed Ring (Europe Size …)" product.
 - **Test products from the cart QC:** 10 "Completed Ring (Europe Size 54.00)" products, handles `completed-ring-europe-size-54-00` and `-54-1` … `-54-9`, IDs 16401559552331 … 16401561616715. The owner may delete them.
   - Each add-to-cart makes the diamond app create such a product, so run cart QC sparingly.
+- **Diamond-app products (owner approved, 20 Dec):** every add-to-bag makes the app create a "Completed Ring (Europe Size …)" product (type `ring`) and sometimes a "… Lab Grown/Natural Diamond (…)" product (type `diamond`, reused for the same stone).
+  - They must stay published to the Online Store, because the cart needs that.
+  - They are hidden from search with metafield `seo.hidden = 1`. The app did this itself until about 10 Dec; on 20 Dec 48 more were hidden.
+  - On 20 Dec, 15 Completed Rings older than 30 days that were in no order were deleted.
+  - Diamond products are never deleted: the app reuses them, and orders #1001, #1002, #1006 and #1007 contain diamond products.
+  - **Weekly scheduled task** runs `build/price-sync/cleanup_app_products.py`. It hides new app products and deletes unordered Completed Rings older than 30 days (`--dry-run` to preview).
 - **Sync code (dormant):** `build/price-sync/` holds `collect.js`, `sync.py` (with safety checks), `qc_cart.js`, `qc_report.py`, `run_daily.sh` and `clear_prices.py`.
   - The Google price would equal the page "From" price: setting price + `round(cheapest lab diamond × Shopify.currency.rate × diamond-app factor × 100)`.
   - A full run takes about 35 minutes.
