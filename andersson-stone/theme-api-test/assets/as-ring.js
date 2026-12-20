@@ -198,7 +198,7 @@
       .then(function (r) {
         var list = r && Array.isArray(r.items) ? r.items : [];
         list.map(self.parse.bind(self)).forEach(function (d) { if (d.img && !cache.items.some(function (x) { return x.id === d.id; })) cache.items.push(d); });
-        cache.offset += list.length; cache.done = list.length < 20; cache.p = null; return cache;
+        cache.offset = r && r.next_offset != null ? r.next_offset : cache.offset + list.length; cache.done = r && r.done != null ? r.done : list.length < 20; cache.p = null; return cache;
       })
       .catch(function (e) { cache.p = null; throw e; });
     return cache.p;

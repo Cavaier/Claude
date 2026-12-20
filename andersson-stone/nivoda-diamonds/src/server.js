@@ -8,6 +8,7 @@ import { getRates } from './rates.js';
 import { retailUsd, toShopCurrency } from './pricing.js';
 import { processPaidOrder, reconcile } from './orders.js';
 import * as warm from './warm.js';
+import { searchShown } from './media.js';
 
 // ---------- helpers ----------
 function send(res, status, body, headers = {}) {
@@ -63,7 +64,7 @@ function ringPageQueries() {
   return out.map(filters);
 }
 
-warm.setFetcher(f => nivoda.search(f));
+warm.setFetcher(f => searchShown(nivoda.search, f)); // only stones whose video/photo loads
 if (process.env.WARM !== '0') warm.seed(ringPageQueries());
 
 
@@ -88,7 +89,7 @@ async function route(req, res, url) {
   if (req.method === 'GET' && url.pathname === '/diamonds') {
     const r = await warm.search(filters(url.searchParams));
     const items = await Promise.all(r.items.map(publicStone));
-    return send(res, 200, { total: r.total, items }, { ...h, 'Cache-Control': 'public, max-age=60' });
+    return send(res, 200, { total: r.total, items, next_offset: r.next_offset, done: r.done }, { ...h, 'Cache-Control': 'public, max-age=60' });
   }
 
   // GET /diamonds/<uuid>: live, includes availability
