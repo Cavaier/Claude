@@ -91,6 +91,14 @@ Read this first when continuing Andersson Stone work in a new session or channel
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
 - **Return policies** were recreated (with the owner's OK) as 30 days after delivery, NEW items only, label download-and-print, free return shipping: SE `9656192821` and the 93-country policy `9657692058`. They replace the old `8393131736` / `8397598565`, which had an empty return window.
 
+## Known open issue: ring feed price is setting-only (parked by owner on 20 Dec)
+- Ring feed prices (all countries) are the Shopify variant price, which is the **setting without the centre diamond**.
+- The PDP's "from" price is setting + the cheapest in-stock lab diamond for the shape, fetched live from `/apps/diamond-proxy/api/v2/feed` with price ASC and the product's carat, colour and clarity config, times the currency factor (`assets/as-ring.js`). Example DE, Classic Solitaire Platinum/Pear: feed €950, page "Ab €1.079".
+- **Risks:** Google price-mismatch flags, and shoppers expecting the lower ad price.
+- **Planned fix:** a daily job that sets the feed price to setting + cheapest lab diamond per product/shape/currency through the supplemental source.
+- Earrings and tennis prices are complete and match the page.
+- The owner wants to revisit this once sales start coming in.
+
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |
 |---|---|---|
