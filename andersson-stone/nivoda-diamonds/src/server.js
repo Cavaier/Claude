@@ -7,6 +7,7 @@ import * as shopify from './shopify.js';
 import { getRates } from './rates.js';
 import { retailUsd, toShopCurrency } from './pricing.js';
 import { processPaidOrder, reconcile } from './orders.js';
+import * as warm from './warm.js';
 
 // ---------- helpers ----------
 function send(res, status, body, headers = {}) {
@@ -38,15 +39,33 @@ async function publicStone(s) {
   return { ...rest, price_usd: usd, price: toShopCurrency(usd, rates, config.shopify.shopCurrency), currency: config.shopify.shopCurrency };
 }
 
-const cache = new Map(); // short cache for identical searches
-async function cached(key, ms, fn) {
-  const hit = cache.get(key);
-  if (hit && Date.now() - hit.at < ms) return hit.value;
-  const value = await fn();
-  cache.set(key, { at: Date.now(), value });
-  if (cache.size > 500) cache.delete(cache.keys().next().value);
-  return value;
+function filters(p) {
+  return {
+    lab: p.get('lab') !== '0', shapes: list(p.get('shape')), caratMin: num(p.get('carat_min')), caratMax: num(p.get('carat_max')),
+    colors: list(p.get('color')), clarities: list(p.get('clarity')), cuts: list(p.get('cut')), labs: list(p.get('cert')),
+    hasImage: p.get('image') === '1', hasVideo: p.get('video') === '1', hasMedia: p.get('media') === '1',
+    sort: p.get('sort'), dir: p.get('dir'), limit: num(p.get('limit')), offset: num(p.get('offset')), count: p.get('count') !== '0',
+  };
 }
+
+// The searches a ring page sends by default, built exactly as the theme's as-ring.js query() does
+// (carat range 0.5-5 on all rings; default colour/clarity/certificate settings).
+function ringPageQueries() {
+  const shapes = ['ROUND', 'OVAL', 'PEAR', 'EMERALD', 'MARQUISE', 'PRINCESS', 'CUSHION', 'RADIANT', 'ASSCHER', 'HEART'];
+  const steps = [0.5, 1, 1.5, 2, 3, 5], out = [];
+  for (const shape of shapes) for (const lab of [1, 0]) for (const ct of ['all', 0.5, 1, 1.5, 2, 3]) {
+    let from = 0.5, to = 5;
+    if (ct !== 'all') { const b = steps.filter(x => x > ct)[0] || to; from = Math.max(from, ct); to = Math.min(to, b - 0.01); }
+    const q = { lab, shape, carat_min: from, carat_max: to, color: 'D,E,F,G,H', clarity: 'FL,IF,VVS1,VVS2,VS1,VS2',
+      cert: lab ? 'IGI' : 'GIA,IGI', video: 1, sort: 'price', dir: 'asc', limit: 20, count: 0, offset: 0 };
+    out.push(new URLSearchParams(Object.entries(q).map(([k, v]) => [k, String(v)])));
+  }
+  return out.map(filters);
+}
+
+warm.setFetcher(f => nivoda.search(f));
+if (process.env.WARM !== '0') warm.seed(ringPageQueries());
+
 
 // ---------- routes ----------
 async function route(req, res, url) {
@@ -62,19 +81,12 @@ async function route(req, res, url) {
   if (url.pathname === '/health') {
     if (!isAdmin(req) && url.searchParams.get('key') !== config.adminKey) return send(res, 200, { ok: true });
     return send(res, 200, { ok: true, supplier_env: config.nivoda.env, shop_connected: config.shopify.configured,
-      ordering_enabled: config.nivoda.orderingEnabled, destination_set: !!config.nivoda.destinationId });
+      ordering_enabled: config.nivoda.orderingEnabled, destination_set: !!config.nivoda.destinationId, searches: warm.stats() });
   }
 
   // GET /diamonds?lab=1&shape=ROUND,OVAL&carat_min=1&carat_max=1.5&color=D,E&clarity=VS1&cut=EX&cert=IGI,GIA&sort=price&dir=asc&limit=24&offset=0
   if (req.method === 'GET' && url.pathname === '/diamonds') {
-    const p = url.searchParams;
-    const f = {
-      lab: p.get('lab') !== '0', shapes: list(p.get('shape')), caratMin: num(p.get('carat_min')), caratMax: num(p.get('carat_max')),
-      colors: list(p.get('color')), clarities: list(p.get('clarity')), cuts: list(p.get('cut')), labs: list(p.get('cert')),
-      hasImage: p.get('image') === '1', hasVideo: p.get('video') === '1', hasMedia: p.get('media') === '1',
-      sort: p.get('sort'), dir: p.get('dir'), limit: num(p.get('limit')), offset: num(p.get('offset')), count: p.get('count') !== '0',
-    };
-    const r = await cached('s:' + JSON.stringify(f), 60_000, () => nivoda.search(f));
+    const r = await warm.search(filters(url.searchParams));
     const items = await Promise.all(r.items.map(publicStone));
     return send(res, 200, { total: r.total, items }, { ...h, 'Cache-Control': 'public, max-age=60' });
   }
@@ -148,6 +160,12 @@ const server = http.createServer(async (req, res) => {
 server.listen(config.port, () => log('info', 'listening', { port: config.port, nivoda_env: config.nivoda.env, shopify: config.shopify.configured }));
 
 // ---------- background safety nets (only once the shop is connected) ----------
+// keep ring-page searches ready (first round right after start, then every minute checks what is due)
+if (process.env.WARM !== '0') {
+  setTimeout(() => warm.tick().catch(() => {}), 2000);
+  setInterval(() => warm.tick().catch(e => log('warn', 'warm tick failed', { error: e.message })), 60_000);
+}
+
 if (config.shopify.configured) {
   const every = (ms, fn) => setInterval(() => fn().catch(e => alert('background job failed', { error: e.message })), ms);
   every(6 * 3600 * 1000, () => reconcile(14));             // missed webhooks
