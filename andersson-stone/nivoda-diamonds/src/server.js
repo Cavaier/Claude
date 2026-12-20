@@ -1,4 +1,5 @@
 import http from 'node:http';
+import fs from 'node:fs';
 import { config } from './config.js';
 import { log, alert } from './log.js';
 import * as nivoda from './nivoda.js';
@@ -51,6 +52,11 @@ async function cached(key, ms, fn) {
 async function route(req, res, url) {
   const h = cors(req);
   if (req.method === 'OPTIONS') return send(res, 204, {}, h);
+
+  if (req.method === 'GET' && (url.pathname === '/try' || url.pathname === '/')) {
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    return res.end(fs.readFileSync(new URL('../public/try.html', import.meta.url)));
+  }
 
   if (url.pathname === '/health') {
     return send(res, 200, { ok: true, nivoda_env: config.nivoda.env, shopify_configured: config.shopify.configured,

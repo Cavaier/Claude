@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diamond search test</title>
+<style>
+:root{--bg:#faf9f7;--card:#fff;--ink:#1c1b19;--muted:#6f6a63;--line:#e6e2dc;--accent:#1c1b19;--ok:#2e7d4f;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#161514;--card:#201f1d;--ink:#f1eee9;--muted:#a39d94;--line:#34312d;--accent:#f1eee9}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:20px 16px 8px;max-width:1100px;margin:auto}h1{font-size:20px;margin:0 0 4px}header p{margin:0;color:var(--muted);font-size:13px}
+form{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;max-width:1100px;margin:auto}
+select,input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input{width:90px}button{background:var(--accent);color:var(--bg);border-color:var(--accent);cursor:pointer}
+#meta{max-width:1100px;margin:auto;padding:0 16px;color:var(--muted);font-size:13px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:12px 16px 40px;max-width:1100px;margin:auto}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer}
+.c .img{aspect-ratio:1;background:#eee center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:#999;font-size:12px}
+.c .b{padding:10px 12px}.t{font-weight:600}.s{color:var(--muted);font-size:13px}.p{font-size:17px;font-weight:600;margin-top:6px}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 32px)}
+dialog iframe{width:100%;aspect-ratio:1;border:0;border-radius:8px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:4px 0;border-bottom:1px solid var(--line)}td:first-child{color:var(--muted);width:45%}
+</style></head><body>
+<header><h1>Diamond search – API test</h1><p>Nivoda <b>test system</b> (not your real stock) · your markups, smoothed · prices in EUR the same way the shop calculates them. Nothing can be bought here.</p></header>
+<form id="f">
+<select name="lab"><option value="1">Lab grown</option><option value="0">Natural</option></select>
+<select name="shape"><option>ROUND</option><option>OVAL</option><option>EMERALD</option><option>PEAR</option><option>CUSHION</option><option>PRINCESS</option><option>RADIANT</option><option>MARQUISE</option><option>HEART</option><option>ASSCHER</option></select>
+<input name="carat_min" type="number" step="0.1" min="0" placeholder="ct from" value="1">
+<input name="carat_max" type="number" step="0.1" min="0" placeholder="ct to" value="1.5">
+<select name="sort"><option value="price">Price</option><option value="size">Carat</option><option value="color">Colour</option><option value="clarity">Clarity</option></select>
+<select name="dir"><option value="asc">Low → high</option><option value="desc">High → low</option></select>
+<label style="display:flex;align-items:center;gap:4px;font-size:14px"><input type="checkbox" name="image" value="1" style="width:auto"> with photo</label>
+<button>Search</button>
+</form>
+<div id="meta"></div><div id="grid"></div>
+<dialog id="d"><div id="dc"></div><p style="text-align:right;margin:12px 0 0"><button onclick="d.close()">Close</button></p></dialog>
+<script>
+const f=document.getElementById('f'),grid=document.getElementById('grid'),meta=document.getElementById('meta'),d=document.getElementById('d'),dc=document.getElementById('dc');
+const eur=n=>new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
+const cap=s=>s?s[0]+s.slice(1).toLowerCase():'';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let off=0;
+async function load(more){
+  if(!more){off=0;grid.innerHTML=''}
+  const p=new URLSearchParams(new FormData(f));[...p].forEach(([k,v])=>{if(v==='')p.delete(k)});p.set('limit',24);p.set('offset',off);
+  meta.textContent='Loading…';const t=performance.now();
+  try{const r=await fetch('/diamonds?'+p);const j=await r.json();
+    meta.textContent=`${j.total.toLocaleString('en')} stones · ${Math.round(performance.now()-t)} ms`;
+    for(const s of j.items){const c=document.createElement('div');c.className='c';
+      c.innerHTML=`<div class="img" style="${s.image?`background-image:url('${esc(s.image)}')`:''}">${s.image?'':'no photo'}</div><div class="b"><div class="t">${s.carat} ct ${cap(s.shape)}</div><div class="s">${esc(s.color)} · ${esc(s.clarity)} · ${esc(s.cut||'–')} · ${esc(s.certificate?.lab)}</div><div class="p">${eur(s.price)}</div></div>`;
+      c.onclick=()=>open(s.id);grid.appendChild(c)}
+    off+=j.items.length;
+    if(j.items.length===24){const b=document.createElement('button');b.textContent='Show more';b.style.gridColumn='1/-1';b.onclick=()=>{b.remove();load(true)};grid.appendChild(b)}
+  }catch(e){meta.textContent='Error: '+e.message}
+}
+async function open(id){
+  dc.innerHTML='Checking live availability…';d.showModal();
+  const s=await (await fetch('/diamonds/'+id)).json();
+  dc.innerHTML=`${s.video?`<iframe src="${esc(s.video)}" loading="lazy"></iframe>`:s.image?`<img src="${esc(s.image)}" style="width:100%;border-radius:8px">`:''}
+  <h2 style="margin:10px 0 2px;font-size:18px">${s.carat} ct ${cap(s.shape)} · ${s.lab?'Lab grown':'Natural'}</h2>
+  <div class="p">${eur(s.price)} <span class="s">($${s.price_usd})</span></div>
+  <p class="${s.available?'ok':'bad'}">${s.available?'● Available now':'● Not available'}${s.delivery_days?` · ships to Hong Kong in ${s.delivery_days[0]}–${s.delivery_days[1]} business days`:''}</p>
+  <table>${[['Colour',s.color],['Clarity',s.clarity],['Cut',s.cut],['Polish',s.polish],['Symmetry',s.symmetry],['Fluorescence',s.fluorescence],['Measurements (mm)',s.measurements],['Certificate',`${s.certificate?.lab||''} ${s.certificate?.number||''}`]].map(([k,v])=>`<tr><td>${k}</td><td>${esc(v||'–')}</td></tr>`).join('')}</table>`;
+}
+f.onsubmit=e=>{e.preventDefault();load()};load();
+</script></body></html>
