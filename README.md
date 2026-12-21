@@ -19,7 +19,7 @@ Statuses only ever come from the carrier data: never set them by hand.
 ## Railway
 Project `order-tracking`, deployed from branch `order-tracking` of this repo, as an always-on web service
 with a public domain.
-One service per store (e.g. `andersson-stone`), all running this same code with their own variables.
+One service per store (for Andersson Stone: service `tracking` in project `Andersson Stone`), all running this same code with their own variables.
 The order field "Tracking number (private)" (`private_shipping.tracking_number`) needs to be created
 once in each store.
 Variables per service: `SHOPIFY_STORE`, `SHOPIFY_CLIENT_ID`, `SHOPIFY_CLIENT_SECRET`, `TRACK17_KEY`,
