@@ -368,7 +368,106 @@ def post(o, new, when, eta, source):
     o["posted"] = new
 
 
+# ---------- documents for the customer account ----------
+# The customer account add-on can't read file references, so every run copies each order's certificate and
+# jewellery report card into one JSON field it can read: order_documents.account_docs.
+
+DOCS_FILE = ("... on GenericFile{url mimeType preview{image{url(transform:{maxWidth:600})}}} "
+             "... on MediaImage{image{url preview:url(transform:{maxWidth:600})}}")
+DOCS_Q = """query($q:String,$c:String){orders(first:50,after:$c,query:$q,sortKey:CREATED_AT,reverse:true){
+ pageInfo{hasNextPage endCursor}
+ nodes{id name
+  lineItems(first:30){nodes{title customAttributes{key value} product{productType}}}
+  certificates:metafield(namespace:"order_documents",key:"certificates"){references(first:10){nodes{%s}}}
+  reports:metafield(namespace:"order_documents",key:"jewellery_report"){references(first:10){nodes{%s}}}
+  cert_no:metafield(namespace:"order_documents",key:"certificate_number"){value}
+  report_no:metafield(namespace:"order_documents",key:"jewellery_report_number"){value}
+  account:metafield(namespace:"order_documents",key:"account_docs"){value}}}}""" % (DOCS_FILE, DOCS_FILE)
+
+
+def _diamond(s):
+    """Same reading of a diamond description as the tracking page."""
+    import re
+    s = s or ""
+    g = lambda rx: (re.search(rx, s, re.I) or [None, None])[1]
+    lab = re.search(r"\b(IGI|GIA|HRD)\b", s)
+    return {"carat": g(r"([\d.]+)\s*ct"), "shape": (g(r"ct\s+([a-z]+)") or "").lower() or None,
+            "lab_grown": bool(re.search(r"lab[\s-]*grown", s, re.I)), "colour": g(r"colou?r\s+([A-Z][A-Z+\-]*)"),
+            "clarity": g(r"clarity\s+([A-Z0-9]+)"), "lab": lab.group(1) if lab else None}
+
+
+def account_docs(o):
+    import re
+    stones = []
+    for li in o["lineItems"]["nodes"]:
+        if ((li.get("product") or {}).get("productType") or "").lower() == "diamond":
+            stones.append(li["title"])
+        for a in li["customAttributes"]:
+            if not a["key"].startswith("_") and re.search(r"diamond", a["key"], re.I) and re.search(r"ct", a["value"] or "", re.I):
+                stones.append(a["value"])
+    lab_grown = any(_diamond(x)["lab_grown"] for x in stones) or any(
+        re.search(r"lab[\s-]*grown", li["title"], re.I) for li in o["lineItems"]["nodes"])
+    nums = lambda mf: [n.strip() for n in ((mf or {}).get("value") or "").split(",") if n.strip()]
+    out = []
+    for kind, key, nkey in (("certificate", "certificates", "cert_no"), ("jewellery_report", "reports", "report_no")):
+        ns = nums(o.get(nkey))
+        for i, n in enumerate(((o.get(key) or {}).get("references") or {}).get("nodes", [])):
+            url = n.get("url") or (n.get("image") or {}).get("url")
+            if not url:
+                continue
+            prev = (n["image"].get("preview") or n["image"].get("url")) if n.get("image") else \
+                ((n.get("preview") or {}).get("image") or {}).get("url")
+            if prev and "/preview_images/document-" in prev:
+                prev = None  # Shopify's generic file icon, not a real preview
+            d = {"kind": kind, "url": url, "preview": prev, "number": ns[i] if i < len(ns) else None,
+                 "pdf": (n.get("mimeType") or "").endswith("pdf") or url.split("?")[0].lower().endswith(".pdf")}
+            if kind == "certificate":
+                dm = _diamond(stones[min(i, len(stones) - 1)]) if stones else {}
+                d.update({k: dm.get(k) for k in ("carat", "shape", "colour", "clarity")})
+                d["lab_grown"] = dm.get("lab_grown", lab_grown)
+                d["lab"] = dm.get("lab") or ("IGI" if d["lab_grown"] else None)
+            else:
+                d["lab_grown"] = lab_grown
+                d["lab"] = "IGI" if lab_grown else "HRD"
+            out.append(d)
+    return out
+
+
+def sync_account_docs():
+    since = (datetime.now(timezone.utc) - timedelta(days=int(os.environ.get("DOCS_LOOKBACK_DAYS", "400")))).strftime("%Y-%m-%d")
+    c, n = None, 0
+    while True:
+        d = gql(DOCS_Q, {"q": f"created_at:>={since}", "c": c})["orders"]
+        for o in d["nodes"]:
+            docs = account_docs(o)
+            new = json.dumps(docs, separators=(",", ":"), ensure_ascii=False) if docs else ""
+            old = (o.get("account") or {}).get("value") or ""
+            if new == old or (not new and not old):
+                continue
+            if DRY:
+                log(o["name"], "would update account documents:", len(docs)); continue
+            if new:
+                e = gql("mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}",
+                        {"m": [{"ownerId": o["id"], "namespace": "order_documents", "key": "account_docs",
+                                "type": "json", "value": new}]})["metafieldsSet"]["userErrors"]
+            else:
+                e = gql("mutation($m:[MetafieldIdentifierInput!]!){metafieldsDelete(metafields:$m){userErrors{message}}}",
+                        {"m": [{"ownerId": o["id"], "namespace": "order_documents", "key": "account_docs"}]})["metafieldsDelete"]["userErrors"]
+            if e:
+                log(o["name"], "account documents error", e); continue
+            n += 1
+            log(o["name"], f"account documents: {len(docs)}")
+        if not d["pageInfo"]["hasNextPage"]:
+            break
+        c = d["pageInfo"]["endCursor"]
+    return n
+
+
 def main():
+    try:
+        sync_account_docs()
+    except Exception as e:  # never let this stop the tracking below
+        log("account documents ERROR", repr(e)[:300])
     orders = orders_to_track()
     log(f"{len(orders)} orders with a private tracking number to follow" + (" (DRY RUN)" if DRY else "")
         + ("" if DHL_KEY else " (no DHL key: 17TRACK only)"))
