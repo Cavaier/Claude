@@ -1,0 +1,1 @@
+{"name":"as-account-app","private":true,"version":"1.0.0","workspaces":["extensions/*"],"scripts":{"shopify":"shopify"}}
