@@ -3,8 +3,10 @@
 
 Runs on a schedule (Railway cron). For every fulfilled order that has a private tracking number in the
 order metafield private_shipping.tracking_number it:
-  1. registers the number with 17TRACK once,
-  2. reads the latest carrier status from 17TRACK,
+  1. asks DHL's own tracking API first (when DHL_API_KEY is set): a number DHL knows is followed straight
+     from DHL, which is hours ahead of 17TRACK; the answer is remembered in private_shipping.carrier,
+  2. otherwise registers the number with 17TRACK once and reads the latest carrier status from 17TRACK
+     (DHL numbers that 17TRACK can't detect are registered as DHL Express),
   3. posts a neutral status (in transit, out for delivery, delivered, ...) to the Shopify fulfilment as a
      fulfilment event, once per status change.
 
@@ -16,6 +18,8 @@ Environment:
   SHOPIFY_CLIENT_ID        Admin API app credentials (client credentials grant)
   SHOPIFY_CLIENT_SECRET
   TRACK17_KEY              17TRACK API key
+  DHL_API_KEY              DHL "Shipment Tracking - Unified" API key (optional)
+  DHL_DAILY_LIMIT          DHL calls allowed per day (default 250, the API's starting limit)
   LOOKBACK_DAYS            orders created in the last N days are checked (default 90)
   DRY_RUN                  "1" = log only, change nothing
 """
@@ -27,6 +31,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 STORE = os.environ["SHOPIFY_STORE"]
 API = f"https://{STORE}/admin/api/2026-10/graphql.json"
@@ -34,6 +39,12 @@ T17 = "https://api.17track.net/track/v2.2"
 NS = "private_shipping"
 DRY = os.environ.get("DRY_RUN") == "1"
 LOOKBACK = int(os.environ.get("LOOKBACK_DAYS", "90"))
+DHL_URL = "https://api-eu.dhl.com/track/shipments"
+DHL_KEY = os.environ.get("DHL_API_KEY", "").strip()
+DHL_LIMIT = int(os.environ.get("DHL_DAILY_LIMIT", "250"))
+DHL_GAP = 5.5        # seconds between DHL calls (the API allows one call per 5 seconds)
+DHL_RECHECK = 6      # hours before a number DHL didn't know is asked again (new labels can take a while to appear)
+T17_DHL_EXPRESS = 100001
 
 # 17TRACK main status -> Shopify fulfilment event status (None = don't post)
 STATUS = {
@@ -101,7 +112,8 @@ ORDERS_Q = """query($q:String,$c:String){orders(first:50,after:$c,query:$q,sortK
   number:metafield(namespace:"%s",key:"tracking_number"){value}
   registered:metafield(namespace:"%s",key:"registered"){value}
   posted:metafield(namespace:"%s",key:"last_status"){value}
-  fulfillments(first:10){id status createdAt}}}}""" % (NS, NS, NS)
+  carrier:metafield(namespace:"%s",key:"carrier"){value}
+  fulfillments(first:10){id status createdAt}}}}""" % (NS, NS, NS, NS)
 
 
 def orders_to_track():
@@ -124,6 +136,7 @@ def orders_to_track():
             out.append({"id": o["id"], "name": o["name"], "number": num,
                         "registered": (o["registered"] or {}).get("value") == num,
                         "posted": p_status if p_num == num else "",
+                        "carrier": carrier_of((o["carrier"] or {}).get("value") or "", num),
                         "fulfillment": sorted(ful, key=lambda f: f["createdAt"])[-1]["id"]})
         if not d["pageInfo"]["hasNextPage"]:
             return out
@@ -141,18 +154,152 @@ def set_fields(order_id, fields):
         raise RuntimeError(e)
 
 
+def carrier_of(value, num):
+    """private_shipping.carrier: "<number>:dhl" or "<number>:other:<when DHL was last asked>"."""
+    n, _, rest = value.partition(":")
+    if n != num or not rest:
+        return {"kind": "", "checked": None}
+    kind, _, when = rest.partition(":")
+    try:
+        checked = datetime.fromisoformat(when) if when else None
+    except ValueError:
+        checked = None
+    return {"kind": kind, "checked": checked}
+
+
+# ---------- DHL ----------
+
+_dhl = {"day": None, "used": 0, "last": 0.0}
+
+
+def dhl_budget(n_wanted):
+    """How many DHL calls this run may make, spreading the daily limit over the rest of the day."""
+    now = datetime.now(timezone.utc)
+    if _dhl["day"] != now.date():
+        _dhl.update(day=now.date(), used=0)
+    left = DHL_LIMIT - _dhl["used"]
+    if left <= 0:
+        return 0
+    sync = max(1, int(os.environ.get("SYNC_MINUTES", "30")))
+    minutes_left = (24 * 60) - (now.hour * 60 + now.minute)
+    runs_left = max(1, -(-minutes_left // sync))
+    return min(n_wanted, max(1, left // runs_left))
+
+
+def dhl_get(num):
+    """The shipment from DHL's tracking API, or None when DHL doesn't know the number."""
+    wait = _dhl["last"] + DHL_GAP - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _dhl["last"] = time.time()
+    _dhl["used"] += 1
+    url = DHL_URL + "?" + urllib.parse.urlencode({"trackingNumber": num, "language": "en"})
+    req = urllib.request.Request(url, headers={"DHL-API-Key": DHL_KEY, "Accept": "application/json"})
+    try:
+        d = json.load(urllib.request.urlopen(req, timeout=60))
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    return (d.get("shipments") or [None])[0]
+
+
+def _text(*parts):
+    return " ".join(str(p or "") for p in parts).lower()
+
+
+def dhl_status(st):
+    """DHL status block -> Shopify fulfilment event status (None = don't post)."""
+    code = (st.get("statusCode") or "").lower()
+    txt = _text(st.get("status"), st.get("description"), st.get("statusDetailed"))
+    if code == "delivered":
+        return "DELIVERED"
+    if code == "failure":
+        if any(w in txt for w in ("attempt", "not delivered", "not at home", "recipient not", "unable to deliver")):
+            return "ATTEMPTED_DELIVERY"
+        return "DELAYED"
+    if code == "transit":
+        if any(w in txt for w in ("out for delivery", "out with courier", "with courier for delivery",
+                                  "with delivery courier", "out-for-delivery")):
+            return "OUT_FOR_DELIVERY"
+        if any(w in txt for w in ("ready for pick", "available for pick", "awaiting collection",
+                                  "ready for collection", "ready-for-pickup")):
+            return "READY_FOR_PICKUP"
+        return "IN_TRANSIT"
+    return None
+
+
+def dhl_time(v):
+    """DHL timestamps sometimes come without an offset; those are local time (Sweden for our parcels)."""
+    if not v:
+        return None
+    try:
+        t = datetime.fromisoformat(v.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=ZoneInfo("Europe/Stockholm"))
+    return t.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+
+
+def follow_dhl(orders):
+    """Updates the orders DHL knows; returns the ones left for 17TRACK."""
+    if not DHL_KEY:
+        return orders
+    now = datetime.now(timezone.utc)
+    ask = [o for o in orders if o["carrier"]["kind"] == "dhl" or not o["carrier"]["kind"]
+           or (o["carrier"]["kind"] == "other" and (o["carrier"]["checked"] is None
+               or now - o["carrier"]["checked"] > timedelta(hours=DHL_RECHECK)))]
+    # known DHL parcels first, then numbers never asked
+    ask.sort(key=lambda o: 0 if o["carrier"]["kind"] == "dhl" else 1)
+    ask = ask[:dhl_budget(len(ask))]
+    rest = []
+    for o in orders:
+        if o not in ask:
+            rest.append(o); continue
+        try:
+            sh = dhl_get(o["number"])
+        except Exception as e:
+            log(o["name"], "DHL error", repr(e)[:200]); rest.append(o); continue
+        if sh is None:
+            if o["carrier"]["kind"] != "other":
+                log(o["name"], "not a DHL number, following it with 17TRACK")
+            set_fields(o["id"], {"carrier": f"{o['number']}:other:{now.isoformat()}"})
+            o["carrier"] = {"kind": "other", "checked": now}
+            rest.append(o); continue
+        if o["carrier"]["kind"] != "dhl":
+            set_fields(o["id"], {"carrier": f"{o['number']}:dhl"})
+            o["carrier"] = {"kind": "dhl", "checked": now}
+            log(o["name"], "DHL number, following it with DHL")
+        st = sh.get("status") or {}
+        tf = sh.get("estimatedDeliveryTimeFrame") or {}
+        eta = sh.get("estimatedTimeOfDelivery") or tf.get("estimatedThrough") or tf.get("estimatedFrom")
+        post(o, dhl_status(st), dhl_time(st.get("timestamp")), dhl_time(eta), "DHL")
+    return rest
+
+
+# ---------- 17TRACK ----------
+
 def register(orders):
     todo = [o for o in orders if not o["registered"]]
     for i in range(0, len(todo), 40):
         batch = todo[i:i + 40]
-        # 17TRACK detects the carrier from the number
-        body = [{"number": o["number"]} for o in batch]
+        # 17TRACK detects the carrier from the number; numbers DHL confirmed are registered as DHL Express
+        body = [{"number": o["number"], **({"carrier": T17_DHL_EXPRESS} if o["carrier"]["kind"] == "dhl" else {})}
+                for o in batch]
         if DRY:
             log("would register", [o["name"] for o in batch]); continue
         d = t17("register", body)
         ok = {a["number"] for a in d.get("accepted", [])}
         # -18019901 = already registered: fine
         ok |= {r["number"] for r in d.get("rejected", []) if r.get("error", {}).get("code") == -18019901}
+        # carrier not detected: a 10-digit number is DHL Express's format, so try that
+        retry = [r["number"] for r in d.get("rejected", [])
+                 if r.get("error", {}).get("code") == -18019903 and r["number"].isdigit() and len(r["number"]) == 10]
+        if retry:
+            d2 = t17("register", [{"number": n, "carrier": T17_DHL_EXPRESS} for n in retry])
+            ok |= {a["number"] for a in d2.get("accepted", [])}
+            ok |= {r["number"] for r in d2.get("rejected", []) if r.get("error", {}).get("code") == -18019901}
         for r in d.get("rejected", []):
             if r["number"] not in ok:
                 log("17TRACK rejected", r["number"][-4:], r.get("error"))
@@ -171,29 +318,36 @@ def update(orders):
         for o in batch:
             ti = info.get(o["number"]) or {}
             main = (ti.get("latest_status") or {}).get("status")
-            new = STATUS.get(main)
-            if not new or new == o["posted"]:
-                continue
-            # don't step backwards (e.g. a late "in transit" scan after "out for delivery"), except to delivered
-            if o["posted"] in ORDER and new != "DELIVERED" and ORDER.index(new) < ORDER.index(o["posted"]) \
-                    and new not in ("DELAYED", "ATTEMPTED_DELIVERY"):
-                continue
             ev = ti.get("latest_event") or {}
-            when = ev.get("time_utc") or ev.get("time_iso") or datetime.now(timezone.utc).isoformat()
-            log(o["name"], o["posted"] or "-", "->", new, "(dry run)" if DRY else "")
-            if DRY:
-                continue
-            e = {"fulfillmentId": o["fulfillment"], "status": new, "happenedAt": when}
-            # the carrier's expected delivery date, when it gives one (shown on the tracking page)
             eta = ((ti.get("time_metrics") or {}).get("estimated_delivery_date") or {}).get("to")
-            if eta and new != "DELIVERED":
-                e["estimatedDeliveryAt"] = eta
-            r = gql("""mutation($e:FulfillmentEventInput!){fulfillmentEventCreate(fulfillmentEvent:$e){
-                        fulfillmentEvent{id} userErrors{field message}}}""", {"e": e})
-            err = r["fulfillmentEventCreate"]["userErrors"]
-            if err:
-                log(o["name"], "event error", err); continue
-            set_fields(o["id"], {"last_status": f"{o['number']}:{new}"})
+            post(o, STATUS.get(main), ev.get("time_utc") or ev.get("time_iso"), eta, "17TRACK")
+
+
+# ---------- Shopify ----------
+
+def post(o, new, when, eta, source):
+    """Posts a status change to the Shopify fulfilment. Only carrier data moves the status, never a guess."""
+    if not new or new == o["posted"]:
+        return
+    # don't step backwards (e.g. a late "in transit" scan after "out for delivery"), except to delivered
+    if o["posted"] in ORDER and new != "DELIVERED" and ORDER.index(new) < ORDER.index(o["posted"]) \
+            and new not in ("DELAYED", "ATTEMPTED_DELIVERY"):
+        return
+    when = when or datetime.now(timezone.utc).isoformat()
+    log(o["name"], o["posted"] or "-", "->", new, f"({source})", "(dry run)" if DRY else "")
+    if DRY:
+        return
+    e = {"fulfillmentId": o["fulfillment"], "status": new, "happenedAt": when}
+    # the carrier's expected delivery date, when it gives one (shown on the tracking page)
+    if eta and new != "DELIVERED":
+        e["estimatedDeliveryAt"] = eta
+    r = gql("""mutation($e:FulfillmentEventInput!){fulfillmentEventCreate(fulfillmentEvent:$e){
+                fulfillmentEvent{id} userErrors{field message}}}""", {"e": e})
+    err = r["fulfillmentEventCreate"]["userErrors"]
+    if err:
+        log(o["name"], "event error", err); return
+    set_fields(o["id"], {"last_status": f"{o['number']}:{new}"})
+    o["posted"] = new
 
 
 def main():
@@ -203,10 +357,13 @@ def main():
     except Exception as e:
         log("17TRACK key check failed:", repr(e))
     orders = orders_to_track()
-    log(f"{len(orders)} orders with a private tracking number to follow" + (" (DRY RUN)" if DRY else ""))
+    log(f"{len(orders)} orders with a private tracking number to follow" + (" (DRY RUN)" if DRY else "")
+        + ("" if DHL_KEY else " (no DHL key: 17TRACK only)"))
     if orders:
-        register(orders)
-        update(orders)
+        rest = follow_dhl(orders)
+        if rest:
+            register(rest)
+            update(rest)
 
 
 if __name__ == "__main__":
