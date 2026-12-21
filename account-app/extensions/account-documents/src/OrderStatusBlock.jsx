@@ -1,5 +1,6 @@
 import '@shopify/ui-extensions/preact';
 import {render} from 'preact';
+import {useEffect, useState} from 'preact/hooks';
 
 // Documents (diamond certificates, jewellery report cards) for one order.
 // The tracking service writes them to the order metafield order_documents.account_docs.
@@ -19,14 +20,8 @@ export default async () => {
   render(<Extension />, document.body);
 };
 
-function readDocs() {
-  const entries = shopify.appMetafields.value || [];
-  const entry = entries.find(
-    (e) => e.target?.type === 'order' && e.metafield?.namespace === 'order_documents' && e.metafield?.key === 'account_docs',
-  );
-  if (!entry) return [];
+function parseDocs(v) {
   try {
-    const v = entry.metafield.value;
     const list = typeof v === 'string' ? JSON.parse(v) : v;
     return Array.isArray(list) ? list.filter((d) => d && d.url) : [];
   } catch (e) {
@@ -34,9 +29,39 @@ function readDocs() {
   }
 }
 
+// Fallback: read the same order metafield through the Customer Account API.
+async function fetchDocs() {
+  const id = shopify.order?.value?.id;
+  if (!id) return [];
+  const res = await fetch('shopify://customer-account/api/2026-10/graphql.json', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      query: 'query($id:ID!){order(id:$id){metafield(namespace:"order_documents",key:"account_docs"){value}}}',
+      variables: {id},
+    }),
+  });
+  const json = await res.json();
+  return parseDocs(json?.data?.order?.metafield?.value);
+}
+
+function readDocs() {
+  const entries = shopify.appMetafields.value || [];
+  const entry = entries.find(
+    (e) => e.target?.type === 'order' && e.metafield?.namespace === 'order_documents' && e.metafield?.key === 'account_docs',
+  );
+  return entry ? parseDocs(entry.metafield.value) : [];
+}
+
 function Extension() {
   const t = (k, o) => shopify.i18n.translate(k, o);
-  const docs = readDocs();
+  const local = readDocs();
+  const [remote, setRemote] = useState([]);
+  useEffect(() => {
+    if (local.length) return;
+    fetchDocs().then(setRemote).catch(() => setRemote([]));
+  }, []);
+  const docs = local.length ? local : remote;
   if (!docs.length) return null;
   return (
     <s-section heading={t('heading')}>

@@ -22,6 +22,7 @@ target = "customer-account.order-status.cart-line-list.render-after"
 [[extensions.metafields]]
 namespace = "order_documents"
 key = "account_docs"
+owner_type = "ORDER"
 
 [extensions.capabilities]
 # Gives your extension access to directly query Shopify’s storefront API.
