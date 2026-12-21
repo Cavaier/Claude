@@ -43,7 +43,9 @@ DHL_URL = "https://api-eu.dhl.com/track/shipments"
 DHL_KEY = os.environ.get("DHL_API_KEY", "").strip()
 DHL_LIMIT = int(os.environ.get("DHL_DAILY_LIMIT", "250"))
 DHL_GAP = 5.5        # seconds between DHL calls (the API allows one call per 5 seconds)
-DHL_RECHECK = 6      # hours before a number DHL didn't know is asked again (new labels can take a while to appear)
+DHL_RECHECK = 6      # hours before a number DHL didn't know is asked again
+DHL_WAIT = 12        # hours a new number DHL doesn't know yet waits before 17TRACK (which costs) is used;
+                     # new DHL labels can take a while to appear in DHL's system
 T17_DHL_EXPRESS = 100001
 
 # 17TRACK main status -> Shopify fulfilment event status (None = don't post)
@@ -155,7 +157,8 @@ def set_fields(order_id, fields):
 
 
 def carrier_of(value, num):
-    """private_shipping.carrier: "<number>:dhl" or "<number>:other:<when DHL was last asked>"."""
+    """private_shipping.carrier: "<number>:dhl", "<number>:new:<when DHL first didn't know it>"
+    or "<number>:other:<when DHL was last asked>"."""
     n, _, rest = value.partition(":")
     if n != num or not rest:
         return {"kind": "", "checked": None}
@@ -243,31 +246,46 @@ def dhl_time(v):
 
 
 def follow_dhl(orders):
-    """Updates the orders DHL knows; returns the ones left for 17TRACK."""
+    """Updates the orders DHL knows; returns the ones left for 17TRACK.
+
+    17TRACK costs money and DHL is free, so a number DHL knows never goes to 17TRACK (on a DHL outage or an
+    empty daily budget it simply waits for the next run), and a new number only goes there once DHL still
+    hasn't known it for DHL_WAIT hours."""
     if not DHL_KEY:
         return orders
     now = datetime.now(timezone.utc)
-    ask = [o for o in orders if o["carrier"]["kind"] == "dhl" or not o["carrier"]["kind"]
-           or (o["carrier"]["kind"] == "other" and (o["carrier"]["checked"] is None
-               or now - o["carrier"]["checked"] > timedelta(hours=DHL_RECHECK)))]
-    # known DHL parcels first, then numbers never asked
-    ask.sort(key=lambda o: 0 if o["carrier"]["kind"] == "dhl" else 1)
+    kind = lambda o: o["carrier"]["kind"]
+    due = lambda o: kind(o) in ("dhl", "", "new") or (kind(o) == "other" and (
+        o["carrier"]["checked"] is None or now - o["carrier"]["checked"] > timedelta(hours=DHL_RECHECK)))
+    ask = sorted([o for o in orders if due(o)], key=lambda o: {"dhl": 0, "": 1, "new": 2}.get(kind(o), 3))
     ask = ask[:dhl_budget(len(ask))]
     rest = []
     for o in orders:
         if o not in ask:
-            rest.append(o); continue
+            if kind(o) == "other":
+                rest.append(o)   # 17TRACK only for numbers DHL doesn't know
+            continue
         try:
             sh = dhl_get(o["number"])
         except Exception as e:
-            log(o["name"], "DHL error", repr(e)[:200]); rest.append(o); continue
+            log(o["name"], "DHL error, trying again next run", repr(e)[:200])
+            if kind(o) == "other":
+                rest.append(o)
+            continue
         if sh is None:
-            if o["carrier"]["kind"] != "other":
-                log(o["name"], "not a DHL number, following it with 17TRACK")
-            set_fields(o["id"], {"carrier": f"{o['number']}:other:{now.isoformat()}"})
-            o["carrier"] = {"kind": "other", "checked": now}
-            rest.append(o); continue
-        if o["carrier"]["kind"] != "dhl":
+            first = o["carrier"]["checked"] if kind(o) == "new" else now
+            if kind(o) == "other" or (first and now - first > timedelta(hours=DHL_WAIT)):
+                if kind(o) != "other":
+                    log(o["name"], f"DHL hasn't known it for {DHL_WAIT} hours: following it with 17TRACK")
+                set_fields(o["id"], {"carrier": f"{o['number']}:other:{now.isoformat()}"})
+                o["carrier"] = {"kind": "other", "checked": now}
+                rest.append(o)
+            elif kind(o) != "new":
+                log(o["name"], "DHL doesn't know it yet, asking again next run")
+                set_fields(o["id"], {"carrier": f"{o['number']}:new:{now.isoformat()}"})
+                o["carrier"] = {"kind": "new", "checked": now}
+            continue
+        if kind(o) != "dhl":
             set_fields(o["id"], {"carrier": f"{o['number']}:dhl"})
             o["carrier"] = {"kind": "dhl", "checked": now}
             log(o["name"], "DHL number, following it with DHL")
@@ -351,19 +369,18 @@ def post(o, new, when, eta, source):
 
 
 def main():
-    try:  # also verifies the 17TRACK key on every run
-        q = t17("getquota", {})
-        log(f"17TRACK quota: {q.get('quota_remain')} of {q.get('quota_total')} left")
-    except Exception as e:
-        log("17TRACK key check failed:", repr(e))
     orders = orders_to_track()
     log(f"{len(orders)} orders with a private tracking number to follow" + (" (DRY RUN)" if DRY else "")
         + ("" if DHL_KEY else " (no DHL key: 17TRACK only)"))
-    if orders:
-        rest = follow_dhl(orders)
-        if rest:
-            register(rest)
-            update(rest)
+    rest = follow_dhl(orders) if orders else []
+    if rest:  # 17TRACK costs: only reached for numbers DHL doesn't know
+        try:
+            q = t17("getquota", {})
+            log(f"17TRACK quota: {q.get('quota_remain')} of {q.get('quota_total')} left")
+        except Exception as e:
+            log("17TRACK key check failed:", repr(e))
+        register(rest)
+        update(rest)
 
 
 if __name__ == "__main__":

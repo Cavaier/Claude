@@ -13,7 +13,10 @@ and "delivered" emails, without ever seeing the carrier's tracking number or rou
 `DHL_API_KEY` is set; DHL is hours ahead of 17TRACK) and falls back to 17TRACK for other carriers, then posts each new status
 (in transit, out for delivery, delivered, delayed...) to the order as a Shopify fulfilment event.
 Progress is stored on the order in `private_shipping.registered`, `private_shipping.last_status` and
-`private_shipping.carrier` (`<number>:dhl`, or `<number>:other:<time>` when DHL didn't know it; asked again after 6 hours).
+`private_shipping.carrier` (`<number>:dhl`; `<number>:new:<time>` while DHL doesn't know a new number yet;
+`<number>:other:<time>` once DHL still hasn't known it for 12 hours, asked again every 6 hours).
+17TRACK costs and DHL is free: a number DHL knows never goes to 17TRACK, not even during a DHL outage
+(it waits for the next run), and 17TRACK isn't called at all while every parcel is DHL.
 Statuses only ever come from the carrier data: never set them by hand.
 
 ## Railway
