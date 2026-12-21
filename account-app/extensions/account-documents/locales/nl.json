@@ -1,0 +1,25 @@
+{
+  "heading": "Je documenten",
+  "number": "{{lab}} nr. {{number}}",
+  "decimal": ",",
+  "certificate": "Diamantcertificaat",
+  "jewellery_report": "Sieradencertificaat",
+  "download_pdf": "PDF downloaden",
+  "download": "Downloaden",
+  "view": "Bekijken",
+  "verify": "Controleren op {{site}}",
+  "lab_grown": "Labgemaakt",
+  "natural": "Natuurlijk",
+  "shape": {
+    "round": "Rond",
+    "oval": "Ovaal",
+    "emerald": "Smaragd",
+    "princess": "Prinses",
+    "pear": "Peer",
+    "cushion": "Cushion",
+    "radiant": "Radiant",
+    "marquise": "Marquise",
+    "asscher": "Asscher",
+    "heart": "Hart"
+  }
+}

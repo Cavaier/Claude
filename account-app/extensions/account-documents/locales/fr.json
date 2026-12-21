@@ -1,0 +1,25 @@
+{
+  "heading": "Vos documents",
+  "number": "{{lab}} n° {{number}}",
+  "decimal": ",",
+  "certificate": "Certificat du diamant",
+  "jewellery_report": "Certificat joaillier",
+  "download_pdf": "Télécharger le PDF",
+  "download": "Télécharger",
+  "view": "Voir",
+  "verify": "Vérifier sur {{site}}",
+  "lab_grown": "De laboratoire",
+  "natural": "Naturel",
+  "shape": {
+    "round": "Rond",
+    "oval": "Ovale",
+    "emerald": "Émeraude",
+    "princess": "Princesse",
+    "pear": "Poire",
+    "cushion": "Coussin",
+    "radiant": "Radiant",
+    "marquise": "Marquise",
+    "asscher": "Asscher",
+    "heart": "Cœur"
+  }
+}

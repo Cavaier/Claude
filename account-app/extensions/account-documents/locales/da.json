@@ -1,0 +1,25 @@
+{
+  "heading": "Dine dokumenter",
+  "number": "{{lab}} nr. {{number}}",
+  "decimal": ",",
+  "certificate": "Diamantcertifikat",
+  "jewellery_report": "Smykkecertifikat",
+  "download_pdf": "Download PDF",
+  "download": "Download",
+  "view": "Vis",
+  "verify": "Verificér på {{site}}",
+  "lab_grown": "Laboratoriedyrket",
+  "natural": "Naturlig",
+  "shape": {
+    "round": "Rund",
+    "oval": "Oval",
+    "emerald": "Smaragd",
+    "princess": "Prinsesse",
+    "pear": "Dråbe",
+    "cushion": "Cushion",
+    "radiant": "Radiant",
+    "marquise": "Marquise",
+    "asscher": "Asscher",
+    "heart": "Hjerte"
+  }
+}

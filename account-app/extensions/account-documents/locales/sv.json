@@ -1,0 +1,25 @@
+{
+  "heading": "Dina dokument",
+  "number": "{{lab}} nr {{number}}",
+  "decimal": ",",
+  "certificate": "Diamantcertifikat",
+  "jewellery_report": "Smyckescertifikat",
+  "download_pdf": "Ladda ner PDF",
+  "download": "Ladda ner",
+  "view": "Visa",
+  "verify": "Verifiera på {{site}}",
+  "lab_grown": "Labbodlad",
+  "natural": "Naturlig",
+  "shape": {
+    "round": "Rund",
+    "oval": "Oval",
+    "emerald": "Smaragd",
+    "princess": "Prinsess",
+    "pear": "Droppe",
+    "cushion": "Kudde",
+    "radiant": "Radiant",
+    "marquise": "Markis",
+    "asscher": "Asscher",
+    "heart": "Hjärta"
+  }
+}

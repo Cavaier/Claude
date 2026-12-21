@@ -1,0 +1,25 @@
+{
+  "heading": "Ihre Dokumente",
+  "number": "{{lab}}-Nr. {{number}}",
+  "decimal": ",",
+  "certificate": "Diamantzertifikat",
+  "jewellery_report": "Schmuckzertifikat",
+  "download_pdf": "PDF herunterladen",
+  "download": "Herunterladen",
+  "view": "Ansehen",
+  "verify": "Auf {{site}} prüfen",
+  "lab_grown": "Labordiamant",
+  "natural": "Naturdiamant",
+  "shape": {
+    "round": "Rund",
+    "oval": "Oval",
+    "emerald": "Smaragd",
+    "princess": "Prinzess",
+    "pear": "Tropfen",
+    "cushion": "Kissen",
+    "radiant": "Radiant",
+    "marquise": "Marquise",
+    "asscher": "Asscher",
+    "heart": "Herz"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "heading": "Your documents",
+  "number": "{{lab}} no. {{number}}",
+  "decimal": ".",
+  "certificate": "Diamond certificate",
+  "jewellery_report": "Jewellery report card",
+  "download_pdf": "Download PDF",
+  "download": "Download",
+  "view": "View",
+  "verify": "Verify on {{site}}",
+  "lab_grown": "Lab-grown",
+  "natural": "Natural",
+  "shape": {
+    "round": "Round",
+    "oval": "Oval",
+    "emerald": "Emerald",
+    "princess": "Princess",
+    "pear": "Pear",
+    "cushion": "Cushion",
+    "radiant": "Radiant",
+    "marquise": "Marquise",
+    "asscher": "Asscher",
+    "heart": "Heart"
+  }
+}
