@@ -293,49 +293,7 @@ def follow_dhl(orders):
         tf = sh.get("estimatedDeliveryTimeFrame") or {}
         eta = sh.get("estimatedTimeOfDelivery") or tf.get("estimatedThrough") or tf.get("estimatedFrom")
         post(o, dhl_status(st), dhl_time(st.get("timestamp")), dhl_time(eta), "DHL")
-        if o["posted"] == "DELIVERED":
-            save_pod(o["id"], o["name"], o["number"], sh)
     return rest
-
-
-# ---------- DHL proof of delivery ----------
-# Saved once per delivered DHL parcel in private_shipping.proof_of_delivery (JSON, admin only).
-
-def save_pod(order_id, name, num, sh):
-    det = sh.get("details") or {}
-    pod = det.get("proofOfDelivery") or {}
-    val = {"number": num, "checked": datetime.now(timezone.utc).isoformat(),
-           "timestamp": pod.get("timestamp"), "document_url": pod.get("documentUrl"),
-           "signature_url": pod.get("signatureUrl"), "signed_by": (pod.get("signed") or {}).get("name"),
-           "available": det.get("proofOfDeliverySignedAvailable"), "raw_keys": sorted(pod.keys())}
-    log(name, "proof of delivery:", "document" if val["document_url"] else "no document",
-        "/ signature" if val["signature_url"] else "", "keys:", ",".join(val["raw_keys"]) or "-",
-        "/ detail keys:", ",".join(sorted(det.keys())) or "-")
-    if DRY:
-        return
-    gql("mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}",
-        {"m": [{"ownerId": order_id, "namespace": NS, "key": "proof_of_delivery", "type": "json",
-                "value": json.dumps(val)}]})
-
-
-def pod_backfill():
-    """Delivered DHL parcels that have no proof of delivery saved yet (one DHL call each, once)."""
-    since = (datetime.now(timezone.utc) - timedelta(days=LOOKBACK)).strftime("%Y-%m-%d")
-    q = """query($q:String){orders(first:50,query:$q,sortKey:CREATED_AT,reverse:true){nodes{id name
-      posted:metafield(namespace:"%s",key:"last_status"){value}
-      carrier:metafield(namespace:"%s",key:"carrier"){value}
-      pod:metafield(namespace:"%s",key:"proof_of_delivery"){value}}}}""" % (NS, NS, NS)
-    calls = 0
-    for o in gql(q, {"q": f"created_at:>={since}"})["orders"]["nodes"]:
-        num, _, st = ((o["posted"] or {}).get("value") or "").partition(":")
-        if st != "DELIVERED" or o["pod"] or not ((o["carrier"] or {}).get("value") or "").endswith(":dhl"):
-            continue
-        if calls >= 5 or dhl_budget(1) < 1:   # a few per run, within the daily DHL limit
-            return
-        calls += 1
-        sh = dhl_get(num)
-        if sh:
-            save_pod(o["id"], o["name"], num, sh)
 
 
 # ---------- 17TRACK ----------
@@ -514,11 +472,6 @@ def main():
     log(f"{len(orders)} orders with a private tracking number to follow" + (" (DRY RUN)" if DRY else "")
         + ("" if DHL_KEY else " (no DHL key: 17TRACK only)"))
     rest = follow_dhl(orders) if orders else []
-    if DHL_KEY:
-        try:
-            pod_backfill()
-        except Exception as e:
-            log("proof of delivery ERROR", repr(e)[:300])
     if rest:  # 17TRACK costs: only reached for numbers DHL doesn't know
         try:
             q = t17("getquota", {})
