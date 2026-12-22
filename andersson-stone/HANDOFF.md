@@ -25,6 +25,8 @@ Read this first when continuing Andersson Stone work in a new session or channel
 
 - **Shared negative list:** "AS \| Shared negatives", ID 12269552252, about 245 phrase terms. Attached to all campaigns.
 - **Conversions:** the Google & YouTube app actions. "Google Shopping App Purchase" is primary.
+- **SH-DE | Engagement Rings, first days (20–22 Dec):** 3,015 impressions, 58 clicks, 343 kr, CPC about 5.9 kr, CTR 1.9%, 97% mobile, 1 add to cart, 0 sales. About 40% of search-term spend was Turkish searches from Germany → **22 Dec (owner approved): 24 Turkish phrase-match negatives added on this campaign only** (yüzük, tek taş, tektaş, pırlanta, baget, fiyat…, altın, nişan, alyans, elmas, markiz, kadın, bayan, modelleri, plus spellings without Turkish letters). Checked against the 548 real search terms: blocks only the 74 Turkish ones. Next check about 2 Jan. Also seen in search terms, not acted on: competitor "77 diamonds", Spanish/Italian searches.
+- Google Ads API: v22 is retired, use v23 (`gads.py v23`; build_campaigns.py updated).
 - **Known bug in SH-DE price tiers:** the item-ID listing groups were built as `shopify_zz_<productId>_<variantId>` from Shopify IDs. These **don't match** the feed's real offer IDs, so the tier nodes matched nothing and everything fell into the 7 kr "everything else" node. If you rebuild tiers, read the real `offerId` values from Merchant Center.
 
 ### Results 11–24 Oct

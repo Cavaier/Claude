@@ -33,7 +33,7 @@ assert not conf, conf
 def R(kind,i): return f"customers/{CID}/{kind}/{i}"
 def post(ops):
     body={"mutateOperations":ops,"partialFailure":False}
-    req=urllib.request.Request(f"https://googleads.googleapis.com/v22/customers/{CID}/googleAds:mutate",data=json.dumps(body).encode(),method="POST",
+    req=urllib.request.Request(f"https://googleads.googleapis.com/v23/customers/{CID}/googleAds:mutate",data=json.dumps(body).encode(),method="POST",
         headers={"Authorization":"Bearer "+token(),"login-customer-id":LOGIN,"Content-Type":"application/json"})
     try: return 200, json.load(urllib.request.urlopen(req))
     except urllib.error.HTTPError as e: return e.code, e.read().decode()[:4000]
