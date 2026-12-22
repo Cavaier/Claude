@@ -21,6 +21,7 @@ Read this first when continuing Andersson Stone work in a new session or channel
 | S-SE / S-DE / S-NL / S-DK \| Non-brand (Search) | 24348441967 / 24342394688 / 24342393722 / 24342393731 | **Paused 22 Oct** | Manual CPC, exact + phrase. Budgets when paused: DE 200, SE 150, DK 100, NL 50 kr/day. |
 | SH-DE \| Earrings (Standard Shopping) | 24380363469 | Paused (by someone else, late Oct) | Lifetime 7 impressions, 0 clicks. Earrings were deleted 23 Oct and are back in Shopify since mid-Dec. Leave it paused. |
 | **SH-DE \| Engagement Rings** (Standard Shopping) | 24660920308 | **ENABLED 20 Dec** (owner chose to start now rather than 2 Jan) | Germany presence, feed label `EUR_106462478667`, budget `16186845104` 150 kr/day, manual CPC, shared negatives attached. Ad group `206808501590`: custom_label_0 `forlovningsring` 8 kr, `ring` 4 kr (raised from 6/2 on 20 Dec), everything else excluded. |
+| **SH-SE \| Engagement Rings** (Standard Shopping) | 24666656098 | **ENABLED 22 Dec** (owner asked for it active, same budget as Germany) | Copy of SH-DE: Sweden presence, feed label `SEK_115939410251`, own budget `16201223752` 150 kr/day, manual CPC, shared negatives. Ad group `201352551525`: `forlovningsring` 8 kr, `ring` 4 kr, rest excluded. 1,560 + 4,418 variants eligible at launch. |
 | PMAX | 23460547174 | Paused | Old campaign; leave it. |
 
 - **Shared negative list:** "AS \| Shared negatives", ID 12269552252, about 245 phrase terms. Attached to all campaigns.
