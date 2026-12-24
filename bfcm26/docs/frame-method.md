@@ -21,4 +21,4 @@ Reference: Vacier (Meta page 106321194484973, e.g. ad 1434993722012175). Use thi
 
 **Export check (every video):** must be H.264 High, `yuv420p`, level 4.1. `yuv444p` / "High 4:4:4" does not play on phones, in browsers or in Claude (happened on the W S13 film). Verify with `ffprobe -show_entries stream=profile,pix_fmt` before sending.
 
-**Campaign look (Eli, Dec 24):** near-raw colour reads as unpolished. Finish films like a paid campaign: deep bronze skin, espresso shadows, ivory (not burnt) highlights, gold that pops, soft highlight glow, fine grain. Tools: `video-ad/look.py` (LUT, gamma 1.0–1.45 by brightness) and `video-ad/build_campaign.sh`. Choose clips shot in shade or controlled light; burnt-out walls and sky cannot be rescued.
+**Rejected looks (Eli, Dec 24):** W S13 v2 (near-raw, burnt-out sunlit walls) read as unpolished; v3 (three cuts, heavy brown/bronze LUT) was rejected outright. Do not use `video-ad/look.py` or `build_campaign.sh` as a default. Go back to the approved recipe: one slow take, close on the jewellery, soft light, light natural grade.
