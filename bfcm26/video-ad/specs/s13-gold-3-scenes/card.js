@@ -1,6 +1,6 @@
-// node card.js <out.png> : white logo 150 px, centred at y 1480, soft shadow
+// node card.js <out.png> : white logo 200 px, centred at y 1480, soft shadow
 const { chromium } = require('playwright'), fs=require('fs'), path=require('path');
 (async()=>{ const svg=fs.readFileSync(path.join(__dirname,'../../../brand/cavaier-logo-white.svg')).toString('base64');
 const b=await chromium.launch(), p=await b.newPage({viewport:{width:1080,height:1920}});
-await p.setContent(`<body style="margin:0;background:transparent"><img src="data:image/svg+xml;base64,${svg}" style="position:absolute;left:465px;top:1480px;width:150px;transform:translateY(-50%);filter:drop-shadow(0 0 14px rgba(50,30,20,.45))">`);
+await p.setContent(`<body style="margin:0;background:transparent"><img src="data:image/svg+xml;base64,${svg}" style="position:absolute;left:440px;top:1480px;width:200px;transform:translateY(-50%);filter:drop-shadow(0 0 14px rgba(50,30,20,.45))">`);
 await p.waitForTimeout(300); await p.screenshot({path:process.argv[2],omitBackground:true}); await b.close(); })();
