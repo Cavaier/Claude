@@ -71,6 +71,7 @@ the Speed Ads branch): `STYLE.md` (short rules), `cards4.js` (text), `grade.py` 
 
   | Folder | Content | fps |
   |---|---|---|
+  | Women / Session 13 / Video (77, folder 674169ee-e98d-4fbe-9568-694092c5cadc) | stone house with stairs: **black** stack + white linen (C0379–C0417, C8780–C8796), **gold** stack + dark brown dress in hard sun (C8797–C8814), gold + white (C0418, C8778–C8779); b-roll/wide C0413, C0414, C0389, C8809, C8810; 3840×2160 shot vertical | **100** |
   | Women / Session 11 / Video / **Black** (141) | black chains + black cuff, white boucle, white wall, charcoal dress; studio, flat camera footage | 25 |
   | Women / Session 11 / Video / **Gold** (73) | gold chains + gold cuff, white top, boucle; studio, flat | 25 |
   | Women / Session 10 / Video (331, folder 848d2d86-d18d-43c9-90e0-8cf1578f8784) | sunny beach, 1080×1920 already contrasty: gold stack + white dress (C0573–C0752), black chains + black top (C0753–C0904) | 50 → `build6.sh` (real frames 2x slower) + `GRADE_SRC=graded` |
