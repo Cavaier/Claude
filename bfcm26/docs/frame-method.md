@@ -24,3 +24,4 @@ Reference: Vacier (Meta page 106321194484973, e.g. ad 1434993722012175). Use thi
 **Rejected looks (Eli, Dec 24):** W S13 v2 (near-raw, burnt-out sunlit walls) read as unpolished; v3 (three cuts, heavy brown/bronze LUT) was rejected outright. Do not use `video-ad/look.py` or `build_campaign.sh` as a default. Go back to the approved recipe: one slow take, close on the jewellery, soft light, light natural grade.
 
 **Approved (Eli, Dec 24, "amazing love it"):** `W-S13-Black-TOF-Single-Take.mp4`: one slow take, soft light, natural colour, cream linen, logo only. Use it as the women's reference. Logo: black only on linen or plain backgrounds; over skin use white with a soft shadow (black on skin looks like a tattoo).
+Logo size (Eli, Dec 24): minimal, airy, luxury. 150 px wide on 1080, never bigger than 200 px; 300 px was "too big".
