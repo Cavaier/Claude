@@ -18,3 +18,5 @@ Reference: Vacier (Meta page 106321194484973, e.g. ad 1434993722012175). Use thi
 - **Heavily slowed, dreamy**: real slow motion (100 fps footage at 4x to 25 fps), with one small natural movement (water pulling back, sand falling, a hand turning).
 - **Extreme macro on the metal** so the craftsmanship (links, edges, reflections) is the subject; punch in from the 4K frame.
 - **Colour (Eli's reference photo, black duo macro on a wrist):** soft, natural, matte and low contrast; natural beige-pink skin (not orange, not olive, not heavily tanned), neutral white balance, low saturation, razor-sharp detail. Use it whenever it looks good on the footage. Keep the grade light and never grey or heavily desaturated; pick clean skin and a clean scene (Eli rejected a sand-covered wrist with a grey grade). Starting grade: `video-ad/specs/s3-silver-single-take/grade.txt`.
+
+**Export check (every video):** must be H.264 High, `yuv420p`, level 4.1. `yuv444p` / "High 4:4:4" does not play on phones, in browsers or in Claude (happened on the W S13 film). Verify with `ffprobe -show_entries stream=profile,pix_fmt` before sending.
