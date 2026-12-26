@@ -1,0 +1,204 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_hero_6dxw63": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_7QCLaP": {
+          "type": "heading",
+          "settings": {
+            "title": "Minimal Jewelry",
+            "heading_font_size": "heading-medium",
+            "heading_tag": "automatic"
+          }
+        },
+        "text_7yGwAB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>VERSATILE AND ADJUSTABLE</p>",
+            "text_font_size": "body-x-small"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7QCLaP",
+        "text_7yGwAB"
+      ],
+      "settings": {
+        "image_1": "shopify://shop_images/12_1.svg",
+        "link": "",
+        "width": "wrapper--full-padded",
+        "height": "four-fifty-height-hero",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "content_width": 100,
+        "mobile_height": "image-height--mobile",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "color_scheme": "",
+        "show_text_background": false,
+        "overlay_opacity": 0,
+        "show_overlay_text": false,
+        "padding_top": 14,
+        "padding_bottom": 0,
+        "show_placeholder": true
+      }
+    },
+    "section_text_promo_qJPeRc": {
+      "type": "section-text-promo",
+      "blocks": {
+        "heading_hX7MR9": {
+          "type": "heading",
+          "settings": {
+            "title": "FREE SHIPPING",
+            "heading_font_size": "heading-small",
+            "heading_tag": "automatic"
+          }
+        },
+        "text_U9hYHP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>ON ALL ORDERS</p>",
+            "text_font_size": "body-small",
+            "cv_free_shipping": "over_only"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hX7MR9",
+        "text_U9hYHP"
+      ],
+      "settings": {
+        "border": true,
+        "width": "wrapper--full-padded",
+        "color_scheme": "scheme-6",
+        "overlay_opacity": 0,
+        "show_overlay_text": false,
+        "inner_padding": 0,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_text_promo_fEyqEt": {
+      "type": "section-text-promo",
+      "blocks": {
+        "heading_zXybgx": {
+          "type": "heading",
+          "settings": {
+            "title": "EVERY SET",
+            "heading_font_size": "heading-small",
+            "heading_tag": "automatic"
+          }
+        },
+        "text_GanCgV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>JEWELRY CASE INCLUDED</p>",
+            "text_font_size": "body-small"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zXybgx",
+        "text_GanCgV"
+      ],
+      "settings": {
+        "border": true,
+        "width": "wrapper--full-padded",
+        "color_scheme": "scheme-6",
+        "overlay_opacity": 0,
+        "show_overlay_text": false,
+        "inner_padding": 0,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "hero": {
+      "type": "collection-image-with-title",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "show_description": false,
+        "flex_align": "align--middle-center",
+        "color_scheme": "",
+        "show_text_background": false,
+        "show_image": true,
+        "banner_layout": "overlay",
+        "height": "screen-height-one-third",
+        "mobile_height": "screen-height-one-half--mobile",
+        "overlay_opacity": 0,
+        "show_overlay_text": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "subcollections": {
+      "type": "subcollections",
+      "settings": {
+        "subcollection_layout": "grid",
+        "subcollection_description": false,
+        "select_image": "collection",
+        "color_scheme": "",
+        "color": "#ffffff",
+        "bg_color": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "main": {
+      "type": "collection",
+      "blocks": {
+        "featured_image_htfMhy": {
+          "type": "featured_image",
+          "settings": {
+            "featured_image": "shopify://shop_images/M_Batch_10_-_C1_NO_TEXT_kopia_1_optimized_0b3eeea0-c48f-4fc9-afab-50b07c61bd71.jpg",
+            "position": 4,
+            "featured_heading": "",
+            "heading_font_size": "heading-mini",
+            "featured_text": "",
+            "featured_button_text": "",
+            "featured_button_link": "",
+            "button_type": "btn--white",
+            "button_size": "btn--small",
+            "button_style": "btn--outline",
+            "show_arrow": false,
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 0,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "featured_image_htfMhy"
+      ],
+      "settings": {
+        "enable_sort": false,
+        "enable_filters": false,
+        "filter_layout": "inline-closed",
+        "default_open": true,
+        "collection_linklist": "",
+        "grid": 4,
+        "grid_mobile": "2",
+        "products_per_page": 24,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "section_hero_6dxw63",
+    "section_text_promo_qJPeRc",
+    "section_text_promo_fEyqEt",
+    "hero",
+    "subcollections",
+    "main"
+  ]
+}

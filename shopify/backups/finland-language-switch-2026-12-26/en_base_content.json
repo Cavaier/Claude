@@ -1,0 +1,600 @@
+{
+ "collections": {
+  "gid://shopify/Collection/715849498949": {
+   "id": "gid://shopify/Collection/715849498949",
+   "handle": "frontpage",
+   "title": "Home page",
+   "ruleSet": null,
+   "translatableContent": {
+    "title": "Home page",
+    "handle": "frontpage"
+   }
+  },
+  "gid://shopify/Collection/715891835205": {
+   "id": "gid://shopify/Collection/715891835205",
+   "handle": "for-her",
+   "title": "For Her",
+   "ruleSet": {
+    "appliedDisjunctively": true,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "Jewelryher"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "women"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "woman"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "For Her",
+    "body_html": "For Her (Jewelry)",
+    "handle": "for-her"
+   }
+  },
+  "gid://shopify/Collection/715891867973": {
+   "id": "gid://shopify/Collection/715891867973",
+   "handle": "for-him",
+   "title": "For Him",
+   "ruleSet": {
+    "appliedDisjunctively": true,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "Jewelryhim"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "him"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "man"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "For Him",
+    "body_html": "For Him (Jewelry)",
+    "handle": "for-him"
+   }
+  },
+  "gid://shopify/Collection/715891900741": {
+   "id": "gid://shopify/Collection/715891900741",
+   "handle": "all-products",
+   "title": "All Products",
+   "ruleSet": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "VARIANT_PRICE",
+      "relation": "GREATER_THAN",
+      "condition": "1"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "All Products",
+    "handle": "all-products"
+   }
+  },
+  "gid://shopify/Collection/715891933509": {
+   "id": "gid://shopify/Collection/715891933509",
+   "handle": "necklace",
+   "title": "Men Necklace",
+   "ruleSet": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "Necklace"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "Men Necklace",
+    "handle": "necklace"
+   }
+  },
+  "gid://shopify/Collection/715891966277": {
+   "id": "gid://shopify/Collection/715891966277",
+   "handle": "all-products-excluding-case",
+   "title": "All Products (ex: lifetime warranty / Sets)",
+   "ruleSet": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "VARIANT_PRICE",
+      "relation": "GREATER_THAN",
+      "condition": "1"
+     },
+     {
+      "column": "TITLE",
+      "relation": "NOT_CONTAINS",
+      "condition": "lifetime"
+     },
+     {
+      "column": "TITLE",
+      "relation": "NOT_CONTAINS",
+      "condition": "gift card"
+     },
+     {
+      "column": "TITLE",
+      "relation": "NOT_CONTAINS",
+      "condition": "set"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "All Products (ex: lifetime warranty / Sets)",
+    "handle": "all-products-excluding-case"
+   }
+  },
+  "gid://shopify/Collection/715891999045": {
+   "id": "gid://shopify/Collection/715891999045",
+   "handle": "women-necklace",
+   "title": "Women Necklace",
+   "ruleSet": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "Necklace"
+     },
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "women"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "Women Necklace",
+    "handle": "women-necklace"
+   }
+  },
+  "gid://shopify/Collection/715892031813": {
+   "id": "gid://shopify/Collection/715892031813",
+   "handle": "sets-for-her",
+   "title": "Women's Sets",
+   "ruleSet": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "womens sets"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "Women's Sets",
+    "handle": "sets-for-her"
+   }
+  },
+  "gid://shopify/Collection/715892064581": {
+   "id": "gid://shopify/Collection/715892064581",
+   "handle": "sets-for-him",
+   "title": "Men's Sets",
+   "ruleSet": {
+    "appliedDisjunctively": false,
+    "rules": [
+     {
+      "column": "TAG",
+      "relation": "EQUALS",
+      "condition": "mens sets"
+     }
+    ]
+   },
+   "translatableContent": {
+    "title": "Men's Sets",
+    "handle": "sets-for-him"
+   }
+  },
+  "gid://shopify/Collection/715892097349": {
+   "id": "gid://shopify/Collection/715892097349",
+   "handle": "free-case-pieces",
+   "title": "Free case – single pieces",
+   "ruleSet": null,
+   "translatableContent": {
+    "title": "Free case – single pieces",
+    "body_html": "<p>Single pieces that earn a free jewelry case (one per two pieces). Used by the free-case discount and the theme. Not linked in menus.</p>",
+    "handle": "free-case-pieces",
+    "meta_title": "Free case – single pieces",
+    "meta_description": "Internal collection"
+   }
+  }
+ },
+ "pages": {
+  "gid://shopify/Page/734105567557": {
+   "title": "Contact us",
+   "body_html": "<div style=\"text-align: center;\">\n<p>Cavaier</p>\n<p>BOX 684<br>175 27 Järfälla<br>Stockholm, Sweden</p>\n<p>Have a question or inquiry? We're here to help. Simply fill in the form below or email us directly at:</p>\n<p><a href=\"mailto:info@cavaier.com\">info@cavaier.com</a></p>\n<p>Our Customer Service is open 9am to 5pm, Monday to Friday.</p>\n</div>",
+   "handle": "contact-us-2"
+  },
+  "gid://shopify/Page/734111203653": {
+   "title": "Our Story",
+   "body_html": "<div style=\"text-align: center;\">\n<h3>The idea</h3>\n<p>The industry kept adding bigger chains, heavier pendants, more shine. We did the opposite.</p>\n<p>Cavaier was born in Sweden on one conviction: standing out isn't about size. It's about precision.</p>\n<hr>\n<h3>Precision, down to the smallest detail</h3>\n<p>Every piece is engineered, not decorated. Monochrome by conviction. While jewelry chased more color and more shine, we went black and disturbed the whole picture.</p>\n<hr>\n<h3>The point</h3>\n<p>Anyone can be loud. It takes confidence to be minimal.<br><br><em>Swedish jewelry brand founded in 2020</em></p>\n</div>",
+   "handle": "about-us"
+  },
+  "gid://shopify/Page/734111236421": {
+   "title": "FAQ",
+   "body_html": "<div style=\"text-align: center;\">Here you can find the most frequently asked questions we get.</div><div style=\"text-align: center;\">If you have further questions you can always contact us via email or through our contact page.</div>",
+   "handle": "faq"
+  },
+  "gid://shopify/Page/734111269189": {
+   "title": "Care",
+   "body_html": "<div style=\"text-align: center;\">In order to preserve the condition of the jewelry, it is good to avoid any acidic (sweat) and basic (or salt, such as sea water) fluid to come in contact with the jewelry. Use a soft cloth to gently wipe clean.</div><div style=\"text-align: center;\"><br></div><div style=\"text-align: center;\">After usage, always dry thoroughly before storing in the provided jewelry pouch. Do not use abrasive cleaners, steamers or ultrasonic machines.</div>",
+   "handle": "care"
+  },
+  "gid://shopify/Page/734111301957": {
+   "title": "Shipping Information",
+   "body_html": "<p style=\"text-align: center;\">Standard shipping is free from €35, otherwise €5.95. Express (€14.95) is always available. Delivery times are shown at checkout.</p>",
+   "handle": "shipping-information"
+  },
+  "gid://shopify/Page/734111334725": {
+   "title": "Size Guide",
+   "body_html": "<p><strong>Small</strong><br>15.5 cm (extendable to max 17.5 cm)</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/smallsizeguide.png?v=1740955351\"></p><p><strong>Medium (fits most wrists)</strong><br>18.5 cm (extendable to max 20.5 cm)</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/mediumsizeguide.png?v=1740955406\"></p><p><strong>Large</strong><br>20.5 cm (extendable to max 22.5 cm)</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/largesizeguide.png?v=1740955451\"></p>",
+   "handle": "size-guide"
+  },
+  "gid://shopify/Page/734111367493": {
+   "title": "Size Guide - Necklace",
+   "body_html": "<p><strong>One-Size</strong><br>Length: 55 cm</p><p><img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okokok_4777aa1f-4892-4258-b75f-b87c39656a49.png?v=1744713405\" alt=\"\"></p>",
+   "handle": "size-guide-necklace"
+  },
+  "gid://shopify/Page/734111400261": {
+   "title": "Size Guide - Pendant Necklace",
+   "body_html": "<p><strong>One-Size</strong><br>Length: 58 cm</p><p><img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/k.png?v=1744710362\" alt=\"\"></p>",
+   "handle": "size-guide-pendant-necklace"
+  },
+  "gid://shopify/Page/734111433029": {
+   "title": "Size Guide - Minimal Cuff",
+   "body_html": "<p><img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/Generated_Image_March_21_2026_-_5_54PM.jpg?v=1774112117\" alt=\"\"></p>",
+   "handle": "size-guide-minimal-cuff"
+  },
+  "gid://shopify/Page/734111465797": {
+   "title": "Impressum",
+   "body_html": "<h4>(Legal Notice)</h4><p>Information provided in accordance with statutory disclosure obligations for service providers.</p><p><strong>Cavaier AB</strong> Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden</p><p><strong>Represented by:</strong> the management of Cavaier AB</p><p><strong>Contact</strong> Email: info@cavaier.com</p><p><strong>Company registration</strong> Registered with the Swedish Companies Registration Office (Bolagsverket), company registration number (org. nr): 559267-9541</p><p><strong>VAT identification number</strong> SE559267954101</p><p><strong>Responsible for content</strong> Cavaier AB, address as above.</p><p><strong>Consumer dispute resolution</strong> As Cavaier AB is established in Sweden, the competent alternative dispute resolution body for complaints is the Swedish National Board for Consumer Disputes (Allmänna reklamationsnämnden, ARN), Box 174, 101 23 Stockholm, www.arn.se. Consumers in other EU/EEA countries can contact the European Consumer Centres Network (ECC-Net, www.eccnet.eu). For more information on your rights, see our refund policy.</p><p><em>Last updated: December 6, 2026</em></p>",
+   "handle": "impressum"
+  },
+  "gid://shopify/Page/734111498565": {
+   "title": "Withdrawal form",
+   "body_html": "<p>You can withdraw from your purchase within 14 days of receiving the goods, without giving a reason. Full details are in our Returns, Refunds &amp; Consumer Rights policy.</p><h3>Model withdrawal form</h3><p><em>(Complete and return this form only if you wish to withdraw from the contract.)</em></p><p>To: Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden, info@cavaier.com</p><ul>\n<li>I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract of sale of the following goods: ____________________</li>\n<li>Ordered on (*) / received on (*): ____________________</li>\n<li>Name of consumer(s): ____________________</li>\n<li>Address of consumer(s): ____________________</li>\n<li>Order number: ____________________</li>\n<li>Signature of consumer(s) (only if this form is sent on paper): ____________________</li>\n<li>Date: ____________________</li>\n</ul><p><em>(*) Delete as appropriate.</em></p><p>Send the completed form by email to <a href=\"mailto:info@cavaier.com\">info@cavaier.com</a>. You can also tell us in any other clear statement, for example a plain email with your order number.</p>",
+   "handle": "eu-withdrawal-form"
+  }
+ },
+ "menus": {
+  "gid://shopify/Menu/358853312837": {
+   "id": "gid://shopify/Menu/358853312837",
+   "handle": "main-menu",
+   "title": "Main menu",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/921743753541",
+     "title": "Home",
+     "type": "FRONTPAGE",
+     "url": "/en",
+     "resourceId": null,
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921855623493",
+     "title": "Men",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-him",
+     "resourceId": "gid://shopify/Collection/715891867973",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921855656261",
+     "title": "Women",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-her",
+     "resourceId": "gid://shopify/Collection/715891835205",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922108690757",
+     "title": "Gift Card",
+     "type": "PRODUCT",
+     "url": "/en/products/cavaier-gift-card",
+     "resourceId": "gid://shopify/Product/16450424537413",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921743819077",
+     "title": "Info",
+     "type": "FRONTPAGE",
+     "url": "/en",
+     "resourceId": null,
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/921743851845",
+       "title": "Our Story",
+       "type": "PAGE",
+       "url": "/en/pages/about-us",
+       "resourceId": "gid://shopify/Page/734111203653",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/921743884613",
+       "title": "FAQ",
+       "type": "PAGE",
+       "url": "/en/pages/faq",
+       "resourceId": "gid://shopify/Page/734111236421",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/921743917381",
+       "title": "Track order",
+       "type": "CUSTOMER_ACCOUNT_PAGE",
+       "url": "https://shopify.com/112326213957/account/orders",
+       "resourceId": "gid://shopify/CustomerAccountPage/280845877573",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/921743950149",
+       "title": "Contact us",
+       "type": "PAGE",
+       "url": "/en/pages/contact-us-2",
+       "resourceId": "gid://shopify/Page/734105567557",
+       "items": []
+      }
+     ]
+    }
+   ],
+   "translatableContent": {
+    "title": "Main menu"
+   }
+  },
+  "gid://shopify/Menu/358853345605": {
+   "id": "gid://shopify/Menu/358853345605",
+   "handle": "footer",
+   "title": "Footer 1",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/921743982917",
+     "title": "Privacy Policy",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/privacy-policy",
+     "resourceId": "gid://shopify/ShopPolicy/70827082053",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744015685",
+     "title": "Terms of Service",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/terms-of-service",
+     "resourceId": "gid://shopify/ShopPolicy/70827180357",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744048453",
+     "title": "Shipping Policy",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/shipping-policy",
+     "resourceId": "gid://shopify/ShopPolicy/70827213125",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744081221",
+     "title": "Return & Refund policy",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/refund-policy",
+     "resourceId": "gid://shopify/ShopPolicy/70827376965",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744113989",
+     "title": "Withdrawal form",
+     "type": "PAGE",
+     "url": "/en/pages/eu-withdrawal-form",
+     "resourceId": "gid://shopify/Page/734111498565",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744146757",
+     "title": "Impressum",
+     "type": "PAGE",
+     "url": "/en/pages/impressum",
+     "resourceId": "gid://shopify/Page/734111465797",
+     "items": []
+    }
+   ],
+   "translatableContent": {
+    "title": "Footer 1"
+   }
+  },
+  "gid://shopify/Menu/358853378373": {
+   "id": "gid://shopify/Menu/358853378373",
+   "handle": "customer-account-main-menu",
+   "title": "Customer account main menu",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/921725600069",
+     "title": "Orders",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/112326213957/account/orders",
+     "resourceId": "gid://shopify/CustomerAccountPage/280845877573",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921725632837",
+     "title": "Profile",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/112326213957/account/profile",
+     "resourceId": "gid://shopify/CustomerAccountPage/280845910341",
+     "items": []
+    }
+   ],
+   "translatableContent": {
+    "title": "Customer account main menu"
+   }
+  },
+  "gid://shopify/Menu/358860980549": {
+   "id": "gid://shopify/Menu/358860980549",
+   "handle": "information",
+   "title": "Information",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/921744179525",
+     "title": "Our Story",
+     "type": "PAGE",
+     "url": "/en/pages/about-us",
+     "resourceId": "gid://shopify/Page/734111203653",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744212293",
+     "title": "FAQ",
+     "type": "PAGE",
+     "url": "/en/pages/faq",
+     "resourceId": "gid://shopify/Page/734111236421",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744245061",
+     "title": "Contact us",
+     "type": "PAGE",
+     "url": "/en/pages/contact-us-2",
+     "resourceId": "gid://shopify/Page/734105567557",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/921744277829",
+     "title": "Track order",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/112326213957/account/orders",
+     "resourceId": "gid://shopify/CustomerAccountPage/280845877573",
+     "items": []
+    }
+   ],
+   "translatableContent": {
+    "title": "Information"
+   }
+  },
+  "gid://shopify/Menu/358989627717": {
+   "id": "gid://shopify/Menu/358989627717",
+   "handle": "footer-2",
+   "title": "For Him",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/922110984517",
+     "title": "For Him",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-him",
+     "resourceId": "gid://shopify/Collection/715891867973",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922111017285",
+     "title": "Bracelets",
+     "type": "HTTP",
+     "url": "/collections/for-him?tab=bracelets",
+     "resourceId": null,
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922111050053",
+     "title": "Necklaces",
+     "type": "HTTP",
+     "url": "/collections/for-him?tab=necklaces",
+     "resourceId": null,
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922111082821",
+     "title": "Men's Sets",
+     "type": "COLLECTION",
+     "url": "/en/collections/sets-for-him",
+     "resourceId": "gid://shopify/Collection/715892064581",
+     "items": []
+    }
+   ],
+   "translatableContent": {
+    "title": "For Him"
+   }
+  },
+  "gid://shopify/Menu/358989660485": {
+   "id": "gid://shopify/Menu/358989660485",
+   "handle": "footer-3",
+   "title": "For Her",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/922111115589",
+     "title": "For Her",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-her",
+     "resourceId": "gid://shopify/Collection/715891835205",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922111148357",
+     "title": "Bracelets",
+     "type": "HTTP",
+     "url": "/collections/for-her?tab=bracelets",
+     "resourceId": null,
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922111181125",
+     "title": "Necklaces",
+     "type": "HTTP",
+     "url": "/collections/for-her?tab=necklaces",
+     "resourceId": null,
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/922111213893",
+     "title": "Women's Sets",
+     "type": "COLLECTION",
+     "url": "/en/collections/sets-for-her",
+     "resourceId": "gid://shopify/Collection/715892031813",
+     "items": []
+    }
+   ],
+   "translatableContent": {
+    "title": "For Her"
+   }
+  },
+  "gid://shopify/Menu/358860947781": {
+   "id": "gid://shopify/Menu/358860947781",
+   "translatableContent": {
+    "title": "Info"
+   },
+   "_note": "not returned by menus() query; items tree not available"
+  }
+ },
+ "shop_policies": {
+  "gid://shopify/ShopPolicy/70827082053": {
+   "body": "<div>\n  <p>Last updated: {{ last_updated }}</p>\n  <p>{{ shop_name }} operates this store and website, including all related information, content, features, tools, products and services, in order to provide you, the customer, with a curated shopping experience (the \"Services\"). {{ shop_name }} is powered by Shopify, which enables us to provide the Services to you. This Privacy Policy describes how we collect, use, and disclose your personal information when you visit, use, or make a purchase or other transaction using the Services or otherwise communicate with us. If there is a conflict between our Terms of Service and this Privacy Policy, this Privacy Policy controls with respect to the collection, processing, and disclosure of your personal information.</p>\n  <p>Please read this Privacy Policy carefully. By using and accessing any of the Services, you acknowledge that you have read this Privacy Policy and understand the collection, use, and disclosure of your information as described in this Privacy Policy.</p>\n  <h2>Personal Information We Collect or Process</h2>\n  <p>When we use the term \"personal information,\" we are referring to information that identifies or can reasonably be linked to you or another person. Personal information does not include information that is collected anonymously or that has been de-identified, so that it cannot identify or be reasonably linked to you. We may collect or process the following categories of personal information, including inferences drawn from this personal information, depending on how you interact with the Services, where you live, and as permitted or required by applicable law:</p>\n  <ul>\n    <li><strong>Contact details</strong> including your name, address, billing address, shipping address, phone number, and email address.</li>\n    <li><strong>Financial information</strong> including credit card, debit card, and financial account numbers, payment card information, financial account information, transaction details, form of payment, payment confirmation and other payment details.</li>\n    <li><strong>Account information</strong> including your username, password, security questions, preferences and settings.</li>\n    <li><strong>Transaction information</strong> including the items you view, put in your cart, add to your wishlist, or purchase, return, exchange or cancel and your past transactions.</li>\n    <li><strong>Communications with us</strong> including the information you include in communications with us, for example, when sending a customer support inquiry.</li>\n    <li><strong>Device information</strong> including information about your device, browser, or network connection, your IP address, and other unique identifiers.</li>\n    <li><strong>Usage information</strong> including information regarding your interaction with the Services, including how and when you interact with or navigate the Services.</li>\n  </ul>\n  <h2>Personal Information Sources</h2>\n  <p>We may collect personal information from the following sources:</p>\n  <ul>\n    <li><strong>Directly from you</strong> including when you create an account, visit or use the Services, communicate with us, or otherwise provide us with your personal information;</li>\n    <li><strong>Automatically through the Services</strong> including from your device when you use our products or services or visit our websites, and through the use of cookies and similar technologies;</li>\n    <li><strong>From our service providers</strong> including when we engage them to enable certain technology and when they collect or process your personal information on our behalf;</li>\n    <li><strong>From our partners or other third parties.</strong></li>\n  </ul>\n  <h2>How We Use Your Personal Information</h2>\n  <p>Depending on how you interact with us or which of the Services you use, we may use personal information for the following purposes:</p>\n  <ul>\n    <li><strong>Provide, Tailor, and Improve the Services.</strong> We use your personal information to provide you with the Services, including to perform our contract with you, to process your payments, to fulfill your orders, to remember your preferences and items you are interested in, to send notifications to you related to your account, to process purchases, returns, exchanges or other transactions, to create, maintain and otherwise manage your account, to arrange for shipping, to facilitate any returns and exchanges, to enable you to post reviews, and to create a customized shopping experience for you, such as recommending products related to your purchases. This may include using your personal information to better tailor and improve the Services.</li>\n    <li><strong>Marketing and Advertising.</strong> We use your personal information for marketing and promotional purposes, such as to send marketing, advertising and promotional communications by email, text message or postal mail, and to show you online advertisements for products or services on the Services or other websites, including based on items you previously have purchased or added to your cart and other activity on the Services.</li>\n    <li><strong>Security and Fraud Prevention.</strong> We use your personal information to authenticate your account, to provide a secure payment and shopping experience, detect, investigate or take action regarding possible fraudulent, illegal, unsafe, or malicious activity, protect public safety, and to secure our services. If you choose to use the Services and register an account, you are responsible for keeping your account credentials safe. We highly recommend that you do not share your username, password or other access details with anyone else.</li>\n    <li><strong>Communicating with You.</strong> We use your personal information to provide you with customer support, to be responsive to you, to provide effective services to you and to maintain our business relationship with you.</li>\n    <li><strong>Legal Reasons.</strong> We use your personal information to comply with applicable law or respond to valid legal process, including requests from law enforcement or government agencies, to investigate or participate in civil discovery, potential or actual litigation, or other adversarial legal proceedings, and to enforce or investigate potential violations of our terms or policies.</li>\n    {% if shopify_messaging_app_installed %}<li><strong>Text Messaging.</strong> If you sign up to receive text messages from us, we will use your mobile phone number to send you text messages in accordance with the consent you provided. Unless otherwise set forth in the applicable consent disclosure, all consents obtained by {{ shop_name }} for sending text messages (e.g., SMS, MMS, RCS) shall be specific to text messages sent by or on behalf of {{ shop_name }} and the relevant services. We do not sell, rent, or share your SMS opt-in consent with third parties, except with providers that help us operate our text messaging program. Those providers may use your consent records to administer the program on behalf of the businesses covered by your consent, not as consent for their own SMS marketing.</li>{% endif %}\n  </ul>\n  <h2>How We Disclose Personal Information</h2>\n  <p>In certain circumstances, we may disclose your personal information to third parties for legitimate purposes subject to this Privacy Policy. Such circumstances may include:</p>\n  <ul>\n    <li>With Shopify, vendors and other third parties who perform services on our behalf (e.g. IT management, payment processing, data analytics, customer support, cloud storage, fulfillment and shipping).</li>\n    <li>With business and marketing partners to provide marketing services and advertise to you.{% if shopify_network_intelligence_enabled %} For example, we use Shopify to support personalized advertising with third-party services based on your online activity with different merchants and websites.{% endif %} Our business and marketing partners will use your information in accordance with their own privacy notices. Depending on where you reside, you may have a right to direct us not to share information about you to show you targeted advertisements and marketing based on your online activity with different merchants and websites.{% if data_sale_opt_out_enabled and data_sale_opt_out_page_url %} You can <a href=\"{{ data_sale_opt_out_page_url }}\">opt out of the sale or sharing of your personal information, or its processing for targeted advertising, by clicking here</a>.{% endif %}</li>\n    <li>When you direct, request us or otherwise consent to our disclosure of certain information to third parties, such as to ship you products or through your use of social media widgets or login integrations.</li>\n    <li>With our affiliates or otherwise within our corporate group.</li>\n    <li>In connection with a business transaction such as a merger or bankruptcy, to comply with any applicable legal obligations (including to respond to subpoenas, search warrants and similar requests), to enforce any applicable terms of service or policies, and to protect or defend the Services, our rights, and the rights of our users or others.</li>\n  </ul>\n  <h2>Relationship with Shopify</h2>\n  <p>The Services are hosted by Shopify, which collects and processes personal information about your access to and use of the Services in order to provide and improve the Services for you. Information you submit to the Services will be transmitted to and shared with Shopify as well as third parties that may be located in countries other than where you reside, in order to provide and improve the Services for you.{% if shopify_network_intelligence_enabled %} In addition, to help protect, grow, and improve our business, we use certain Shopify enhanced features that incorporate data and information obtained from your interactions with our Store, along with other merchants and with Shopify. To provide these enhanced features, Shopify may make use of personal information collected about your interactions with our store, along with other merchants, and with Shopify. In these circumstances, Shopify is responsible for the processing of your personal information, including for responding to your requests to exercise your rights over use of your personal information for these purposes.{% endif %} To learn more about how Shopify uses your personal information and any rights you may have, you can visit the <a href=\"https://www.shopify.com/legal/privacy/app-users\">Shopify Consumer Privacy Policy</a>. Depending on where you live, you may exercise certain rights with respect to your personal information here <a href=\"https://privacy.shopify.com/en\">Shopify Privacy Portal Link</a>.</p>\n  <h2>Third Party Websites and Links</h2>\n  <p>The Services may provide links to websites or other online platforms operated by third parties. If you follow links to sites not affiliated or controlled by us, you should review their privacy and security policies and other terms and conditions. We do not guarantee and are not responsible for the privacy or security of such sites, including the accuracy, completeness, or reliability of information found on these sites. Information you provide on public or semi-public venues, including information you share on third-party social networking platforms may also be viewable by other users of the Services and/or users of those third-party platforms without limitation as to its use by us or by a third party. Our inclusion of such links does not, by itself, imply any endorsement of the content on such platforms or of their owners or operators, except as disclosed on the Services.</p>\n  <h2>Children's Data</h2>\n  <p>The Services are not intended to be used by children, and we do not knowingly collect any personal information about children under the age of majority in your jurisdiction. If you are the parent or guardian of a child who has provided us with their personal information, you may contact us using the contact details set out below to request that it be deleted. As of the Effective Date of this Privacy Policy, we do not have actual knowledge that we \"share\" or \"sell\" (as those terms are defined in applicable law) personal information of individuals under 16 years of age.</p>\n  <h2>Security and Retention of Your Information</h2>\n  <p>Please be aware that no security measures are perfect or impenetrable, and we cannot guarantee \"perfect security.\" In addition, any information you send to us may not be secure while in transit. We recommend that you do not use unsecure channels to communicate sensitive or confidential information to us.</p>\n  <p>How long we retain your personal information depends on different factors, such as whether we need the information to maintain your account, to provide you with Services, comply with legal obligations, resolve disputes or enforce other applicable contracts and policies.</p>\n  <h2>Your Rights and Choices</h2>\n  <p>Depending on where you live, you may have some or all of the rights listed below in relation to your personal information. However, these rights are not absolute, may apply only in certain circumstances and, in certain cases, we may decline your request as permitted by law.</p>\n  <ul>\n    <li><strong>Right to Access / Know.</strong> You may have a right to request access to personal information that we hold about you.</li>\n    <li><strong>Right to Delete.</strong> You may have a right to request that we delete personal information we maintain about you.</li>\n    <li><strong>Right to Correct.</strong> You may have a right to request that we correct inaccurate personal information we maintain about you.</li>\n    <li><strong>Right of Portability.</strong> You may have a right to receive a copy of the personal information we hold about you and to request that we transfer it to a third party, in certain circumstances and with certain exceptions.</li>\n    {% if selling_to_united_states %}<li><strong>Right to Opt out of Sale or Sharing for Targeted Advertising.</strong> Depending on where you reside, you may have a right to opt out of the \"sale\" or \"share\" of your personal information or to opt out of the processing of your personal information for purposes considered to be \"targeted advertising\", as defined in applicable privacy laws.{% if data_sale_opt_out_enabled %}{% if data_sale_opt_out_page_url %} You can <a href=\"{{ data_sale_opt_out_page_url }}\">opt out of the sale or sharing of your personal information, or its processing for targeted advertising, by clicking here</a>.{% endif %} Please note that if you visit our website with the Global Privacy Control opt-out preference signal enabled, depending on where you are, we will automatically treat this as a request to opt-out for the device and browser that you use to visit the website. If we are able to associate the device sending the signal to a Shopify account, we will apply the opt out request to the account as well. To learn more about Global Privacy Control, you can visit https://globalprivacycontrol.org/. Other than the Global Privacy Control, we do not recognize other \"Do Not Track\" signals that may be sent from your web browser or device.{% endif %}</li>{% endif %}\n    <li><strong>Managing Communication Preferences.</strong> We may send you promotional emails, and you may opt out of receiving these at any time by using the unsubscribe option displayed in our emails to you. If you opt out, we may still send you non-promotional emails, such as those about your account or orders that you have made.</li>\n  </ul>\n  <div>\n    {% if selling_to_europe %}\n    <p><strong>If you reside in the UK or European Economic Area,</strong> and subject to exceptions and limitations provided by local law, you may exercise the following rights in addition to the rights outlined above:</p>\n    <ul>\n      <li><strong>Objection to Processing and Restriction of Processing:</strong> You may have the right to ask us to stop or restrict our processing of personal information for certain purposes.</li>\n      <li><strong>Withdrawal of Consent:</strong> Where we rely on consent to process your personal information, you have the right to withdraw this consent. If you withdraw your consent, this will not affect the lawfulness of any processing based on your consent before its withdrawal.</li>\n    </ul>\n    {% endif %}\n  </div>\n  <p>You may exercise any of these rights where indicated on the Services or by contacting us using the contact details provided below. To learn more about how Shopify uses your personal information and any rights you may have, including rights related to data processed by Shopify, you can visit https://privacy.shopify.com/en.</p>\n  <p>We will not discriminate against you for exercising any of these rights. We may need to verify your identity before we can process your requests, as permitted or required under applicable law. In accordance with applicable laws, you may designate an authorized agent to make requests on your behalf to exercise your rights. Before accepting such a request from an agent, we will require that the agent provide proof you have authorized them to act on your behalf, and we may need you to verify your identity directly with us. We will respond to your request in a timely manner as required under applicable law.</p>\n  <h2>Complaints</h2>\n  <p>If you have complaints about how we process your personal information, please contact us using the contact details provided below. Depending on where you live, you may have the right to appeal our decision by contacting us using the contact details set out below, or lodge your complaint with your local data protection authority.{% if selling_to_europe %} For the EEA, you can find the <a href=\"https://edpb.europa.eu/about-edpb/about-edpb/members\">list of data protection supervisory authorities clicking here</a>.{% endif %}</p>\n  <h2>International Transfers</h2>\n  <p>Please note that we may transfer, store and process your personal information outside the country you live in.</p>\n  <p>If we transfer your personal information out of the European Economic Area or the United Kingdom, we will rely on recognized transfer mechanisms like the European Commission's Standard Contractual Clauses, or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined to provide an adequate level of protection.</p>\n  <h2>Changes to This Privacy Policy</h2>\n  <p>We may update this Privacy Policy from time to time, including to reflect changes to our practices or for other operational, legal, or regulatory reasons. We will post the revised Privacy Policy on this website, update the \"Last updated\" date and provide notice as required by applicable law.</p>\n  <h2>Contact</h2>\n  <p>Should you have any questions about our privacy practices or this Privacy Policy, or if you would like to exercise any of the rights available to you, please email us at {{ email }}. You can find our other contact details on our {{ contact_information_policy_link }}.{% if selling_to_europe %} For the purpose of applicable data protection laws, we are the data controller of your personal information.{% endif %}</p>\n</div>"
+  },
+  "gid://shopify/ShopPolicy/70827180357": {
+   "body": "<h2>Overview</h2>\n<p>This website is operated by Cavaier AB (\"Cavaier\", \"we\", \"us\", or \"our\"), a company registered in Sweden (org. nr 559267-9541, VAT SE559267954101), Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden. We offer this website, including all information, tools and services available from it, conditioned on your acceptance of the terms, conditions, policies and notices stated here.</p>\n<p>By visiting our site or buying from us, you engage in our \"Service\" and agree to these Terms of Service (\"Terms\"), including the additional policies referenced here (such as our Returns, Refunds &amp; Consumer Rights policy, Shipping policy and Privacy Policy). If you do not agree to them, do not use the site.</p>\n<p>Our store is hosted on Shopify Inc., which provides the e-commerce platform that allows us to sell to you.</p>\n<h2>Your rights as a consumer</h2>\n<p>If you are a consumer (a person acting outside a trade or profession), you have mandatory rights under the law that <strong>cannot be excluded or limited</strong> by these Terms. In particular:</p>\n<ul><li>You have a <strong>right of withdrawal</strong> (EU/EEA) and a <strong>legal guarantee for faulty goods</strong>, as set out in our Returns, Refunds &amp; Consumer Rights policy.</li><li>You keep the protection of the <strong>mandatory consumer law of the country where you live</strong>, including Finnish consumer law if you live in Finland.</li></ul>\n<p>Nothing in these Terms removes or reduces these rights. Where any term conflicts with mandatory consumer law that applies to you, that law prevails.</p>\n<h2>Section 1 — Online store terms</h2>\n<p>By using the Service you confirm that you are at least 18 years old, or that you have the consent of a parent or guardian to use the site. You may not use our products for any unlawful purpose or transmit any malicious code. A breach of these Terms may result in termination of your access to the Service.</p>\n<h2>Section 2 — General conditions</h2>\n<p>We reserve the right to refuse or cancel service for legitimate reasons (such as suspected fraud, unlawful use, or breach of these Terms). You agree not to reproduce, copy, sell or exploit any part of the Service without our written permission.</p>\n<h2>Section 3 — Accuracy of information</h2>\n<p>The material on this site is provided for general information and may not always be complete or current. This does not affect our obligations to you as a consumer, including the accuracy of the information we are legally required to provide before you place an order.</p>\n<h2>Section 4 — Prices, taxes and fees</h2>\n<p>The price that applies to your order is the price displayed at the time you place it. Prices are shown in your local currency. VAT is included on orders with a goods value of up to €150; see our Shipping policy for larger orders. The total price payable, including all taxes and any shipping costs, is shown at checkout before you complete your order. We do not charge any hidden fees. </p>\n<h2>Section 5 — Products</h2>\n<p>We try to display product colours and images as accurately as possible but cannot guarantee your screen will show them accurately. Products may have limited quantities and are subject to our Returns, Refunds &amp; Consumer Rights policy.</p>\n<h2>Section 6 — Orders and billing</h2>\n<p>We may refuse or, for legitimate reasons, limit or cancel an order (for example, suspected fraud or a pricing error). If we cancel an order, we will contact you and refund any amount you have paid. You agree to provide current, complete and accurate purchase information.</p>\n<h2>Section 7 — Delivery</h2>\n<p>Orders are processed within 2–4 business days and delivery estimates are shown at checkout. Full details are set out in our Shipping policy.</p>\n<h2>Section 8 — Third-party tools and links</h2>\n<p>We may provide access to third-party tools or links that we do not control. We are not responsible for their content or practices. This does not limit your statutory rights against us for products we sell to you.</p>\n<h2>Section 9 — Personal information</h2>\n<p>Your submission of personal data through the store is governed by our Privacy Policy, which explains how we collect, use and protect your data and your rights under the GDPR.</p>\n<h2>Section 10 — Errors</h2>\n<p>Where an order is affected by an obvious or manifest error (for example, a clearly incorrect price), we may correct it or cancel the order and refund you in full. This does not affect your statutory rights.</p>\n<h2>Section 11 — Prohibited uses</h2>\n<p>You may not use the site for any unlawful purpose, to infringe intellectual-property rights, to submit false information, to upload malicious code, to scrape or spam, or to interfere with the security of the Service.</p>\n<h2>Section 12 — Limitation of liability</h2>\n<p>To the maximum extent permitted by law, we are not liable for indirect or consequential losses arising from your use of the Service. <strong>Nothing in these Terms excludes or limits our liability where it would be unlawful to do so</strong>, including for death or personal injury caused by negligence, fraud, defective products, or breach of the statutory guarantees that apply to goods sold to consumers.</p>\n<h2>Section 13 — Severability and changes</h2>\n<p>If any provision is found unenforceable, the remaining provisions continue in force. We may update these Terms by posting changes here; changes apply to orders placed after they are posted.</p>\n<h2>Section 14 — Governing law and disputes</h2>\n<p>These Terms are governed by the laws of Sweden. If you are a consumer, you also benefit from the mandatory provisions of the law of the country where you live. Disputes may be referred to the bodies described in our Returns, Refunds &amp; Consumer Rights policy.</p>\n<h2>Section 15 — Intellectual property</h2>\n<p>All content on this site — including the \"Cavaier\" name and logo, images, text and designs — is owned by Cavaier AB or used under licence. The \"Cavaier\" word mark (EUTM No. 019085852) and logo (EUTM No. 019040981) are registered European Union trade marks owned by Cavaier AB.</p>\n<h2>Section 16 — Contact information</h2>\n<p>Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden<br>Org. nr: 559267-9541 · VAT: SE559267954101<br>Email: info@cavaier.com</p><p><em>Last updated: December 22, 2026</em></p>"
+  },
+  "gid://shopify/ShopPolicy/70827213125": {
+   "body": "<p>This policy explains how we process and ship orders placed in this store.</p>\n<h2>Order processing time</h2>\n<p>Please allow <strong>2–4 business days</strong> for us to process your order after payment is confirmed. During sale periods and peak seasons, processing may take up to <strong>5 business days</strong>. Once your order has shipped, we send a confirmation email with a tracking number.</p>\n<h2>Expected delivery times</h2>\n<p>Delivery times are estimates and run from the date of dispatch:</p>\n<ul><li><strong>Finland:</strong> 2–5 business days</li></ul>\n<p>Delivery can take longer due to an incorrect address, peak seasons or other factors outside our control. If your order is more than 4 business days past its expected delivery date, please contact us.</p>\n<h2>Shipping rates</h2>\n<p>Standard shipping costs €5.95 and is free on orders from €35. Express shipping costs €14.95.</p>\n<p>Shipping options and their costs are calculated from your delivery address and shown at checkout before you complete your purchase.</p>\n<h2>Taxes and fees</h2>\n<p>On orders with a goods value of up to and including <strong>€150</strong>, VAT is included in the price you pay at checkout. On orders above €150 that are shipped from outside the EU, no VAT is charged at checkout. The carrier or customs may then charge import VAT, customs duties and handling fees on or before delivery, and you pay these as the customer.</p>\n<h2>Lost, delayed or damaged packages</h2>\n<p>Until you receive your order, the risk of loss or damage in transit is ours. If your order is lost, does not arrive, or arrives damaged, contact us at <strong>info@cavaier.com</strong> with your order number and we will put it right — by reshipment or refund as appropriate.</p>\n<h2>Refused or uncollected deliveries</h2>\n<p>If a parcel is refused or not collected and is returned to us, any refund is handled in accordance with our Returns, Refunds &amp; Consumer Rights policy.</p>\n<h2>Contact</h2>\n<p>Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden<br>Org. nr: 559267-9541 · VAT: SE559267954101<br>Email: info@cavaier.com</p><p><em>Last updated: December 22, 2026</em></p>"
+  },
+  "gid://shopify/ShopPolicy/70827278661": {
+   "body": "<p>Company name: Cavaier AB<br>Trade name: Cavaier</p>\n<p>Email: info@cavaier.com</p>\n<p>Physical address: Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden</p>\n<p>VAT number: SE559267954101<br>Org. nr: 559267-9541</p>"
+  },
+  "gid://shopify/ShopPolicy/70827311429": {
+   "body": "<p>Company name: Cavaier AB<br>Trade name: Cavaier</p>\n<p>Email: info@cavaier.com</p>\n<p>Physical address: Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden</p>\n<p>VAT number: SE559267954101<br>Org. nr: 559267-9541</p>"
+  },
+  "gid://shopify/ShopPolicy/70827376965": {
+   "body": "<h2>Returns, Refunds &amp; Consumer Rights</h2>\n<p>This policy applies to orders placed in this online store. The rights described here are those of consumers — natural persons buying for purposes outside a trade or profession.</p>\n<p>These terms are governed by Swedish law, as Cavaier AB is based in Sweden. Where mandatory consumer law in your country of residence (such as Finland) gives you stronger rights, those rights continue to apply.</p>\n<h3>1. Right of withdrawal (14 days)</h3>\n<p>As a consumer in the EU or EEA buying at a distance, you have the right to withdraw from your purchase within <strong>14 days</strong> without giving a reason. The period begins on the day you take physical possession of the goods (or the last item, if delivered in several shipments).</p>\n<p><strong>How to withdraw.</strong> Before the 14 days expire, email <strong>info@cavaier.com</strong> with your order number and postal code, or use the model withdrawal form. You meet the deadline as long as you send your notice before the period ends.</p>\n<p><strong>Returning the goods.</strong> After notifying us, send the goods back within <strong>14 days</strong>. You bear the direct cost of returning them.</p>\n<p><strong>Condition of the goods.</strong> You are liable for any reduction in value resulting from handling beyond what is necessary to establish the nature, characteristics and functioning of the goods.</p>\n<p><strong>Your refund.</strong> We refund all payments received, including the standard outbound delivery cost, no later than <strong>14 days</strong> from the day we are informed of your withdrawal. If you chose a delivery option more expensive than our standard service, we refund only up to the cost of the standard option. We may withhold the refund until we receive the goods back, or until you provide proof that you have sent them, whichever is earlier. Refunds are made to your original payment method, at no cost to you.</p>\n<h3>2. Exceptions</h3>\n<ul><li><strong>Sealed goods unsuitable for return for health or hygiene reasons, where the seal has been broken after delivery</strong> — including pierced earrings supplied in a sealed hygiene package. If the seal is intact, the item may be returned.</li><li><strong>Goods made to your specifications or clearly personalised.</strong></li></ul>\n<h3>3. Cost of returns</h3>\n<p>For change-of-mind returns you arrange and pay for the return yourself with any carrier. We recommend a tracked service and ask that you send us the tracking number. We do not charge any administration, handling or restocking fee.</p>\n<h3>4. Faulty or incorrect goods</h3>\n<p>If an item is faulty, damaged on arrival, incorrectly described, or not what you ordered, you have a legal guarantee of at least <strong>2 years</strong> from delivery (3 years under Swedish law, or the longer period provided by the law of your country). You may choose repair or replacement free of charge; if that is not possible, you are entitled to a price reduction or a refund. Email <strong>info@cavaier.com</strong> with your order number and a description (photos help). For a confirmed fault you pay nothing — we cover return shipping and the remedy.</p>\n<h3>5. Refused or uncollected deliveries</h3>\n<p>If a parcel is refused or not collected and is returned to us, it is treated as a withdrawal. We refund the price paid and the standard outbound delivery cost, and may deduct only the actual return-transport cost incurred.</p>\n<h3>6. How to start a return</h3>\n<p>Email <a href=\"mailto:info@cavaier.com\">info@cavaier.com</a> with your order number, postal code and your request. We will confirm the return address and next steps. Please do not ship a return until we have confirmed the address.</p>\n<h3>7. Dispute resolution</h3>\n<p>If we cannot resolve a dispute directly, you can refer it to the Swedish National Board for Consumer Disputes (Allmänna reklamationsnämnden, ARN), Box 174, 101 23 Stockholm, www.arn.se. Consumers in Finland can also get free help from the European Consumer Centre Finland (kkv.fi) and the wider ECC network (www.eccnet.eu).</p>\n<h3>Company details</h3>\n<p>Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden<br>Org. nr: 559267-9541 · VAT: SE559267954101<br>Email: info@cavaier.com</p><p><em>Last updated: December 6, 2026</em></p>"
+  }
+ }
+}

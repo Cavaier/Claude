@@ -1,0 +1,1741 @@
+===== gid://shopify/EmailTemplate/128287998277
+FINNISH SUBJECT: Kiitos, {{ customer.first_name }}. Tilaus {{ name }} on vahvistettu
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign next_code = 'NEXT12' -%}
+{%- assign rec_handles = 'cuban-necklace-for-him|minimal-cuff-for-him|rope-necklace-for-him|cube-bracelet-for-him|rope-bracelet-for-him|3x-minimal-stack-set-for-him' | split: '|' -%}
+{%- assign rec_names = 'Cuban-kaulakoru|Minimal-rannerengas|Rope-kaulakoru|Cube-rannekoru|Rope-rannekoru|3x Minimal Stack -setti' | split: '|' -%}
+{%- assign rec_images = 'https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cubannecklace_1_kopia2.png?v=1764882075|https://cdn.shopify.com/s/files/1/0824/8944/2617/files/minimalcuffsta-FINAL.jpg?v=1756570365|https://cdn.shopify.com/s/files/1/0824/8944/2617/files/ropenecklace_1_9a0acd3d-b7d4-4a76-ac6e-d423921ff86e.png?v=1764882140|https://cdn.shopify.com/s/files/1/0824/8944/2617/products/B91B6EFC-1168-4000-8DF1-35F84DFA897C.png?v=1762530506|https://cdn.shopify.com/s/files/1/0824/8944/2617/products/B91B6EFC-1168-4000-8DF1-35F84DFA897C_6c7021ca-afb9-489f-8b2d-0963324d2f3b.png?v=1762530506|https://cdn.shopify.com/s/files/1/0824/8944/2617/files/12616-511.png?v=1791296943' | split: '|' -%}
+{%- assign set_keyword = '--no-case-line--' -%}
+{%- capture track_url -%}{{ order_status_url | default: shop.url }}{%- endcapture -%}
+{%- assign lang = 'fi' -%}
+{%- assign T = "Tilauksesi on vahvistettu.|Tilaus vahvistettu|Tilaus|Kiitos,|Kiitos.|Olemme vastaanottaneet tilauksesi. Lähetämme sinulle sähköpostia heti, kun se on lähetetty.|Saat sähköpostin, kun tilauksesi on noudettavissa.|Valmistelemme tilaustasi toimitusta varten.|Maksuasi käsitellään. Saat sähköpostin, kun tilauksesi on vahvistettu.|Saat vahvistuksen sähköpostitse, kun maksu on suoritettu.|Tilauksesi on vahvistettu.|Arvioitu toimitus|Toimitustiedot|Lahjakortin saaja saa sähköpostin, jossa on lahjakortin koodi.|Saat lahjakorteista erilliset sähköpostit.|lisää|Vahvistettu|Pakattu|Matkalla|Toimitettu|Näytä tilaus|tai|jatka ostoksia|Käy kaupassamme|Seuraavaan tilaukseesi|12 % alennus seuraavasta tilauksestasi|Kiitos, että teit ostoksia meillä. Käytä alla olevaa koodia kassalla.|Saatat pitää myös näistä|Näytä kaikki|Osta|Tilauksen yhteenveto|Settiin sisältyy korukotelo.|Peruutettu|Hyvitetty|Ilmainen|Välisumma|Alennus|Toimitus|Nouto|Tullimaksut|Verot|Juomaraha|Yhteensä|Maksettu tänään|Maksettavaa|Säästit|päättyen|Hyvitys|Asiakastiedot|Toimitusosoite|Laskutusosoite|Sijainti|Maksu|Toimitustapa|Lahjakortti|Lahjakortin saldo|Erääntyy|Summa|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Osa pakettia|Seuraa tilausta" | split: "|" -%}
+{%- assign t_pre = T[0] -%}
+{%- assign t_tag = T[1] -%}
+{%- assign t_order = T[2] -%}
+{%- assign t_thanks = T[3] -%}
+{%- assign t_thanks_plain = T[4] -%}
+{%- assign t_lead_ship = T[5] -%}
+{%- assign t_lead_pickup = T[6] -%}
+{%- assign t_lead_local = T[7] -%}
+{%- assign t_lead_pending = T[8] -%}
+{%- assign t_lead_action = T[9] -%}
+{%- assign t_lead_plain = T[10] -%}
+{%- assign t_est = T[11] -%}
+{%- assign t_dinfo = T[12] -%}
+{%- assign t_gift_rec = T[13] -%}
+{%- assign t_gift_sep = T[14] -%}
+{%- assign t_more = T[15] -%}
+{%- assign t_s1 = T[16] -%}
+{%- assign t_s2 = T[17] -%}
+{%- assign t_s3 = T[18] -%}
+{%- assign t_s4 = T[19] -%}
+{%- assign t_view = T[20] -%}
+{%- assign t_or = T[21] -%}
+{%- assign t_browse = T[22] -%}
+{%- assign t_visit = T[23] -%}
+{%- assign t_next_label = T[24] -%}
+{%- assign t_next_title = T[25] -%}
+{%- assign t_next_text = T[26] -%}
+{%- assign t_also = T[27] -%}
+{%- assign t_viewall = T[28] -%}
+{%- assign t_shop = T[29] -%}
+{%- assign t_summary = T[30] -%}
+{%- assign t_case = T[31] -%}
+{%- assign t_cancelled = T[32] -%}
+{%- assign t_refunded = T[33] -%}
+{%- assign t_free = T[34] -%}
+{%- assign t_subtotal = T[35] -%}
+{%- assign t_discount = T[36] -%}
+{%- assign t_shipping = T[37] -%}
+{%- assign t_pickup = T[38] -%}
+{%- assign t_duties = T[39] -%}
+{%- assign t_taxes = T[40] -%}
+{%- assign t_tip = T[41] -%}
+{%- assign t_total = T[42] -%}
+{%- assign t_paid_today = T[43] -%}
+{%- assign t_total_due = T[44] -%}
+{%- assign t_saved = T[45] -%}
+{%- assign t_ending_in = T[46] -%}
+{%- assign t_refund = T[47] -%}
+{%- assign t_cust = T[48] -%}
+{%- assign t_ship_addr = T[49] -%}
+{%- assign t_bill_addr = T[50] -%}
+{%- assign t_location = T[51] -%}
+{%- assign t_payment = T[52] -%}
+{%- assign t_ship_method = T[53] -%}
+{%- assign t_gift_card = T[54] -%}
+{%- assign t_gift_balance = T[55] -%}
+{%- assign t_due = T[56] -%}
+{%- assign t_amount = T[57] -%}
+{%- assign t_need = T[58] -%}
+{%- assign t_reply_title = T[59] -%}
+{%- assign t_reply_text = T[60] -%}
+{%- assign t_back = T[61] -%}
+{%- assign t_part_of = T[62] -%}
+{%- assign t_track = T[63] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign R1 = F | append: "font-size:12px;line-height:1.4;color:#6a6a6a;padding:0 0 9px 0;" -%}
+{%- assign R2 = F | append: "font-size:12px;line-height:1.4;color:#6a6a6a;padding:9px 0 0 0;" -%}
+{%- assign SM = "font-size:12px;line-height:1.35;color:#6a6a6a;" -%}
+{%- assign TG = "display:inline-block;border:1px solid #e2e2e2;border-radius:6px;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+{%- capture lead -%}
+{%- if has_pending_payment -%}
+{%- if buyer_action_required -%}{{ t_lead_action }}{%- else -%}{{ t_lead_pending }}{%- endif -%}
+{%- elsif requires_shipping -%}
+{%- case delivery_method -%}
+{%- when 'pick-up' -%}{{ t_lead_pickup }}
+{%- when 'local' -%}{{ t_lead_local }}
+{%- else -%}{{ t_lead_ship }}
+{%- endcase -%}
+{%- else -%}
+{{ t_lead_plain }}
+{%- endif -%}
+{%- endcapture -%}
+{%- assign item_count = subtotal_line_items | size -%}
+{%- assign last_row_count = item_count | modulo: 3 -%}
+{%- assign has_set = false -%}
+{%- for line in subtotal_line_items -%}
+{%- if line.title contains set_keyword -%}{%- assign has_set = true -%}{%- endif -%}
+{%- endfor -%}
+{%- assign gift_card_line_items = line_items | where: "gift_card" -%}
+{%- assign found_gift_card_with_recipient_email = false -%}
+{%- for line_item in gift_card_line_items -%}
+{%- if line_item.properties["__shopify_send_gift_card_to_recipient"] and line_item.properties["Recipient email"] -%}
+{%- assign found_gift_card_with_recipient_email = true -%}
+{%- break -%}
+{%- endif -%}
+{%- endfor -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;{{ TG }}padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="{{ TG }}padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_thanks }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_thanks_plain }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ lead }}</p>
+{%- if delivery_instructions != blank -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;"><span style="color:#212121;">{{ t_dinfo }}:</span> {{ delivery_instructions }}</p>
+{%- endif -%}
+{%- if consolidated_estimated_delivery_time -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_est }} <span style="color:#212121;">{{ consolidated_estimated_delivery_time }}</span></p>
+{%- endif -%}
+{%- if found_gift_card_with_recipient_email -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_gift_rec }}</p>
+{%- elsif gift_card_line_items.first -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_gift_sep }}</p>
+{%- endif -%}
+{%- assign transaction_count = transactions | size -%}
+{%- if transaction_count > 0 -%}
+{%- for transaction in transactions -%}
+{%- if transaction.show_buyer_pending_payment_instructions? -%}
+<p style="margin:14px 0 0 0;font-size:13px;line-height:1.5;color:#212121;">{{ transaction.buyer_pending_payment_notice }}</p>
+<table {{ TB }} style="margin-top:8px;">
+<tr>
+{%- for instruction in transaction.buyer_pending_payment_instructions -%}
+<td style="{{ F }}font-size:12px;color:#6a6a6a;padding:4px 8px 4px 0;">{{ instruction.header }}</td>
+{%- endfor -%}
+<td style="{{ F }}font-size:12px;color:#6a6a6a;padding:4px 0;">{{ t_amount }}</td>
+</tr>
+<tr>
+{%- for instruction in transaction.buyer_pending_payment_instructions -%}
+<td style="{{ F }}font-size:12px;color:#212121;padding:4px 8px 4px 0;">{{ instruction.value }}</td>
+{%- endfor -%}
+<td style="{{ F }}font-size:12px;color:#212121;padding:4px 0;">{{ transaction.amount | money }}</td>
+</tr>
+</table>
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in subtotal_line_items -%}
+{%- if line.product.title -%}{%- assign line_title = line.product.title -%}{%- else -%}{%- assign line_title = line.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.image -%}
+<img src="{{ line | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }}</div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+<table {{ TB }} style="margin-top:28px;table-layout:fixed;">
+<tr>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:2px solid #212121;padding-top:9px;{{ MC }}color:#212121;">01<br>{{ t_s1 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #e2e2e2;padding-top:10px;{{ MC }}color:#a6a6a6;">02<br>{{ t_s2 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #e2e2e2;padding-top:10px;{{ MC }}color:#a6a6a6;">03<br>{{ t_s3 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;"><div style="border-top:1px solid #e2e2e2;padding-top:10px;{{ MC }}color:#a6a6a6;">04<br>{{ t_s4 }}</div></td>
+</tr>
+</table>
+{%- if order_status_url -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;">
+<tr>
+<td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="actions-buttons" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;table-layout:fixed;">
+<tr>
+<td class="button__cell button__cell--primary" align="center" valign="middle" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border:1px solid #1b1b1a;border-radius:6px;">
+<a href="{{ order_status_url }}" class="button__text" style="display:block;padding:11px 6px;font-size:11px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_view }}</a>
+</td>
+<td width="10" style="width:10px;padding:0;font-size:0;line-height:0;">&nbsp;</td>
+<td class="button__cell" align="center" valign="middle" bgcolor="#ffffff" style="{{ F }}background-color:#ffffff;border:1px solid #bdbdbd;border-radius:6px;">
+<a href="{{ track_url }}" class="button__text" style="display:block;padding:11px 6px;font-size:11px;line-height:16px;font-weight:400;color:#212121;text-decoration:none;">{{ t_track }}</a>
+</td>
+</tr>
+</table>
+{%- if shop.url -%}
+<table role="presentation" class="link secondary-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td class="link__cell" align="center" style="padding-top:16px;{{ F }}font-size:12px;line-height:1.4;color:#6a6a6a;">{{ t_or }} <a href="{{ shop.url }}" style="color:#212121;text-decoration:underline;">{{ t_browse }}</a></td>
+</tr>
+</table>
+{%- endif -%}
+</td>
+</tr>
+</table>
+{%- elsif shop.url -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;">
+<tr>
+<td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;">
+<tr>
+<td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;">
+<a href="{{ shop.url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_visit }}</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+{%- endif -%}
+</td>
+</tr>
+</table>
+</td>
+</tr>
+{%- if next_code != blank -%}
+<tr>
+<td class="cv-pad" style="{{ F }}padding:0 26px 0 26px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }}><tr><td style="border-top:1px solid #d9d9d9;padding-top:22px;{{ F }}{{ LB }}">{{ t_next_label }}</td></tr></table>
+<table {{ TB }} bgcolor="#f8f8f8" style="margin-top:18px;background-color:#f8f8f8;border-radius:10px;border-collapse:separate;">
+<tr>
+<td valign="middle" style="padding:24px 0 24px 22px;{{ F }}">
+<div style="font-size:17px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:#212121;">{{ t_next_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#6a6a6a;padding-top:8px;">{{ t_next_text }}</div>
+<div style="padding-top:16px;"><span style="display:inline-block;border:1px solid #bdbdbd;border-radius:6px;padding:7px 12px;font-size:10px;line-height:14px;letter-spacing:.2em;color:#212121;">{{ next_code }}</span></div>
+</td>
+<td width="100" valign="middle" align="right" style="width:100px;padding:6px 18px 6px 0;font-size:0;line-height:0;">
+<img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-case-flat.png?v=1794619372" width="82" height="115" alt="" style="display:block;width:82px;height:115px;">
+</td>
+</tr>
+</table>
+</td>
+</tr>
+{%- endif -%}
+<tr>
+<td class="cv-pad" style="{{ F }}padding:0 26px 0 26px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }}>
+<tr>
+<td style="border-top:1px solid #d9d9d9;padding-top:22px;{{ F }}{{ LB }}">{{ t_also }}</td>
+<td align="right" style="border-top:1px solid #d9d9d9;padding-top:22px;{{ F }}{{ LB }}white-space:nowrap;"><a href="{{ shop.url }}/collections/all" style="color:#212121;text-decoration:underline;">{{ t_viewall }}</a></td>
+</tr>
+</table>
+<table {{ TB }} style="margin-top:18px;table-layout:fixed;">
+<tr>
+{%- assign rec_shown = 0 -%}
+{%- for handle in rec_handles -%}
+{%- assign i = forloop.index0 -%}
+{%- assign rec_skip = false -%}
+{%- if rec_shown >= 3 -%}{%- assign rec_skip = true -%}{%- endif -%}
+{%- for line in subtotal_line_items -%}
+{%- if line.product.handle == handle or line.product.title == rec_names[i] or line.title == rec_names[i] -%}{%- assign rec_skip = true -%}{%- endif -%}
+{%- endfor -%}
+{%- unless rec_skip -%}
+{%- unless rec_shown == 0 -%}<td width="14" style="width:14px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+{%- capture rec_url -%}{{ shop.url }}/products/{{ handle }}{%- endcapture -%}
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;"><a href="{{ rec_url }}" style="display:block;text-decoration:none;"><img src="{{ rec_images[i] }}&width=400&height=500&crop=center" width="160" alt="{{ rec_names[i] | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;"></a></td></tr>
+</table>
+<div style="font-size:12px;line-height:1.3;color:#212121;padding-top:10px;"><a href="{{ rec_url }}" style="color:#212121;text-decoration:none;">{{ rec_names[i] }}</a></div>
+<table {{ TB }} style="margin-top:10px;border-collapse:separate;">
+<tr><td align="center" style="border:1px solid #bdbdbd;border-radius:6px;{{ F }}"><a href="{{ rec_url }}" style="display:block;padding:6px 0;font-size:9px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#212121;text-decoration:none;">{{ t_shop }}</a></td></tr>
+</table>
+</td>
+{%- assign rec_shown = rec_shown | plus: 1 -%}
+{%- endunless -%}
+{%- endfor -%}
+{%- if rec_shown == 1 -%}<td width="14" style="width:14px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="14" style="width:14px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if rec_shown == 2 -%}<td width="14" style="width:14px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if rec_shown == 0 -%}<td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-pad" style="{{ F }}padding:0 26px 0 26px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }}><tr><td style="border-top:1px solid #d9d9d9;padding-top:22px;{{ F }}{{ LB }}">{{ t_summary }}</td></tr></table>
+<table {{ TB }} style="margin-top:18px;">
+{%- for line in subtotal_line_items -%}
+{%- if line.product.title -%}{%- assign line_title = line.product.title -%}{%- else -%}{%- assign line_title = line.title -%}{%- endif -%}
+<tr>
+<td width="44" valign="middle" style="{{ F }}width:44px;padding:{% if forloop.first %}0{% else %}16px{% endif %} 0 16px 0;border-bottom:1px solid #e2e2e2;">
+<table role="presentation" width="44" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:44px;background-color:#ffffff;border-radius:6px;border-collapse:separate;">
+<tr><td height="55" style="height:55px;padding:0;font-size:0;line-height:0;">
+{%- if line.image -%}<img src="{{ line | img_url: '176x220', crop: 'center' }}" width="44" height="55" alt="" style="display:block;width:44px;height:55px;object-fit:cover;border-radius:6px;">{%- else -%}&nbsp;{%- endif -%}
+</td></tr>
+</table>
+</td>
+<td valign="middle" style="padding:{% if forloop.first %}0{% else %}16px{% endif %} 10px 16px 14px;border-bottom:1px solid #e2e2e2;{{ F }}">
+<div style="font-size:12px;line-height:1.35;color:#212121;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{{ line.quantity }}</span></div>
+{%- if line.variant.title != 'Default Title' and line.variant.title != blank -%}
+<div style="{{ SM }}">{{ line.variant.title }}</div>
+{%- endif -%}
+{%- for group in line.groups -%}
+<div style="{{ SM }}">{{ t_part_of }}: {{ group.display_title }}</div>
+{%- endfor -%}
+{%- if line.selling_plan_allocation -%}
+<div style="{{ SM }}">{{ line.selling_plan_allocation.selling_plan.name }}</div>
+{%- endif -%}
+{%- if order.cancelled -%}
+<div style="{{ SM }}">{{ t_cancelled }}</div>
+{%- elsif line.refunded_quantity > 0 -%}
+<div style="{{ SM }}">{{ t_refunded }}</div>
+{%- endif -%}
+{%- if line.discount_allocations -%}
+{%- for discount_allocation in line.discount_allocations -%}
+{%- if discount_allocation.discount_application.target_selection != 'all' -%}
+<div style="padding-top:5px;"><span style="{{ TG }}background-color:#ffffff;padding:2px 7px;{{ MC }}color:#212121;">{{ discount_allocation.discount_application.title }}</span> <span style="font-size:12px;color:#6a6a6a;">&minus;{{ discount_allocation.amount | money }}</span></div>
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+</td>
+<td align="right" valign="middle" style="padding:{% if forloop.first %}0{% else %}16px{% endif %} 0 16px 0;border-bottom:1px solid #e2e2e2;{{ F }}font-size:12px;line-height:1.35;color:#212121;white-space:nowrap;">
+{%- if line.original_line_price != line.final_line_price -%}
+<del style="color:#a6a6a6;">{{ line.original_line_price | money }}</del><br>
+{%- endif -%}
+{%- if line.final_line_price > 0 -%}{{ line.final_line_price | money }}{%- else -%}{{ t_free }}{%- endif -%}
+</td>
+</tr>
+{%- endfor -%}
+</table>
+{%- assign order_discount_count = 0 -%}
+{%- assign total_order_discount_amount = 0 -%}
+{%- assign has_shipping_discount = false -%}
+{%- for discount_application in discount_applications -%}
+{%- if discount_application.target_selection == 'all' and discount_application.target_type == 'line_item' -%}
+{%- assign order_discount_count = order_discount_count | plus: 1 -%}
+{%- assign total_order_discount_amount = total_order_discount_amount | plus: discount_application.total_allocated_amount -%}
+{%- endif -%}
+{%- if discount_application.target_type == 'shipping_line' -%}
+{%- assign has_shipping_discount = true -%}
+{%- assign shipping_discount = discount_application.title -%}
+{%- assign shipping_amount = discount_application.total_allocated_amount -%}
+{%- endif -%}
+{%- endfor -%}
+{%- assign transaction_size = 0 -%}
+{%- assign transaction_amount = 0 -%}
+{%- assign shopify_pay_captured = false -%}
+{%- assign shop_cash_offers_captured = false -%}
+{%- for transaction in transactions -%}
+{%- if transaction.status == "success" and transaction.kind == "sale" or transaction.kind == "capture" -%}
+{%- if transaction.payment_details.credit_card_company -%}{%- assign shopify_pay_captured = true -%}{%- endif -%}
+{%- if transaction.gateway == "shop_cash" or transaction.gateway == "shop_offer" -%}{%- assign shop_cash_offers_captured = true -%}{%- endif -%}
+{%- endif -%}
+{%- if transaction.status == "success" -%}
+{%- unless transaction.kind == "authorization" or transaction.kind == "void" -%}
+{%- assign transaction_size = transaction_size | plus: 1 -%}
+{%- assign transaction_amount = transaction_amount | plus: transaction.amount -%}
+{%- endunless -%}
+{%- endif -%}
+{%- endfor -%}
+{%- if shopify_pay_captured == true and shop_cash_offers_captured == false -%}
+{%- for transaction in transactions -%}
+{%- if transaction.status == "success" -%}
+{%- if transaction.kind == "authorization" and transaction.gateway == "shop_cash" or transaction.gateway == "shop_offer" -%}
+{%- assign transaction_size = transaction_size | plus: 1 -%}
+{%- assign transaction_amount = transaction_amount | plus: transaction.amount -%}
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+<table {{ TB }} style="margin-top:18px;">
+<tr>
+<td style="{{ R1 }}">{{ t_subtotal }}</td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ subtotal_price | plus: total_order_discount_amount | money }}</td>
+</tr>
+{%- if order_discount_count > 0 -%}
+{%- for discount_application in discount_applications -%}
+{%- if discount_application.target_selection == 'all' and discount_application.target_type != 'shipping_line' -%}
+<tr>
+<td style="padding:0 0 9px 0;{{ F }}font-size:12px;line-height:1.4;color:#212121;">{{ t_discount }} <span style="{{ TG }}background-color:#ffffff;padding:2px 7px;margin-left:4px;{{ MC }}color:#212121;">{{ discount_application.title }}</span></td>
+<td align="right" style="padding:0 0 9px 0;{{ F }}font-size:12px;line-height:1.4;color:#212121;white-space:nowrap;">&minus;{{ discount_application.total_allocated_amount | money }}</td>
+</tr>
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+<tr>
+{%- if delivery_method == 'pick-up' -%}
+<td style="{{ R1 }}">{{ t_pickup }}</td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ shipping_price | money }}</td>
+{%- elsif has_shipping_discount -%}
+<td style="{{ R1 }}">{{ t_shipping }} <span style="{{ TG }}background-color:#ffffff;padding:2px 7px;margin-left:4px;{{ MC }}color:#212121;">{{ shipping_discount }}</span></td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ t_free }}</td>
+{%- else -%}
+<td style="{{ R1 }}">{{ t_shipping }}</td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ shipping_price | money }}</td>
+{%- endif -%}
+</tr>
+{%- if total_duties -%}
+<tr>
+<td style="{{ R1 }}">{{ t_duties }}</td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ total_duties | money }}</td>
+</tr>
+{%- endif -%}
+<tr>
+<td style="{{ R1 }}">{{ t_taxes }}</td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ tax_price | money }}</td>
+</tr>
+{%- if total_tip and total_tip > 0 -%}
+<tr>
+<td style="{{ R1 }}">{{ t_tip }}</td>
+<td align="right" style="{{ R1 }}white-space:nowrap;">{{ total_tip | money }}</td>
+</tr>
+{%- endif -%}
+{%- if payment_terms and payment_terms.automatic_capture_at_fulfillment == false or b2b? -%}
+{%- assign due_at_date = payment_terms.next_payment.due_at | date: "%b %d, %Y" -%}
+<tr>
+<td valign="bottom" style="border-top:1px solid #e2e2e2;padding:18px 0 0 0;{{ F }}{{ LB }}color:#212121;">{{ t_paid_today }}</td>
+<td align="right" valign="bottom" style="border-top:1px solid #e2e2e2;padding:18px 0 0 0;{{ F }}font-size:17px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:#212121;white-space:nowrap;">{{ transaction_amount | money_with_currency }}</td>
+</tr>
+<tr>
+<td style="{{ R2 }}">{{ t_total_due }} {{ due_at_date }}</td>
+<td align="right" style="{{ R2 }}white-space:nowrap;">{{ payment_terms.next_payment.amount_due | money_with_currency }}</td>
+</tr>
+{%- else -%}
+<tr>
+<td valign="bottom" style="border-top:1px solid #e2e2e2;padding:18px 0 0 0;{{ F }}{{ LB }}color:#212121;">{{ t_total }}</td>
+<td align="right" valign="bottom" style="border-top:1px solid #e2e2e2;padding:18px 0 0 0;{{ F }}font-size:17px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:#212121;white-space:nowrap;">{{ total_price | money_with_currency }}</td>
+</tr>
+{%- endif -%}
+{%- if total_discounts > 0 -%}
+<tr>
+<td colspan="2" align="right" style="{{ R2 }}">{{ t_saved }} {{ total_discounts | money }}</td>
+</tr>
+{%- endif -%}
+{%- unless payment_terms -%}
+{%- if transaction_size > 1 or transaction_amount < total_price -%}
+{%- for transaction in transactions -%}
+{%- if transaction.status == "success" and transaction.kind == "capture" or transaction.kind == "sale" -%}
+{%- if transaction.payment_details.credit_card_company -%}
+{%- capture transaction_name -%}{{ transaction.payment_details.credit_card_company }} ({{ t_ending_in }} {{ transaction.payment_details.credit_card_last_four_digits }}){%- endcapture -%}
+{%- else -%}
+{%- capture transaction_name -%}{{ transaction.gateway_display_name }}{%- endcapture -%}
+{%- endif -%}
+<tr>
+<td style="{{ R2 }}">{{ transaction_name }}</td>
+<td align="right" style="{{ R2 }}white-space:nowrap;">{{ transaction.amount | money }}</td>
+</tr>
+{%- elsif shopify_pay_captured and shop_cash_offers_captured == false and transaction.kind == "authorization" and transaction.gateway == "shop_cash" or transaction.gateway == "shop_offer" -%}
+<tr>
+<td style="{{ R2 }}">{{ transaction.gateway_display_name }}</td>
+<td align="right" style="{{ R2 }}white-space:nowrap;">{{ transaction.amount | money }}</td>
+</tr>
+{%- endif -%}
+{%- if transaction.kind == 'refund' -%}
+{%- if transaction.payment_details.credit_card_company -%}
+{%- assign refund_method_title = transaction.payment_details.credit_card_company -%}
+{%- else -%}
+{%- assign refund_method_title = transaction.gateway -%}
+{%- endif -%}
+<tr>
+<td style="{{ R2 }}">{{ t_refund }} &middot; {{ refund_method_title | capitalize }}</td>
+<td align="right" style="{{ R2 }}white-space:nowrap;">&minus;{{ transaction.amount | money }}</td>
+</tr>
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{%- endunless -%}
+</table>
+{%- if has_set -%}
+<p style="margin:22px 0 0 0;font-size:12px;line-height:1.5;color:#6a6a6a;">{{ t_case }}</p>
+{%- endif -%}
+</td>
+</tr>
+<tr>
+<td class="cv-pad" style="{{ F }}padding:0 26px 0 26px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }}><tr><td style="border-top:1px solid #d9d9d9;padding-top:22px;{{ F }}{{ LB }}">{{ t_cust }}</td></tr></table>
+<table {{ TB }} style="margin-top:18px;table-layout:fixed;">
+<tr>
+{%- if requires_shipping and shipping_address -%}
+<td width="50%" valign="top" class="cv-address" style="width:50%;padding:0 8px 22px 0;{{ F }}font-size:12px;line-height:1.6;color:#6a6a6a;">
+<div style="{{ MC }}color:#6a6a6a;padding-bottom:6px;">{{ t_ship_addr }}</div>
+{{ shipping_address | format_address }}
+</td>
+{%- endif -%}
+{%- if billing_address -%}
+<td width="50%" valign="top" class="cv-address" style="width:50%;padding:0 0 22px 8px;{{ F }}font-size:12px;line-height:1.6;color:#6a6a6a;">
+<div style="{{ MC }}color:#6a6a6a;padding-bottom:6px;">{{ t_bill_addr }}</div>
+{{ billing_address | format_address }}
+</td>
+{%- endif -%}
+</tr>
+{%- if company_location -%}
+<tr>
+<td colspan="2" valign="top" style="padding:0 0 22px 0;{{ F }}font-size:12px;line-height:1.6;color:#6a6a6a;">
+<div style="{{ MC }}color:#6a6a6a;padding-bottom:6px;">{{ t_location }}</div>
+{{ company_location.name }}
+</td>
+</tr>
+{%- endif -%}
+<tr>
+{%- if transaction_size > 0 or payment_terms and payment_terms.automatic_capture_at_fulfillment == false or b2b? -%}
+<td width="50%" valign="top" style="width:50%;padding:0 8px 0 0;{{ F }}font-size:12px;line-height:1.6;color:#6a6a6a;">
+<div style="{{ MC }}color:#6a6a6a;padding-bottom:6px;">{{ t_payment }}</div>
+{%- if payment_terms -%}
+{%- assign due_date = payment_terms.next_payment.due_at | default: nil -%}
+{%- if payment_terms.type == 'receipt' or payment_terms.type == 'fulfillment' and payment_terms.next_payment.due_at == nil -%}
+{{ payment_terms.translated_name }}<br>
+{%- else -%}
+{{ payment_terms.translated_name }}: {{ t_due }} {{ due_date | date: format: 'date' }}<br>
+{%- endif -%}
+{%- endif -%}
+{%- if transaction_size > 0 -%}
+{%- for transaction in transactions -%}
+{%- assign pay_gateway = transaction.gateway | append: " " | append: transaction.gateway_display_name | downcase -%}
+{%- if transaction.status == "success" or transaction.status == "pending" -%}
+{%- if transaction.kind == "capture" or transaction.kind == "sale" -%}
+{%- if transaction.payment_details.credit_card_company -%}
+<img src="{{ transaction.payment_details.credit_card_company | payment_icon_png_url }}" height="22" alt="{{ transaction.payment_details.credit_card_company | escape }}" style="display:inline-block;height:22px;width:auto;vertical-align:middle;margin-right:8px;"><span style="vertical-align:middle;">{{ t_ending_in }} {{ transaction.payment_details.credit_card_last_four_digits }}</span><br>
+{%- elsif transaction.payment_details.local_payment? -%}
+<img src="{{ transaction.payment_details.payment_icon_source | payment_type_img_url }}" height="22" alt="" style="display:inline-block;height:22px;width:auto;vertical-align:middle;margin-right:8px;"><span style="vertical-align:middle;">{{ transaction.payment_details.payment_method_display_name }}</span><br>
+{%- elsif pay_gateway contains "paypal" -%}
+<img src="https://cdn.shopify.com/shopifycloud/shopify/assets/payment_icons/paypal-49e4c1e03244b6d2de0d270ca0d22dd15da6e92cc7266e93eb43762df5aa355d.svg.png" height="22" alt="PayPal" style="display:inline-block;height:22px;width:auto;vertical-align:middle;margin-right:8px;"><span style="vertical-align:middle;">PayPal</span><br>
+{%- elsif transaction.gateway_display_name == "Gift card" -%}
+{{ t_gift_card }} {{ t_ending_in }} {{ transaction.payment_details.gift_card.last_four_characters | upcase }}<br>
+{{ t_gift_balance }}: {{ transaction.payment_details.gift_card.balance | money }}<br>
+{%- elsif transaction.gateway_display_name != "Shop Cash" and transaction.gateway != "shop_offer" -%}
+{{ transaction.gateway_display_name }}<br>
+{%- endif -%}
+{%- elsif transaction.kind == "authorization" and transaction.gateway_display_name == "Shop Cash" -%}
+Shop Cash: {{ transaction.amount | money }}<br>
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+</td>
+{%- endif -%}
+{%- if requires_shipping and shipping_address and shipping_method -%}
+<td width="50%" valign="top" style="width:50%;padding:0 0 0 8px;{{ F }}font-size:12px;line-height:1.6;color:#6a6a6a;">
+<div style="{{ MC }}color:#6a6a6a;padding-bottom:6px;">{{ t_ship_method }}</div>
+{%- if delivery_promise_branded_shipping_line -%}{{ delivery_promise_branded_shipping_line }}{%- else -%}{{ shipping_method.title }}{%- endif -%}
+</td>
+{%- endif -%}
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128288063813
+FINNISH SUBJECT: Tilaus {{ name }} on matkalla
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign next_code = 'NEXT12' -%}
+{%- capture track_url -%}{{ order_status_url | default: shop.url }}{%- endcapture -%}
+{%- assign T = "Matkalla|Se on matkalla,|Tilauksesi on lähetetty. Seuraa sitä alla olevasta linkistä.|Osa tilauksestasi on lähetetty. Seuraa sitä alla olevasta linkistä.|Kuljetusyhtiö|Seurantanumero|Seuraa lähetystä|näytä tilaus|Tässä lähetyksessä|Etkö ole saanut sitä? Vastaa tähän sähköpostiin, niin selvitämme asian.|/|Tilaus|Arvioitu toimitus|Vahvistettu|Pakattu|Matkalla|Toimitettu|Näytä tilaus|tai|jatka ostoksia|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Seuraavaan tilaukseesi|12 % alennus seuraavasta tilauksestasi|Kiitos, että teit ostoksia meillä. Käytä alla olevaa koodia kassalla.|Matkalla" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_all = T[2] -%}
+{%- assign t_part = T[3] -%}
+{%- assign t_carrier = T[4] -%}
+{%- assign t_trackno = T[5] -%}
+{%- assign t_btn_track = T[6] -%}
+{%- assign t_view_order = T[7] -%}
+{%- assign t_items = T[8] -%}
+{%- assign t_missing = T[9] -%}
+{%- assign t_of = T[10] -%}
+{%- assign t_order = T[11] -%}
+{%- assign t_est = T[12] -%}
+{%- assign t_s1 = T[13] -%}
+{%- assign t_s2 = T[14] -%}
+{%- assign t_s3 = T[15] -%}
+{%- assign t_s4 = T[16] -%}
+{%- assign t_view = T[17] -%}
+{%- assign t_or = T[18] -%}
+{%- assign t_browse = T[19] -%}
+{%- assign t_need = T[20] -%}
+{%- assign t_reply_title = T[21] -%}
+{%- assign t_reply_text = T[22] -%}
+{%- assign t_back = T[23] -%}
+{%- assign t_next_label = T[24] -%}
+{%- assign t_next_title = T[25] -%}
+{%- assign t_next_text = T[26] -%}
+{%- assign t_pre = T[27] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{%- if fulfillment.item_count == item_count -%}{{ t_all }}{%- else -%}{{ t_part }}{%- endif -%}</p>
+{%- if fulfillment.estimated_delivery_at -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_est }} <span style="color:#212121;">{{ fulfillment.estimated_delivery_at | date: format: 'date' }}</span></p>
+{%- endif -%}
+{%- assign ship_count = fulfillment.fulfillment_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in fulfillment.fulfillment_line_items -%}
+{%- if line.line_item.product.title -%}{%- assign line_title = line.line_item.product.title -%}{%- else -%}{%- assign line_title = line.line_item.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.line_item.image -%}
+<img src="{{ line.line_item | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{%- if line.quantity < line.line_item.quantity -%}{{ line.quantity }} {{ t_of }} {{ line.line_item.quantity }}{%- else -%}{{ line.quantity }}{%- endif -%}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+<table {{ TB }} style="margin-top:28px;table-layout:fixed;"><tr>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">01<br>{{ t_s1 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">02<br>{{ t_s2 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:2px solid #212121;padding-top:9px;{{ MC }}color:#212121;">03<br>{{ t_s3 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;"><div style="border-top:1px solid #e2e2e2;padding-top:10px;{{ MC }}color:#a6a6a6;">04<br>{{ t_s4 }}</div></td>
+</tr></table>
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ track_url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_btn_track }}</a></td></tr></table>
+{%- if shop.url -%}
+<table role="presentation" class="link secondary-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="link__cell" align="center" style="padding-top:16px;{{ F }}font-size:12px;line-height:1.4;color:#6a6a6a;">{{ t_or }} <a href="{{ shop.url }}" style="color:#212121;text-decoration:underline;">{{ t_browse }}</a></td>
+</tr></table>
+{%- endif -%}
+</td></tr></table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128288391493
+FINNISH SUBJECT: Tilausta {{ name }} on päivitetty
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign T = "Tilaus päivitetty|Tilaustasi on päivitetty,|Olemme tehneet muutoksia tilaukseesi. Näet uusimmat tiedot alla olevasta linkistä.|Tilaus|Näytä tilaus|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Tilaus päivitetty" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_l1 = T[2] -%}
+{%- assign t_order = T[3] -%}
+{%- assign t_view = T[4] -%}
+{%- assign t_need = T[5] -%}
+{%- assign t_reply_title = T[6] -%}
+{%- assign t_reply_text = T[7] -%}
+{%- assign t_back = T[8] -%}
+{%- assign t_pre = T[9] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_l1 }}</p>
+{%- if custom_message != blank -%}<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#212121;">{{ custom_message }}</p>{%- endif -%}
+{%- if subtotal_line_items.size > 0 -%}
+{%- assign ship_count = subtotal_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in subtotal_line_items -%}
+{%- if line.product.title -%}{%- assign line_title = line.product.title -%}{%- else -%}{%- assign line_title = line.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.image -%}
+<img src="{{ line | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{{ line.quantity }}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+{%- endif -%}
+{%- if order_status_url -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ order_status_url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_view }}</a></td></tr></table>
+</td></tr></table>
+{%- else -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ shop.url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_back }}</a></td></tr></table>
+</td></tr></table>
+{%- endif -%}
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128288424261
+FINNISH SUBJECT: Tilaus {{ name }} on peruutettu
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign T = "Tilaus peruutettu|Tilauksesi on peruutettu,|Tilauksesi on peruutettu ja maksusi on hyvitetty. Voi kestää muutaman arkipäivän, ennen kuin hyvitys näkyy tililläsi.|Tilauksesi on peruutettu, eikä sinulta ole veloitettu mitään.|Tilauksesi on peruutettu.|Tilaus|Näytä tilaus|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Tilaus peruutettu" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_l1 = T[2] -%}
+{%- assign t_l2 = T[3] -%}
+{%- assign t_l3 = T[4] -%}
+{%- assign t_order = T[5] -%}
+{%- assign t_view = T[6] -%}
+{%- assign t_need = T[7] -%}
+{%- assign t_reply_title = T[8] -%}
+{%- assign t_reply_text = T[9] -%}
+{%- assign t_back = T[10] -%}
+{%- assign t_pre = T[11] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{%- if financial_status == 'refunded' -%}{{ t_l1 }}{%- elsif financial_status == 'voided' -%}{{ t_l2 }}{%- else -%}{{ t_l3 }}{%- endif -%}</p>
+{%- if subtotal_line_items.size > 0 -%}
+{%- assign ship_count = subtotal_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in subtotal_line_items -%}
+{%- if line.product.title -%}{%- assign line_title = line.product.title -%}{%- else -%}{%- assign line_title = line.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.image -%}
+<img src="{{ line | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{{ line.quantity }}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+{%- endif -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ shop.url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_back }}</a></td></tr></table>
+</td></tr></table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128288489797
+FINNISH SUBJECT: Hyvitys tilauksesta {{ name }}
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign T = "Hyvitys|Hyvityksesi on matkalla,|Olemme hyvittäneet %s alkuperäiselle maksutavallesi. Voi kestää muutaman arkipäivän, ennen kuin hyvitys näkyy tililläsi.|Tilaus|Näytä tilaus|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Hyvitys" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_l1 = T[2] -%}
+{%- assign t_order = T[3] -%}
+{%- assign t_view = T[4] -%}
+{%- assign t_need = T[5] -%}
+{%- assign t_reply_title = T[6] -%}
+{%- assign t_reply_text = T[7] -%}
+{%- assign t_back = T[8] -%}
+{%- assign t_pre = T[9] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+{%- capture amt -%}<span dir="ltr" style="color:#212121;white-space:nowrap;">{{ amount | money_with_currency }}</span>{%- endcapture -%}
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_l1 | replace: '%s', amt }}</p>
+{%- if refund_line_items.size > 0 -%}
+{%- assign ship_count = refund_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in refund_line_items -%}
+{%- if line.line_item.product.title -%}{%- assign line_title = line.line_item.product.title -%}{%- else -%}{%- assign line_title = line.line_item.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.line_item.image -%}
+<img src="{{ line.line_item | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{{ line.quantity }}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+{%- endif -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ shop.url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_back }}</a></td></tr></table>
+</td></tr></table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128289046853
+FINNISH SUBJECT: Tilauksen {{ name }} toimituspäivitys
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign next_code = 'NEXT12' -%}
+{%- capture track_url -%}{{ order_status_url | default: shop.url }}{%- endcapture -%}
+{%- assign T = "Toimituspäivitys|Toimituspäivitys,|Tilauksesi seurantatiedot ovat muuttuneet. Uusimmat tiedot löydät alta.|Tilauksesi osan seurantatiedot ovat muuttuneet. Uusimmat tiedot löydät alta.|Kuljetusyhtiö|Seurantanumero|Seuraa lähetystä|näytä tilaus|Tässä lähetyksessä|Etkö ole saanut sitä? Vastaa tähän sähköpostiin, niin selvitämme asian.|/|Tilaus|Arvioitu toimitus|Vahvistettu|Pakattu|Matkalla|Toimitettu|Näytä tilaus|tai|jatka ostoksia|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Seuraavaan tilaukseesi|12 % alennus seuraavasta tilauksestasi|Kiitos, että teit ostoksia meillä. Käytä alla olevaa koodia kassalla.|Toimituspäivitys" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_all = T[2] -%}
+{%- assign t_part = T[3] -%}
+{%- assign t_carrier = T[4] -%}
+{%- assign t_trackno = T[5] -%}
+{%- assign t_btn_track = T[6] -%}
+{%- assign t_view_order = T[7] -%}
+{%- assign t_items = T[8] -%}
+{%- assign t_missing = T[9] -%}
+{%- assign t_of = T[10] -%}
+{%- assign t_order = T[11] -%}
+{%- assign t_est = T[12] -%}
+{%- assign t_s1 = T[13] -%}
+{%- assign t_s2 = T[14] -%}
+{%- assign t_s3 = T[15] -%}
+{%- assign t_s4 = T[16] -%}
+{%- assign t_view = T[17] -%}
+{%- assign t_or = T[18] -%}
+{%- assign t_browse = T[19] -%}
+{%- assign t_need = T[20] -%}
+{%- assign t_reply_title = T[21] -%}
+{%- assign t_reply_text = T[22] -%}
+{%- assign t_back = T[23] -%}
+{%- assign t_next_label = T[24] -%}
+{%- assign t_next_title = T[25] -%}
+{%- assign t_next_text = T[26] -%}
+{%- assign t_pre = T[27] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{%- if fulfillment.item_count == item_count -%}{{ t_all }}{%- else -%}{{ t_part }}{%- endif -%}</p>
+{%- if fulfillment.estimated_delivery_at -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_est }} <span style="color:#212121;">{{ fulfillment.estimated_delivery_at | date: format: 'date' }}</span></p>
+{%- endif -%}
+{%- assign ship_count = fulfillment.fulfillment_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in fulfillment.fulfillment_line_items -%}
+{%- if line.line_item.product.title -%}{%- assign line_title = line.line_item.product.title -%}{%- else -%}{%- assign line_title = line.line_item.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.line_item.image -%}
+<img src="{{ line.line_item | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{%- if line.quantity < line.line_item.quantity -%}{{ line.quantity }} {{ t_of }} {{ line.line_item.quantity }}{%- else -%}{{ line.quantity }}{%- endif -%}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+<table {{ TB }} style="margin-top:28px;table-layout:fixed;"><tr>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">01<br>{{ t_s1 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">02<br>{{ t_s2 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:2px solid #212121;padding-top:9px;{{ MC }}color:#212121;">03<br>{{ t_s3 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;"><div style="border-top:1px solid #e2e2e2;padding-top:10px;{{ MC }}color:#a6a6a6;">04<br>{{ t_s4 }}</div></td>
+</tr></table>
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ track_url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_btn_track }}</a></td></tr></table>
+{%- if shop.url -%}
+<table role="presentation" class="link secondary-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="link__cell" align="center" style="padding-top:16px;{{ F }}font-size:12px;line-height:1.4;color:#6a6a6a;">{{ t_or }} <a href="{{ shop.url }}" style="color:#212121;text-decoration:underline;">{{ t_browse }}</a></td>
+</tr></table>
+{%- endif -%}
+</td></tr></table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128289079621
+FINNISH SUBJECT: Tilaus {{ name }} on jakelussa
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign next_code = 'NEXT12' -%}
+{%- capture track_url -%}{{ order_status_url | default: shop.url }}{%- endcapture -%}
+{%- assign T = "Jakelussa|Pian perillä,|Tilauksesi on jakelussa ja saapuu pian perille.|Osa tilauksestasi on jakelussa ja saapuu pian perille.|Kuljetusyhtiö|Seurantanumero|Seuraa lähetystä|näytä tilaus|Tässä lähetyksessä|Etkö ole saanut sitä? Vastaa tähän sähköpostiin, niin selvitämme asian.|/|Tilaus|Arvioitu toimitus|Vahvistettu|Pakattu|Matkalla|Toimitettu|Näytä tilaus|tai|jatka ostoksia|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Seuraavaan tilaukseesi|12 % alennus seuraavasta tilauksestasi|Kiitos, että teit ostoksia meillä. Käytä alla olevaa koodia kassalla.|Jakelussa" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_all = T[2] -%}
+{%- assign t_part = T[3] -%}
+{%- assign t_carrier = T[4] -%}
+{%- assign t_trackno = T[5] -%}
+{%- assign t_btn_track = T[6] -%}
+{%- assign t_view_order = T[7] -%}
+{%- assign t_items = T[8] -%}
+{%- assign t_missing = T[9] -%}
+{%- assign t_of = T[10] -%}
+{%- assign t_order = T[11] -%}
+{%- assign t_est = T[12] -%}
+{%- assign t_s1 = T[13] -%}
+{%- assign t_s2 = T[14] -%}
+{%- assign t_s3 = T[15] -%}
+{%- assign t_s4 = T[16] -%}
+{%- assign t_view = T[17] -%}
+{%- assign t_or = T[18] -%}
+{%- assign t_browse = T[19] -%}
+{%- assign t_need = T[20] -%}
+{%- assign t_reply_title = T[21] -%}
+{%- assign t_reply_text = T[22] -%}
+{%- assign t_back = T[23] -%}
+{%- assign t_next_label = T[24] -%}
+{%- assign t_next_title = T[25] -%}
+{%- assign t_next_text = T[26] -%}
+{%- assign t_pre = T[27] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{%- if fulfillment.item_count == item_count -%}{{ t_all }}{%- else -%}{{ t_part }}{%- endif -%}</p>
+{%- if fulfillment.estimated_delivery_at -%}
+<p style="margin:10px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{{ t_est }} <span style="color:#212121;">{{ fulfillment.estimated_delivery_at | date: format: 'date' }}</span></p>
+{%- endif -%}
+{%- assign ship_count = fulfillment.fulfillment_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in fulfillment.fulfillment_line_items -%}
+{%- if line.line_item.product.title -%}{%- assign line_title = line.line_item.product.title -%}{%- else -%}{%- assign line_title = line.line_item.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.line_item.image -%}
+<img src="{{ line.line_item | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{%- if line.quantity < line.line_item.quantity -%}{{ line.quantity }} {{ t_of }} {{ line.line_item.quantity }}{%- else -%}{{ line.quantity }}{%- endif -%}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+<table {{ TB }} style="margin-top:28px;table-layout:fixed;"><tr>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">01<br>{{ t_s1 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">02<br>{{ t_s2 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:2px solid #212121;padding-top:9px;{{ MC }}color:#212121;">03<br>{{ t_s3 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;"><div style="border-top:1px solid #e2e2e2;padding-top:10px;{{ MC }}color:#a6a6a6;">04<br>{{ t_s4 }}</div></td>
+</tr></table>
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ track_url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_btn_track }}</a></td></tr></table>
+{%- if shop.url -%}
+<table role="presentation" class="link secondary-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="link__cell" align="center" style="padding-top:16px;{{ F }}font-size:12px;line-height:1.4;color:#6a6a6a;">{{ t_or }} <a href="{{ shop.url }}" style="color:#212121;text-decoration:underline;">{{ t_browse }}</a></td>
+</tr></table>
+{%- endif -%}
+</td></tr></table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+
+
+===== gid://shopify/EmailTemplate/128289112389
+FINNISH SUBJECT: Tilaus {{ name }} on toimitettu
+SAME AS MAIN: {'title': True, 'body_html': True}
+--- FINNISH BODY
+{%- assign lang = 'fi' -%}
+{%- assign next_code = 'NEXT12' -%}
+{%- capture track_url -%}{{ order_status_url | default: shop.url }}{%- endcapture -%}
+{%- assign T = "Toimitettu|Se on perillä,|Tilauksesi on toimitettu. Toivottavasti pidät siitä.|Osa tilauksestasi on toimitettu. Toivottavasti pidät siitä.|Kuljetusyhtiö|Seurantanumero|Seuraa lähetystä|näytä tilaus|Tässä lähetyksessä|Etkö ole saanut sitä? Vastaa tähän sähköpostiin, niin selvitämme asian.|/|Tilaus|Arvioitu toimitus|Vahvistettu|Pakattu|Matkalla|Toimitettu|Näytä tilaus|tai|jatka ostoksia|Tarvitsetko apua?|Vastaa tähän sähköpostiin.|Oikea ihminen vastaa sinulle.|Takaisin kauppaan|Seuraavaan tilaukseesi|12 % alennus seuraavasta tilauksestasi|Kiitos, että teit ostoksia meillä. Käytä alla olevaa koodia kassalla.|Toimitettu" | split: "|" -%}
+{%- assign t_tag = T[0] -%}
+{%- assign t_h1 = T[1] -%}
+{%- assign t_all = T[2] -%}
+{%- assign t_part = T[3] -%}
+{%- assign t_carrier = T[4] -%}
+{%- assign t_trackno = T[5] -%}
+{%- assign t_btn_track = T[6] -%}
+{%- assign t_view_order = T[7] -%}
+{%- assign t_items = T[8] -%}
+{%- assign t_missing = T[9] -%}
+{%- assign t_of = T[10] -%}
+{%- assign t_order = T[11] -%}
+{%- assign t_est = T[12] -%}
+{%- assign t_s1 = T[13] -%}
+{%- assign t_s2 = T[14] -%}
+{%- assign t_s3 = T[15] -%}
+{%- assign t_s4 = T[16] -%}
+{%- assign t_view = T[17] -%}
+{%- assign t_or = T[18] -%}
+{%- assign t_browse = T[19] -%}
+{%- assign t_need = T[20] -%}
+{%- assign t_reply_title = T[21] -%}
+{%- assign t_reply_text = T[22] -%}
+{%- assign t_back = T[23] -%}
+{%- assign t_next_label = T[24] -%}
+{%- assign t_next_title = T[25] -%}
+{%- assign t_next_text = T[26] -%}
+{%- assign t_pre = T[27] -%}
+{%- assign F = "font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;" -%}
+{%- assign LB = "font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:#6a6a6a;" -%}
+{%- assign MC = "font-size:9px;line-height:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;" -%}
+{%- assign TB = 'role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"' -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<title>{{ t_tag }} {{ order_name }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<meta name="x-apple-disable-message-reformatting">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root { color-scheme: light only; }
+body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table { border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { text-decoration: none; }
+.cv-address p { margin: 0; }
+@media only screen and (max-width: 420px) {
+.cv-pad { padding-left: 20px !important; padding-right: 20px !important; }
+.cv-side { padding-left: 12px !important; padding-right: 12px !important; }
+.cv-card { padding: 22px 20px 26px 20px !important; }
+.cv-h1 { font-size: 28px !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f1f1;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f1f1f1;font-size:1px;line-height:1px;">{{ t_pre }} {{ order_name }}</div>
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;">
+<tr><td align="center" style="{{ F }}padding:0;">
+<table {{ TB }} style="width:100%;max-width:600px;margin:0 auto;{{ F }}color:#212121;">
+<tr>
+<td class="cv-side" background="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200" bgcolor="#f1f1f1" valign="top" style="{{ F }}background-color:#f1f1f1;background-image:url('https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-hero.jpg?v=1794598118&width=1200');background-repeat:no-repeat;background-position:top center;background-size:100% auto;padding:0 18px;">
+<div style="height:0;padding-top:52%;font-size:0;line-height:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#ffffff" style="background-color:#ffffff;border-radius:10px;border-collapse:separate;">
+<tr>
+<td class="cv-card" style="padding:26px 26px 30px 26px;{{ F }}">
+<table {{ TB }}>
+<tr>
+<td align="left" valign="top" style="{{ F }}font-size:0;line-height:0;">
+<span style="float:right;display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 8px;{{ MC }}color:#212121;white-space:nowrap;">{{ t_order }} {{ order_name }}</span>
+<span style="display:inline-block;border:1px solid #e2e2e2;border-radius:6px;padding:5px 9px;margin:0 0 6px 0;{{ MC }}color:#212121;white-space:nowrap;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background-color:#56ad6a;vertical-align:middle;margin-right:7px;line-height:6px;font-size:0;">&nbsp;</span>{{ t_tag }}</span>
+</td>
+</tr>
+</table>
+<h1 class="cv-h1" style="margin:22px 0 0 0;font-size:30px;line-height:1.08;font-weight:600;letter-spacing:-.03em;color:#212121;">
+{%- if customer.first_name != blank -%}
+{{ t_h1 }}<br><span style="color:#a6a6a6;">{{ customer.first_name }}.</span>
+{%- else -%}
+{{ t_tag }}
+{%- endif -%}
+</h1>
+<p style="margin:20px 0 0 0;font-size:14px;line-height:1.5;color:#6a6a6a;">{%- if fulfillment.item_count == item_count -%}{{ t_all }}{%- else -%}{{ t_part }}{%- endif -%}</p>
+{%- assign ship_count = fulfillment.fulfillment_line_items | size -%}
+{%- assign last_row_count = ship_count | modulo: 3 -%}
+<table {{ TB }} style="margin-top:26px;table-layout:fixed;">
+<tr>
+{%- for line in fulfillment.fulfillment_line_items -%}
+{%- if line.line_item.product.title -%}{%- assign line_title = line.line_item.product.title -%}{%- else -%}{%- assign line_title = line.line_item.title -%}{%- endif -%}
+{%- assign col = forloop.index0 | modulo: 3 -%}
+{%- if col == 0 and forloop.index0 > 0 -%}</tr><tr><td colspan="5" height="18" style="height:18px;padding:0;font-size:0;line-height:0;">&nbsp;</td></tr><tr>{%- endif -%}
+{%- unless col == 0 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td>{%- endunless -%}<td valign="top" style="{{ F }}padding:0;">
+<table {{ TB }} bgcolor="#f1f1f1" style="background-color:#f1f1f1;border-radius:6px;border-collapse:separate;">
+<tr><td style="padding:0;font-size:0;line-height:0;">
+{%- if line.line_item.image -%}
+<img src="{{ line.line_item | img_url: '240x300', crop: 'center' }}" width="160" alt="{{ line_title | escape }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;">
+{%- else -%}
+<div style="height:0;padding-top:125%;">&nbsp;</div>
+{%- endif -%}
+</td></tr>
+</table>
+<div style="font-size:10px;line-height:1.35;color:#6a6a6a;text-align:center;padding-top:8px;">{{ line_title }} <span style="color:#a6a6a6;">&times;&nbsp;{%- if line.quantity < line.line_item.quantity -%}{{ line.quantity }} {{ t_of }} {{ line.line_item.quantity }}{%- else -%}{{ line.quantity }}{%- endif -%}</span></div>
+</td>
+{%- endfor -%}
+{%- if last_row_count == 1 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td><td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+{%- if last_row_count == 2 -%}<td width="12" style="width:12px;padding:0;font-size:0;line-height:0;">&nbsp;</td><td style="{{ F }}padding:0;">&nbsp;</td>{%- endif -%}
+</tr>
+</table>
+<table {{ TB }} style="margin-top:28px;table-layout:fixed;"><tr>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">01<br>{{ t_s1 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">02<br>{{ t_s2 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;padding-right:8px;"><div style="border-top:1px solid #212121;padding-top:10px;{{ MC }}color:#6a6a6a;">03<br>{{ t_s3 }}</div></td>
+<td width="25%" valign="top" style="{{ F }}width:25%;"><div style="border-top:2px solid #212121;padding-top:9px;{{ MC }}color:#212121;">04<br>{{ t_s4 }}</div></td>
+</tr></table>
+{%- if order_status_url -%}
+<table role="presentation" class="row actions" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;"><tr><td class="actions__cell" style="{{ F }}padding:0;">
+<table role="presentation" class="button main-action-cell" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr><td class="button__cell" align="center" bgcolor="#1b1b1a" style="{{ F }}background-color:#1b1b1a;border-radius:6px;"><a href="{{ order_status_url }}" class="button__text" style="display:block;padding:12px 10px;font-size:12px;line-height:16px;font-weight:400;color:#f1f1f1;text-decoration:none;">{{ t_view }}</a></td></tr></table>
+</td></tr></table>
+{%- endif -%}
+<p style="margin:16px 0 0 0;font-size:12px;line-height:1.5;color:#6a6a6a;text-align:center;">{{ t_missing }}</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+{%- if next_code != blank -%}
+<tr>
+<td class="cv-pad" style="{{ F }}padding:0 26px 0 26px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }}><tr><td style="border-top:1px solid #d9d9d9;padding-top:22px;{{ F }}{{ LB }}">{{ t_next_label }}</td></tr></table>
+<table {{ TB }} bgcolor="#f8f8f8" style="margin-top:18px;background-color:#f8f8f8;border-radius:10px;border-collapse:separate;">
+<tr>
+<td valign="middle" style="padding:24px 0 24px 22px;{{ F }}">
+<div style="font-size:17px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:#212121;">{{ t_next_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#6a6a6a;padding-top:8px;">{{ t_next_text }}</div>
+<div style="padding-top:16px;"><span style="display:inline-block;border:1px solid #bdbdbd;border-radius:6px;padding:7px 12px;font-size:10px;line-height:14px;letter-spacing:.2em;color:#212121;">{{ next_code }}</span></div>
+</td>
+<td width="100" valign="middle" align="right" style="width:100px;padding:6px 18px 6px 0;font-size:0;line-height:0;">
+<img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-case-flat.png?v=1794619372" width="82" height="115" alt="" style="display:block;width:82px;height:115px;">
+</td>
+</tr>
+</table>
+</td>
+</tr>
+{%- endif -%}
+<tr>
+<td class="cv-side" style="{{ F }}padding:0 18px 22px 18px;"><div style="height:44px;line-height:44px;font-size:0;">&nbsp;</div>
+<table {{ TB }} bgcolor="#1b1b1a" style="background-color:#1b1b1a;border-radius:10px;border-collapse:separate;">
+<tr>
+<td style="padding:30px 26px 20px 26px;{{ F }}">
+<div style="font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#9a9a97;">{{ t_need }}</div>
+<div style="font-size:17px;line-height:1.2;font-weight:400;letter-spacing:-.02em;color:#f1f1f1;padding-top:12px;">{{ t_reply_title }}</div>
+<div style="font-size:12px;line-height:1.5;color:#b9b9b6;padding-top:10px;">{{ t_reply_text }}</div>
+{%- if shop.url -%}
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;border-collapse:separate;">
+<tr><td style="{{ F }}border:1px solid #e6e6e4;border-radius:6px;"><a href="{{ shop.url }}" style="display:block;padding:9px 16px;font-size:10px;line-height:14px;letter-spacing:.16em;text-transform:uppercase;color:#e6e6e4;text-decoration:none;">{{ t_back }}</a></td></tr>
+</table>
+{%- endif -%}
+<table {{ TB }} style="margin-top:28px;">
+<tr>
+<td valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;font-size:0;line-height:0;"><img src="https://cdn.shopify.com/s/files/1/0824/8944/2617/files/cavaier-email-logo-white.png?v=1794598118" width="56" alt="{{ shop.name | escape }}" style="display:block;width:56px;height:auto;"></td>
+<td align="right" valign="middle" style="border-top:1px solid #3a3a38;padding-top:16px;{{ F }}{{ MC }}color:#8a8a87;white-space:nowrap;">{{ t_order }} {{ order_name }}</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+

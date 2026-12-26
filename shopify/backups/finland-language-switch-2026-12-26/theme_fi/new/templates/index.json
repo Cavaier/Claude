@@ -1,0 +1,854 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+ "sections": {
+  "179018585186382e43": {
+   "type": "section-hero-overlay",
+   "blocks": {
+    "ai_gen_block_eab2f53_n8QMkR": {
+     "type": "ai_gen_block_eab2f53",
+     "settings": {
+      "video": "shopify://files/videos/0923.mp4",
+      "product": "3x-minimal-stack-set-for-him",
+      "product_description": "Kolme korua, tehty käytettäviksi yhdessä.",
+      "heading": "MINIMALISTISET KORUT",
+      "body": "<p>Vähemmän, mutta paremmin. Jokainen linja on harkittu – selkeää, kaunista ja tarkoituksellista.</p>",
+      "line_breaks": "phones",
+      "button_label": "OSTA NYT",
+      "button_link": "shopify://products/3x-minimal-stack-set-for-him",
+      "enable_quick_add": true,
+      "mobile_alignment": "right",
+      "mobile_card_alignment": "right",
+      "background": "#f1f1f1",
+      "text_color": "#ffffff",
+      "desktop_text_color": "#ffffff",
+      "mobile_text_color": "#ffffff",
+      "mobile_heading_color": "#ffffff",
+      "mobile_description_color": "#ffffff",
+      "desktop_button_color": "#ffffff",
+      "mobile_button_color": "#ffffff",
+      "mobile_button_size": 12,
+      "mobile_button_padding_y": 12,
+      "mobile_button_padding_x": 20,
+      "card_background": "#fbfbfb",
+      "card_text": "#212121",
+      "desktop_heading_size": 40,
+      "mobile_heading_size": 20,
+      "desktop_body_size": 16,
+      "mobile_body_size": 11,
+      "desktop_fit_screen": true,
+      "desktop_space_below": 310,
+      "desktop_space_below_short": 260,
+      "desktop_min_height": 380,
+      "overlay": 0
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_eab2f53_n8QMkR"
+   ],
+   "settings": {
+    "top_shade": 25
+   }
+  },
+  "hero-product": {
+   "type": "section-hero-product",
+   "blocks": {
+    "heading": {
+     "type": "heading",
+     "settings": {
+      "title": "MINIMALISTISET KORUT",
+      "heading_font_size": "heading-medium",
+      "heading_tag": "automatic"
+     }
+    },
+    "text": {
+     "type": "text",
+     "settings": {
+      "text": "<p>Minimalismi puhuu vähäeleisyyden kieltä – jokainen linja ja tila</p><p> on valittu tuomaan selkeyttä, kauneutta ja tarkoitusta.</p>",
+      "text_font_size": "body-medium"
+     }
+    },
+    "button": {
+     "type": "button",
+     "settings": {
+      "link_text": "Osta nyt",
+      "link": "/collections/all",
+      "button_type": "btn--black",
+      "button_size": "",
+      "button_style": "btn--outline",
+      "show_arrow": false
+     }
+    }
+   },
+   "block_order": [
+    "heading",
+    "text",
+    "button"
+   ],
+   "disabled": true,
+   "custom_css": [],
+   "settings": {
+    "removeLazyLoad": true,
+    "image_1": "shopify://shop_images/Frame_125.svg",
+    "link": "",
+    "product": "",
+    "description": "Säädettävä, minimalistinen rannekoru jokaiseen tilaisuuteen.",
+    "text_font_size": "body-medium",
+    "enable_quick_add": true,
+    "color_product_bg": "#fbfbfb",
+    "color_product_text": "#212121",
+    "width": "wrapper--full",
+    "height": "image-height",
+    "mobile_image": "shopify://shop_images/Frame_126.svg",
+    "mobile_height": "image-height--mobile",
+    "flex_align_mobile": "align--bottom-left-mobile",
+    "color_scheme": "scheme-1",
+    "show_text_background": false,
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "show_placeholder": true
+   }
+  },
+  "section_hero_product_6hxTAa": {
+   "type": "section-hero-product",
+   "blocks": {
+    "heading_z78dbL": {
+     "type": "heading",
+     "settings": {
+      "title": "MINIMALISTISET KORUT",
+      "heading_font_size": "heading-small",
+      "heading_tag": "automatic"
+     }
+    },
+    "text_HcR4Nf": {
+     "type": "text",
+     "settings": {
+      "text": "<p>Minimalismi puhuu vähäeleisyyden kieltä – jokainen linja ja tila</p><p> on valittu tuomaan selkeyttä, kauneutta ja tarkoitusta.</p>",
+      "text_font_size": "body-medium"
+     }
+    },
+    "button_qMxdMe": {
+     "type": "button",
+     "settings": {
+      "link_text": "Osta nyt",
+      "link": "/collections/all",
+      "button_type": "btn--black",
+      "button_size": "",
+      "button_style": "btn--outline",
+      "show_arrow": false
+     }
+    }
+   },
+   "block_order": [
+    "heading_z78dbL",
+    "text_HcR4Nf",
+    "button_qMxdMe"
+   ],
+   "disabled": true,
+   "settings": {
+    "removeLazyLoad": true,
+    "image_1": "shopify://shop_images/okokok_1_6.svg",
+    "link": "",
+    "product": "",
+    "description": "Säädettävä, minimalistinen rannekoru jokaiseen tilaisuuteen.",
+    "text_font_size": "body-medium",
+    "enable_quick_add": true,
+    "color_product_bg": "#fbfbfb",
+    "color_product_text": "#212121",
+    "width": "wrapper--full-padded",
+    "height": "image-height",
+    "mobile_image": "shopify://shop_images/trie_dec99997-8324-473f-8e21-84468f12d3f1_1.svg",
+    "mobile_height": "five-fifty-height-hero--mobile",
+    "flex_align_mobile": "align--bottom-left-mobile",
+    "color_scheme": "scheme-1",
+    "show_text_background": false,
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "show_placeholder": true
+   }
+  },
+  "section_custom_code_MDDTCc": {
+   "type": "section-custom-code",
+   "disabled": true,
+   "settings": {
+    "code": "<div class=\"custom-hero-wrapper\">\n  <div class=\"custom-hero-content\">\n    <div class=\"circle-text\">\n      <svg viewBox=\"0 0 120 120\" width=\"120\" height=\"120\">\n        <defs>\n          <!-- Circle path centered in the 120x120 viewBox with a 40px radius -->\n          <path\n            id=\"circlePath\"\n            d=\"M60,60 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0\"\n          />\n        </defs>\n        <!-- Circle text stretched to fill the full circle -->\n        <text\n          font-size=\"7\"\n          fill=\"#222\"\n          letter-spacing=\"1.5\"\n          text-anchor=\"middle\"\n          textLength=\"251\"\n          lengthAdjust=\"spacingAndGlyphs\"\n        >\n          <textPath xlink:href=\"#circlePath\" startOffset=\"50%\">\n            STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~\n          </textPath>\n        </text>\n      </svg>\n    </div>\n\n    <div class=\"hero-text-block\">\n      <div class=\"hero-left\">\n        <p class=\"subheading\">VÄHEMMÄN ON ENEMMÄN</p>\n        <h2 class=\"heading\">\n          Minimalismin <br><u>uusi ulottuvuus</u>\n        </h2>\n      </div>\n      <div class=\"hero-right\">\n        <p class=\"description\">\n          Yllätä kaikki – missä ikinä liikutkin. Riko normeja, erotu joukosta ja loista kauniisti uudella mallistollamme, joka asettaa tyylikkyydelle uudet standardit.\n        </p>\n        <a href=\"/collections/all\" class=\"shop-button\">OSTA NYT</a>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .custom-hero-wrapper {\n    background-color: #f1f1f1;\n    padding: 0px 20px;\n    position: relative;\n  }\n\n  .custom-hero-content {\n    position: relative;\n    padding-bottom: 60px;\n  }\n\n  .hero-text-block {\n    display: flex;\n    justify-content: space-between;\n    align-items: flex-start;\n    gap: 40px;\n    flex-wrap: wrap;\n  }\n\n  .hero-left {\n    max-width: 40%;\n    flex: 1 1 100px;\n  }\n\n  .hero-left .subheading {\n    font-size: 12px;\n    letter-spacing: 1px;\n    color: #555;\n    text-transform: uppercase;\n    margin-bottom: 10px;\n  }\n\n  .hero-left .heading {\n    font-size: 38px;\n    line-height: 1.2;\n    color: #000;\n  }\n\n  .hero-left .heading u {\n    text-decoration-thickness: 2px;\n    text-underline-offset: 6px;\n  }\n\n  /* \n   * Added margin-top for desktop only.\n   * This pushes the description + button down\n   * so it aligns more with the left heading.\n   */\n  .hero-right {\n    max-width: 50%;\n    flex: 1 1 200px;\n    font-size: 15px;\n    color: #333;\n    margin-top: 15px; /* Adjust as needed */\n  }\n\n  .shop-button {\n    display: inline-block;\n    margin-top: 20px;\n    padding: 10px 24px;\n    border: 1px solid #c7c7c8;\n    text-decoration: none;\n    font-size: 13px;\n    color: #1f2125;\n    background: transparent;\n    transition: background 0.3s;\n  }\n\n  .shop-button:hover {\n    background: #000;\n    color: #fff;\n  }\n\n  .circle-text {\n    position: absolute;\n    top: -150px;  /* Desktop position */\n    right: 40px;  /* Desktop position */\n    animation: spin 20s linear infinite;\n    z-index: 1;\n  }\n\n  @keyframes spin {\n    from { transform: rotate(0deg); }\n    to   { transform: rotate(360deg); }\n  }\n\n  /* Responsive for mobile */\n  @media (max-width: 768px) {\n    .hero-text-block {\n      flex-direction: column;\n      gap: 40px;\n    }\n\n    .hero-left {\n      max-width: 100%;\n      text-align: left;\n    }\n\n    .hero-left .heading {\n      font-size: 32px;\n    }\n\n    .hero-right {\n      max-width: 100%;\n      text-align: left;\n      font-size: 16px;\n      margin-top: 0; /* Remove extra margin on mobile */\n    }\n\n    .shop-button {\n      margin-top: 20px;\n    }\n\n    /* Mobile position override */\n    .circle-text {\n      position: absolute;\n      top: -50px;  /* Mobile position */\n      right: 0px;  /* Mobile position */\n      width: 70px;  /* Increased mobile container width */\n      height: 70px; /* Increased mobile container height */\n      animation: spin 20s linear infinite;\n      z-index: 1;\n    }\n    \n    .circle-text svg {\n      width: 100%;\n      height: 100%;\n    }\n    \n    .custom-hero-content {\n      padding-bottom: 0px;\n    }\n  }\n</style>",
+    "width": "wrapper",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0
+   }
+  },
+  "section_divider_LTUnFj": {
+   "type": "section-divider",
+   "settings": {
+    "show_line": true,
+    "width": "wrapper--full-padded",
+    "color_scheme": "scheme-2",
+    "padding_top": 28,
+    "padding_bottom": 28
+   }
+  },
+  "blocks_CBeAz6": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_0f0688a_G4gDyt": {
+     "type": "ai_gen_block_0f0688a",
+     "settings": {
+      "number_weight": "300",
+      "title_weight": "300",
+      "description_weight": "300",
+      "compact_short_screens": true,
+      "background_color": "#f1f1f1",
+      "content_position": "center",
+      "column_sizing": "fit",
+      "side_margin_mode": "theme",
+      "max_width": 1200,
+      "left_width": 45,
+      "column_gap": 200,
+      "padding_top": 15,
+      "padding_bottom": 40,
+      "padding_horizontal": 0,
+      "subheading": "MINIMALISTISET KORUT",
+      "subheading_size": 12,
+      "subheading_spacing": 1,
+      "subheading_color": "#555555",
+      "subheading_margin": 10,
+      "subheading_offset": 0,
+      "number": "",
+      "plus_sign": false,
+      "title": "MINIMALISTISET KORUT",
+      "title_breaks": "both",
+      "title_nowrap": true,
+      "number_size": 72,
+      "title_size": 40,
+      "number_gap": 4,
+      "heading_gap": 24,
+      "heading_color": "#212121",
+      "description": "Minimalistisia teräskoruja, jotka eivät tummu eivätkä haalistu.",
+      "description_size": 15,
+      "description_line_height": 1.6,
+      "description_max_width": 520,
+      "description_offset": 0,
+      "description_color": "#555555",
+      "description_margin": 20,
+      "btn_label": "OSTA NYT",
+      "btn_link": "/collections/all",
+      "btn_size": 12,
+      "btn_letter_spacing": 1.5,
+      "btn_padding_vertical": 12,
+      "btn_padding_horizontal": 20,
+      "btn_bg": "#000000",
+      "btn_text": "#ffffff",
+      "btn_border": "#c7c7c8",
+      "btn_hover_bg": "#ffffff",
+      "btn_hover_text": "#000000",
+      "mobile_text_align": "left",
+      "padding_top_mobile": 25,
+      "padding_bottom_mobile": 60,
+      "padding_horizontal_mobile": 20,
+      "subheading_offset_mobile": 0,
+      "subheading_margin_mobile": 10,
+      "number_size_mobile": 50,
+      "title_size_mobile": 20,
+      "description_size_mobile": 12,
+      "number_gap_mobile": 2,
+      "heading_gap_mobile": 16,
+      "mobile_gap": 30
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_0f0688a_G4gDyt"
+   ],
+   "disabled": true,
+   "settings": {}
+  },
+  "bfcm_row_necklaces": {
+   "type": "bfcm-product-grid",
+   "settings": {
+    "collection": "women-necklace",
+    "heading": "Minimalistiset kaulakorut",
+    "heading_devices": "mobile",
+    "limit": 4,
+    "tag_label": "",
+    "lift": false,
+    "link_text": "",
+    "side_mobile": 30,
+    "width": "page",
+    "width_percent": 90,
+    "width_percent_large": 80,
+    "padding_top": 40,
+    "padding_bottom": 40,
+    "padding_top_mobile": 28,
+    "padding_bottom_mobile": 36
+   }
+  },
+  "section_collection_PKf98k": {
+   "type": "section-collection",
+   "disabled": true,
+   "custom_css": [],
+   "settings": {
+    "featured_collection": "",
+    "heading": "",
+    "heading_font_size": "heading-medium",
+    "description": "",
+    "text_font_size": "body-medium",
+    "layout": "inline",
+    "link_text": "",
+    "link_url": "",
+    "button_type": "btn--primary",
+    "button_size": "",
+    "button_style": "btn--solid",
+    "show_arrow": false,
+    "layout_desktop": "grid",
+    "grid": 4,
+    "rows": 1,
+    "width": "wrapper",
+    "layout_mobile": "2",
+    "color_scheme": "scheme-1",
+    "padding_top": 50,
+    "padding_bottom": 50,
+    "heading_tag": "automatic"
+   }
+  },
+  "section_divider_V3VkKC": {
+   "type": "section-divider",
+   "settings": {
+    "show_line": true,
+    "width": "wrapper--full-padded",
+    "color_scheme": "scheme-2",
+    "padding_top": 50,
+    "padding_bottom": 50
+   }
+  },
+  "1762352521d8ea6d74": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_1f9be3f_7mAWy4": {
+     "type": "ai_gen_block_1f9be3f",
+     "name": "Image with text",
+     "settings": {
+      "text_position": "right",
+      "max_width": 1200,
+      "gap_desktop": 60,
+      "gap_mobile": 30,
+      "padding_desktop": 60,
+      "padding_mobile": 30,
+      "background_color": "#f1f1f1",
+      "image_layout": "one",
+      "image": "shopify://shop_images/ad-image-1781199845572.jpg",
+      "image_height_desktop": 800,
+      "image_height_mobile": 400,
+      "images_gap": 10,
+      "image_border_radius": 0,
+      "subheading": "MINIMALISTISET KORUT",
+      "subheading_color": "#212121",
+      "subheading_size": 12,
+      "subheading_spacing": 12,
+      "heading": "VÄHÄELEISYYDEN TAIDE",
+      "heading_color": "#212121",
+      "heading_size_desktop": 30,
+      "heading_size_mobile": 24,
+      "heading_spacing": 20,
+      "text": "<p>Huolella valittu mallisto yksivärisiä koruja: viimeisteltyjä muotoja ja vaivatonta tyyliä. Tehty arkeen – hillityllä itsevarmuudella.</p>",
+      "text_color": "#212121",
+      "text_size_desktop": 15,
+      "text_size_mobile": 15,
+      "text_spacing": 20,
+      "button_text": "LUE LISÄÄ",
+      "button_link": "",
+      "button_style": "solid",
+      "button_bg_color": "#020303",
+      "button_text_color": "#ffffff",
+      "button_hover_bg_color": "#212121",
+      "button_hover_text_color": "#ffffff",
+      "button_font_size": 11,
+      "button_padding_vertical": 12,
+      "button_padding_horizontal": 24,
+      "button_border_radius": 4,
+      "button_spacing": 0,
+      "show_stamp": true,
+      "stamp_text": "STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~",
+      "stamp_color": "#222222",
+      "stamp_size_desktop": 120,
+      "stamp_size_mobile": 90,
+      "stamp_font_size": 6,
+      "stamp_letter_spacing": 1.5,
+      "stamp_position_top_desktop": -30,
+      "stamp_position_right_desktop": -35,
+      "stamp_position_top_mobile": -20,
+      "stamp_position_right_mobile": -25
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_1f9be3f_7mAWy4"
+   ],
+   "settings": {}
+  },
+  "17631576340a1f9b37": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_1f9be3f_aa3Qjq": {
+     "type": "ai_gen_block_1f9be3f",
+     "settings": {
+      "text_position": "left",
+      "max_width": 1400,
+      "gap_desktop": 60,
+      "gap_mobile": 30,
+      "padding_desktop": 60,
+      "padding_mobile": 30,
+      "background_color": "#f1f1f1",
+      "image_layout": "one",
+      "image": "shopify://shop_images/ad-image-1781024942257_1_bdd88646-7357-4936-a0a3-a2d662de7d22.jpg",
+      "image_2": "shopify://shop_images/Slice_1_27_-2.jpg",
+      "image_height_desktop": 750,
+      "image_height_mobile": 500,
+      "images_gap": 0,
+      "image_border_radius": 0,
+      "subheading": "UUTTA",
+      "subheading_color": "#212121",
+      "subheading_size": 12,
+      "subheading_spacing": 12,
+      "heading": "Maistiainen minimalismista",
+      "heading_color": "#212121",
+      "heading_size_desktop": 34,
+      "heading_size_mobile": 22,
+      "heading_spacing": 20,
+      "text": "<p>Uusi mallistomme on täällä – se määrittelee uuden aikakauden muodin uudelleen ennennäkemättömällä luovuudella ja käsityötaidolla.</p>",
+      "text_color": "#212121",
+      "text_size_desktop": 15,
+      "text_size_mobile": 13,
+      "text_spacing": 20,
+      "button_text": "LUE LISÄÄ",
+      "button_link": "/collections/all",
+      "button_style": "outline",
+      "button_bg_color": "#020303",
+      "button_text_color": "#ffffff",
+      "button_hover_bg_color": "#212121",
+      "button_hover_text_color": "#ffffff",
+      "button_font_size": 11,
+      "button_padding_vertical": 12,
+      "button_padding_horizontal": 24,
+      "button_border_radius": 4,
+      "button_spacing": 0,
+      "show_stamp": true,
+      "stamp_text": "STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~",
+      "stamp_color": "#222222",
+      "stamp_size_desktop": 130,
+      "stamp_size_mobile": 90,
+      "stamp_font_size": 6,
+      "stamp_letter_spacing": 1.5,
+      "stamp_position_top_desktop": -30,
+      "stamp_position_right_desktop": -20,
+      "stamp_position_top_mobile": -10,
+      "stamp_position_right_mobile": -50
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_1f9be3f_aa3Qjq"
+   ],
+   "disabled": true,
+   "settings": {}
+  },
+  "section_double_bdtJYx": {
+   "type": "section-double",
+   "blocks": {
+    "code_wL8tAi": {
+     "type": "code",
+     "settings": {
+      "code": "{% comment %}\n  Stamp Snippet – Displays a rotating circular text \"stamp\"\n  Customize the text, colors, or size as needed.\n{% endcomment %}\n\n<style>\n  /* Desktop styles */\n  @media (min-width: 769px) {\n    .circle-text {\n      position: absolute;\n      top: -110px;       /* Updated desktop vertical offset */\n      right: -40px;      /* Updated desktop horizontal offset */\n      animation: spin 20s linear infinite;\n      z-index: 1;\n    }\n  }\n\n  /* Mobile styles */\n  @media (max-width: 768px) {\n    .circle-text {\n      position: absolute;\n      top: -20px;       /* Mobile vertical offset – change as needed */\n      right: 20px;      /* Mobile horizontal offset – change as needed */\n      animation: spin-mobile 20s linear infinite;\n      z-index: 1;\n    }\n    \n    @keyframes spin-mobile {\n      from { transform: translateY(10px) rotate(0deg); }\n      to   { transform: translateY(10px) rotate(360deg); }\n    }\n  }\n\n  /* Desktop rotation keyframes */\n  @keyframes spin {\n    from { transform: rotate(0deg); }\n    to   { transform: rotate(360deg); }\n  }\n</style>\n\n<div class=\"circle-text\">\n  <svg viewBox=\"0 0 120 120\" width=\"120\" height=\"120\">\n    <defs>\n      <!-- Circle path centered in the 120x120 viewBox with a 40px radius -->\n      <path id=\"circlePath\" d=\"M60,60 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0\" />\n    </defs>\n    <text font-size=\"7\" fill=\"#222\" letter-spacing=\"1.5\" text-anchor=\"middle\" textLength=\"251\" lengthAdjust=\"spacingAndGlyphs\">\n      <textPath xlink:href=\"#circlePath\" startOffset=\"50%\">\n        STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~\n      </textPath>\n    </text>\n  </svg>\n</div>",
+      "padding_bottom": 16
+     }
+    },
+    "subheading_ewKhap": {
+     "type": "subheading",
+     "settings": {
+      "subheading": "UUTTA",
+      "padding_bottom": 16
+     }
+    },
+    "heading_rUJq3i": {
+     "type": "heading",
+     "settings": {
+      "title": "Maistiainen minimalismista",
+      "heading_font_size": "heading-large",
+      "padding_bottom": 16,
+      "heading_tag": "automatic"
+     }
+    },
+    "text_t9AMJg": {
+     "type": "text",
+     "settings": {
+      "text": "<p><strong>Uusi mallistomme on täällä – se määrittelee uuden aikakauden muodin uudelleen ennennäkemättömällä luovuudella ja käsityötaidolla.</strong></p>",
+      "text_font_size": "body-medium",
+      "padding_bottom": 16
+     }
+    },
+    "buttons_enkgpB": {
+     "type": "buttons",
+     "settings": {
+      "button_text": "LUE LISÄÄ",
+      "button_url": "",
+      "button_type": "btn--primary",
+      "button_size": "",
+      "button_style": "btn--outline",
+      "show_arrow": false,
+      "padding_bottom": 16
+     }
+    }
+   },
+   "block_order": [
+    "code_wL8tAi",
+    "subheading_ewKhap",
+    "heading_rUJq3i",
+    "text_t9AMJg",
+    "buttons_enkgpB"
+   ],
+   "disabled": true,
+   "settings": {
+    "image_1": "shopify://shop_images/Slice_1_25.jpg",
+    "image_2": "shopify://shop_images/Slice_1_27_-2.jpg",
+    "image_width": "three-quarters",
+    "text_alignment": "text-left",
+    "layout": "is-reversed",
+    "width": "wrapper",
+    "height": "screen-height-three-quarters",
+    "mobile_height": "five-fifty-height-hero--mobile",
+    "reverse_blocks": false,
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "show_placeholder": true
+   }
+  },
+  "section_divider_UK8HEK": {
+   "type": "section-divider",
+   "settings": {
+    "show_line": true,
+    "width": "wrapper--full-padded",
+    "color_scheme": "scheme-2",
+    "padding_top": 50,
+    "padding_bottom": 50
+   }
+  },
+  "bfcm_row_bracelets": {
+   "type": "bfcm-product-grid",
+   "settings": {
+    "collection": "for-her",
+    "heading": "Minimalistiset rannekorut",
+    "heading_devices": "all",
+    "limit": 4,
+    "tag_label": "",
+    "lift": true,
+    "link_text": "",
+    "side_mobile": 30,
+    "width": "page",
+    "width_percent": 90,
+    "width_percent_large": 80,
+    "padding_top": 40,
+    "padding_bottom": 40,
+    "padding_top_mobile": 28,
+    "padding_bottom_mobile": 36
+   }
+  },
+  "section_collection_WfdPU9": {
+   "type": "section-collection",
+   "disabled": true,
+   "settings": {
+    "featured_collection": "",
+    "heading": "MINIMALISTISET RANNEKORUT",
+    "heading_font_size": "heading-large",
+    "description": "",
+    "text_font_size": "body-medium",
+    "layout": "center",
+    "link_text": "",
+    "link_url": "",
+    "button_type": "btn--primary",
+    "button_size": "",
+    "button_style": "btn--solid",
+    "show_arrow": false,
+    "layout_desktop": "grid",
+    "grid": 4,
+    "rows": 1,
+    "width": "wrapper",
+    "layout_mobile": "2",
+    "color_scheme": "",
+    "padding_top": 50,
+    "padding_bottom": 50,
+    "heading_tag": "automatic"
+   }
+  },
+  "section_reviews_zGtfzK": {
+   "type": "section-reviews",
+   "blocks": {
+    "review_aipgU6": {
+     "type": "review",
+     "settings": {
+      "title": "Jeremy Usborne",
+      "subheading": "Alan asiantuntija",
+      "review_content": "<p>Käytä tätä tekstiä asiakkaasi arvostelun esittelyyn. Hyvä arvostelu on rehellinen ja vastaa asiakkaidesi kysymyksiin.</p>",
+      "review_url": ""
+     }
+    },
+    "review_gx6DnX": {
+     "type": "review",
+     "settings": {
+      "title": "Willy Bridge",
+      "subheading": "Alan asiantuntija",
+      "review_content": "<p>Käytä tätä tekstiä asiakkaasi arvostelun esittelyyn. Hyvä arvostelu on rehellinen ja vastaa asiakkaidesi kysymyksiin.</p>",
+      "review_url": ""
+     }
+    },
+    "review_gfrDeF": {
+     "type": "review",
+     "settings": {
+      "title": "Kenneth Powell",
+      "subheading": "Alan asiantuntija",
+      "review_content": "<p>Käytä tätä tekstiä asiakkaasi arvostelun esittelyyn. Hyvä arvostelu on rehellinen ja vastaa asiakkaidesi kysymyksiin.</p>",
+      "review_url": ""
+     }
+    }
+   },
+   "block_order": [
+    "review_aipgU6",
+    "review_gx6DnX",
+    "review_gfrDeF"
+   ],
+   "disabled": true,
+   "settings": {
+    "show_featured_image": false,
+    "image_aspect_ratio": 0.8,
+    "show_quotation_marks": true,
+    "heading_font_size": "heading-mini",
+    "text_align": "text-center",
+    "color_scheme": "",
+    "card_bg_color": "",
+    "padding_top": 50,
+    "padding_bottom": 50
+   }
+  },
+  "1762356413dddacfb3": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_fe0e3df_VmXFBY": {
+     "type": "ai_gen_block_fe0e3df",
+     "settings": {
+      "icon_1": "shopify://shop_images/image.png",
+      "icon_1_alt": "Maksutapa",
+      "icon_1_width": 100,
+      "icon_2": "shopify://shop_images/image.svg",
+      "icon_2_alt": "Maksutapa",
+      "icon_2_width": 100,
+      "icon_3": "shopify://shop_images/1-2-paypal-black-logo-png_1.png",
+      "icon_3_alt": "Maksutapa",
+      "icon_3_width": 95,
+      "icon_4": "shopify://shop_images/image_1b2a4f3e-a87b-46dc-bcff-2ed65cbb31a2.svg",
+      "icon_4_alt": "Maksutapa",
+      "icon_4_width": 95,
+      "icon_5_alt": "Maksutapa",
+      "icon_5_width": 60,
+      "icon_6_alt": "Maksutapa",
+      "icon_6_width": 60,
+      "background_color": "#f1f1f1",
+      "line_width": "normal",
+      "line_color": "#898989",
+      "line_thickness": 1,
+      "icon_spacing_desktop": 50,
+      "icon_spacing_mobile": 10,
+      "spacing": 30,
+      "max_width_desktop": 1050,
+      "max_width_mobile": 400,
+      "icon_max_width_mobile": 55,
+      "padding_top_desktop": 60,
+      "padding_bottom_desktop": 60,
+      "padding_horizontal_desktop": 20,
+      "padding_top_mobile": 25,
+      "padding_bottom_mobile": 25,
+      "padding_horizontal_mobile": 35
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_fe0e3df_VmXFBY"
+   ],
+   "settings": {}
+  },
+  "17627934025e201326": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_f61405c_eVJmgH": {
+     "type": "ai_gen_block_f61405c",
+     "settings": {
+      "heading_line_1": "Tilaa",
+      "heading_line_2": "uutiskirjeemme",
+      "subtext": "",
+      "email_placeholder": "Sähköpostiosoite",
+      "button_text": "Tilaa",
+      "success_message": "Kiitos, olet nyt listalla!",
+      "show_terms": true,
+      "terms_url": "shopify://policies/terms-of-service",
+      "container_width": 1200,
+      "form_width": 450,
+      "heading_size": 30,
+      "text_size": 15,
+      "input_font_size": 14,
+      "button_font_size": 13,
+      "terms_font_size": 12,
+      "padding_top": 60,
+      "padding_bottom": 60,
+      "padding_horizontal": 20,
+      "heading_spacing": 10,
+      "input_padding": 14,
+      "button_padding_vertical": 11,
+      "button_padding_horizontal": 32,
+      "button_offset": 4,
+      "background_color": "#f6f6f6",
+      "heading_color": "#212121",
+      "text_color": "#000000",
+      "terms_color": "#666666",
+      "terms_link_color": "#000000",
+      "border_color": "#e0e0e0",
+      "input_bg_color": "#ffffff",
+      "input_text_color": "#000000",
+      "input_placeholder_color": "#000000",
+      "input_border_color": "#000000",
+      "button_bg_color": "#000000",
+      "button_hover_bg_color": "#ffffff",
+      "button_text_color": "#ffffff",
+      "button_hover_text_color": "#000000",
+      "button_border_color": "#000000",
+      "success_color": "#008060",
+      "error_color": "#d82c0d",
+      "border_width": 1,
+      "input_border_width": 1
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_f61405c_eVJmgH"
+   ],
+   "settings": {}
+  },
+  "section_newsletter_Gzx7kE": {
+   "type": "section-newsletter",
+   "blocks": {
+    "text_BaHAXU": {
+     "type": "text",
+     "settings": {
+      "subheading": "",
+      "title": "Tilaa uutiskirjeemme",
+      "heading_font_size": "heading-large",
+      "text": "",
+      "text_font_size": "body-small",
+      "text_columns": 1,
+      "align_text": "text-left",
+      "button_text": "",
+      "button_url": "",
+      "button_type": "btn--primary",
+      "button_size": "",
+      "button_style": "btn--solid",
+      "show_arrow": false,
+      "show_social_links": false,
+      "bg_color": "#f4f4f4",
+      "color": "",
+      "heading_tag": "automatic"
+     }
+    },
+    "newsletter_qYi7mQ": {
+     "type": "newsletter",
+     "settings": {
+      "subheading": "",
+      "heading": "",
+      "heading_font_size": "heading-large",
+      "text": "",
+      "text_font_size": "body-medium",
+      "text_columns": 2,
+      "align_text": "text-left",
+      "show_name": true,
+      "button_text": "Liity",
+      "show_arrow": false,
+      "terms": true,
+      "button_type": "btn--primary",
+      "button_size": "btn--large",
+      "button_style": "btn--solid",
+      "show_social_links": false,
+      "bg_color": "#f4f4f4",
+      "color": "",
+      "heading_tag": "automatic"
+     }
+    }
+   },
+   "block_order": [
+    "text_BaHAXU",
+    "newsletter_qYi7mQ"
+   ],
+   "disabled": true,
+   "settings": {
+    "width": "wrapper--full",
+    "height": "two-fifty-height-hero",
+    "mobile_height": "screen-height-one-half--mobile",
+    "color_scheme": "",
+    "padding_top": 27,
+    "padding_bottom": 0
+   }
+  },
+  "bf26_type": {
+   "type": "bf26-type",
+   "settings": {
+    "enable": true,
+    "headline_weight": "300",
+    "body_weight": "300",
+    "secondary_color": "#555555",
+    "label_size": 12,
+    "label_tracking": 18,
+    "headline_tracking": 4,
+    "button_size": 12,
+    "mobile_tag_size": 8,
+    "mobile_title_size": 11,
+    "mobile_side": 30
+   }
+  }
+ },
+ "order": [
+  "179018585186382e43",
+  "hero-product",
+  "section_hero_product_6hxTAa",
+  "section_custom_code_MDDTCc",
+  "section_divider_LTUnFj",
+  "blocks_CBeAz6",
+  "bfcm_row_necklaces",
+  "section_collection_PKf98k",
+  "section_divider_V3VkKC",
+  "1762352521d8ea6d74",
+  "17631576340a1f9b37",
+  "section_double_bdtJYx",
+  "section_divider_UK8HEK",
+  "bfcm_row_bracelets",
+  "section_collection_WfdPU9",
+  "section_reviews_zGtfzK",
+  "1762356413dddacfb3",
+  "17627934025e201326",
+  "section_newsletter_Gzx7kE",
+  "bf26_type"
+ ]
+}

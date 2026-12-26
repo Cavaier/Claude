@@ -1,0 +1,173 @@
+{
+ "generated": "2026-12-26",
+ "store": "cavaier_finland",
+ "items": [
+  {
+   "what": "EMAIL_TEMPLATE fi body_html values",
+   "locale": "fi",
+   "count": 11,
+   "resourceIds": [
+    "gid://shopify/EmailTemplate/128288096581",
+    "gid://shopify/EmailTemplate/128288129349",
+    "gid://shopify/EmailTemplate/128288358725",
+    "gid://shopify/EmailTemplate/128288620869",
+    "gid://shopify/EmailTemplate/128288653637",
+    "gid://shopify/EmailTemplate/128288686405",
+    "gid://shopify/EmailTemplate/128288784709",
+    "gid://shopify/EmailTemplate/128288817477",
+    "gid://shopify/EmailTemplate/128288850245",
+    "gid://shopify/EmailTemplate/128288883013",
+    "gid://shopify/EmailTemplate/128288948549"
+   ],
+   "captured": "fi title captured; body_html key known (outdated flag/key listed in translatableContent digests where available)",
+   "reason": "Each fi body_html is larger than the Hub tool response limit (60,000 chars incl. JSON escaping); Shopify GraphQL cannot return a substring, so the value cannot be read via the Admin API through this tool.",
+   "mitigation": "Covered by the Shopify admin translation CSV export (all languages) already requested to the owner inbox; verify these templates in that file."
+  },
+  {
+   "what": "EMAIL_TEMPLATE sv translations",
+   "locale": "sv",
+   "count": 66,
+   "resourceIds": [
+    "gid://shopify/EmailTemplate/128288031045",
+    "gid://shopify/EmailTemplate/128288063813",
+    "gid://shopify/EmailTemplate/128288096581",
+    "gid://shopify/EmailTemplate/128288129349",
+    "gid://shopify/EmailTemplate/128288162117",
+    "gid://shopify/EmailTemplate/128288194885",
+    "gid://shopify/EmailTemplate/128288227653",
+    "gid://shopify/EmailTemplate/128288260421",
+    "gid://shopify/EmailTemplate/128288293189",
+    "gid://shopify/EmailTemplate/128288325957",
+    "gid://shopify/EmailTemplate/128288358725",
+    "gid://shopify/EmailTemplate/128288391493",
+    "gid://shopify/EmailTemplate/128288424261",
+    "gid://shopify/EmailTemplate/128288457029",
+    "gid://shopify/EmailTemplate/128288489797",
+    "gid://shopify/EmailTemplate/128288522565",
+    "gid://shopify/EmailTemplate/128288555333",
+    "gid://shopify/EmailTemplate/128288588101",
+    "gid://shopify/EmailTemplate/128288620869",
+    "gid://shopify/EmailTemplate/128288653637",
+    "gid://shopify/EmailTemplate/128288686405",
+    "gid://shopify/EmailTemplate/128288719173",
+    "gid://shopify/EmailTemplate/128288751941",
+    "gid://shopify/EmailTemplate/128288784709",
+    "gid://shopify/EmailTemplate/128288817477",
+    "gid://shopify/EmailTemplate/128288850245",
+    "gid://shopify/EmailTemplate/128288883013",
+    "gid://shopify/EmailTemplate/128288915781",
+    "gid://shopify/EmailTemplate/128288948549",
+    "gid://shopify/EmailTemplate/128288981317",
+    "gid://shopify/EmailTemplate/128289014085",
+    "gid://shopify/EmailTemplate/128289046853",
+    "gid://shopify/EmailTemplate/128289079621",
+    "gid://shopify/EmailTemplate/128289112389",
+    "gid://shopify/EmailTemplate/128289145157",
+    "gid://shopify/EmailTemplate/128289177925",
+    "gid://shopify/EmailTemplate/128289210693",
+    "gid://shopify/EmailTemplate/128289243461",
+    "gid://shopify/EmailTemplate/128289276229",
+    "gid://shopify/EmailTemplate/128289308997",
+    "gid://shopify/EmailTemplate/128289341765",
+    "gid://shopify/EmailTemplate/128289374533",
+    "gid://shopify/EmailTemplate/128289407301",
+    "gid://shopify/EmailTemplate/128289440069",
+    "gid://shopify/EmailTemplate/128289472837",
+    "gid://shopify/EmailTemplate/128289505605",
+    "gid://shopify/EmailTemplate/128289538373",
+    "gid://shopify/EmailTemplate/128289571141",
+    "gid://shopify/EmailTemplate/128289603909",
+    "gid://shopify/EmailTemplate/128289636677",
+    "gid://shopify/EmailTemplate/128289669445",
+    "gid://shopify/EmailTemplate/128289702213",
+    "gid://shopify/EmailTemplate/128289734981",
+    "gid://shopify/EmailTemplate/128289767749",
+    "gid://shopify/EmailTemplate/128289800517",
+    "gid://shopify/EmailTemplate/128289833285",
+    "gid://shopify/EmailTemplate/128289866053",
+    "gid://shopify/EmailTemplate/128289898821",
+    "gid://shopify/EmailTemplate/128289931589",
+    "gid://shopify/EmailTemplate/128289964357",
+    "gid://shopify/EmailTemplate/128289997125",
+    "gid://shopify/EmailTemplate/128290029893",
+    "gid://shopify/EmailTemplate/128290062661",
+    "gid://shopify/EmailTemplate/128290095429",
+    "gid://shopify/EmailTemplate/128290128197",
+    "gid://shopify/EmailTemplate/128290160965"
+   ],
+   "reason": "sv email values (30-60KB each, one tool call per value) were deprioritised after fi; sv locale is unpublished. Covered by the admin CSV export."
+  },
+  {
+   "what": "ONLINE_STORE_THEME sv translations",
+   "locale": "sv",
+   "count": 1,
+   "resourceIds": [
+    "gid://shopify/OnlineStoreTheme/214459679045"
+   ],
+   "reason": "Theme-level translation list exceeds 60,000 chars; not capturable via this tool."
+  },
+  {
+   "what": "ONLINE_STORE_THEME_JSON_TEMPLATE sv translations",
+   "locale": "sv",
+   "count": 1,
+   "resourceIds": [
+    "gid://shopify/OnlineStoreThemeJsonTemplate/product.women-stacked-v2?theme_id=214459679045"
+   ],
+   "reason": "Not captured with locale field."
+  },
+  {
+   "what": "ONLINE_STORE_THEME_LOCALE_CONTENT sv translations",
+   "locale": "sv",
+   "count": 1,
+   "resourceIds": [
+    "gid://shopify/OnlineStoreThemeLocaleContent/214459679045"
+   ],
+   "reason": "Same list as ONLINE_STORE_THEME; exceeds 60,000 chars."
+  },
+  {
+   "what": "PACKING_SLIP_TEMPLATE sv translations",
+   "locale": "sv",
+   "count": 1,
+   "resourceIds": [
+    "gid://shopify/PackingSlipTemplate/7615676741"
+   ],
+   "reason": "sv packing slip not fetched (deprioritised; sv unpublished). Covered by admin CSV export."
+  },
+  {
+   "what": "ONLINE_STORE_THEME + ONLINE_STORE_THEME_LOCALE_CONTENT fi translations (partial)",
+   "locale": "fi",
+   "resourceIds": [
+    "gid://shopify/OnlineStoreTheme/214459679045",
+    "gid://shopify/OnlineStoreThemeLocaleContent/214459679045"
+   ],
+   "captured": "first ~350 entries each (shopify.sentence.*, shopify.checkout.* ...), flagged _from_truncated_response/_locale_unverified",
+   "reason": "Full list > 60,000 chars and translations() is not paginated. The theme custom storefront strings are fully backed up as theme_locales/fi.json (22,919 bytes, exact copy); the remainder are Shopify built-in checkout/system strings."
+  },
+  {
+   "what": "Theme JSON template / section group sv translations",
+   "locale": "sv",
+   "reason": "For theme resources Shopify returns translations of all locales regardless of the locale argument, and inconsistently across calls; sv entries were kept only where the response carried locale=\"sv\". Treat sv theme data as best-effort."
+  },
+  {
+   "what": "EMAIL_TEMPLATE en translatableContent values",
+   "locale": "en",
+   "count": 65,
+   "reason": "Only 2 of 67 captured with values; others have key+digest only. English primary content is not deleted by the default-language switch."
+  },
+  {
+   "what": "PACKING_SLIP_TEMPLATE fi",
+   "note": "fi body captured: True"
+  },
+  {
+   "what": "Menu gid://shopify/Menu/358860947781",
+   "reason": "Present in translatableResources(MENU) but not returned by menus(); en title and fi translation are saved, item tree is not."
+  },
+  {
+   "what": "PRODUCT_OPTION sv",
+   "resourceIds": [
+    "gid://shopify/ProductOption/19115718574405"
+   ],
+   "reason": "API returned no sv translation for this option (not a capture gap)."
+  }
+ ]
+}
