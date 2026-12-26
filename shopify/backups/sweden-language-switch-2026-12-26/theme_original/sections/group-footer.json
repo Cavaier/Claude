@@ -1,0 +1,107 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+ "type": "footer",
+ "name": "Footer",
+ "sections": {
+  "footer": {
+   "type": "footer",
+   "blocks": {
+    "text_mLKtbD": {
+     "type": "text",
+     "settings": {
+      "image": "shopify://shop_images/svartsmall_465b4ba5-f325-455c-a475-f2e1a792ed58_3.png",
+      "image_width": 100,
+      "title": "",
+      "heading_font_size": "heading-medium",
+      "text": "<p>© 2026 Cavaier</p>",
+      "column_width": 24,
+      "enable_accordion": false
+     }
+    },
+    "footer-1": {
+     "type": "linklist",
+     "settings": {
+      "linklist": "footer",
+      "title": "CUSTOMER SERVICE",
+      "heading_font_size": "heading-small",
+      "column_width": 15,
+      "enable_accordion": true
+     }
+    },
+    "linklist_XMmrG8": {
+     "type": "linklist",
+     "settings": {
+      "linklist": "information",
+      "title": "INFORMATION",
+      "heading_font_size": "heading-small",
+      "column_width": 14,
+      "enable_accordion": true
+     }
+    },
+    "linklist_htddJt": {
+     "type": "linklist",
+     "settings": {
+      "linklist": "footer-2",
+      "title": "FOR HIM",
+      "heading_font_size": "heading-small",
+      "column_width": 15,
+      "enable_accordion": true
+     }
+    },
+    "linklist_TeHmew": {
+     "type": "linklist",
+     "settings": {
+      "linklist": "footer-3",
+      "title": "FOR HER",
+      "heading_font_size": "heading-small",
+      "column_width": 15,
+      "enable_accordion": true
+     }
+    }
+   },
+   "block_order": [
+    "text_mLKtbD",
+    "footer-1",
+    "linklist_XMmrG8",
+    "linklist_htddJt",
+    "linklist_TeHmew"
+   ],
+   "settings": {
+    "logo_image_width": 150,
+    "color_scheme": "scheme-1",
+    "border_color": "#212121",
+    "padding_top": 100,
+    "padding_bottom": 100,
+    "quiet_titles": true
+   }
+  },
+  "supporting-menu": {
+   "type": "section-supporting-menu",
+   "settings": {
+    "linklist": "",
+    "text_font_size": "body-small",
+    "footer_payment_enable": true,
+    "show_locale_selector": true,
+    "show_globe_icon": true,
+    "show_country_selector": true,
+    "show_country_name": true,
+    "show_country_flag": true,
+    "color_scheme": "scheme-4",
+    "padding_top": 30,
+    "padding_bottom": 30
+   }
+  }
+ },
+ "order": [
+  "footer",
+  "supporting-menu"
+ ]
+}

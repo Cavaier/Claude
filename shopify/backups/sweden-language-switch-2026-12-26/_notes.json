@@ -1,0 +1,55 @@
+{
+ "gid://shopify/EmailTemplate/108182012233": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182045001": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182274377": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182536521": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182569289": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182602057": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182700361": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182733129": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182765897": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182798665": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/EmailTemplate/108182864201": [
+  "sv body_html over 60K chars: not captured (title only if listed)",
+  "sv body_html value not captured"
+ ],
+ "gid://shopify/OnlineStoreTheme/193246757193": [
+  "sv translations partial: response over 60K chars, salvaged complete entries from truncated responses"
+ ],
+ "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=193246757193": [
+  "Shopify returned sv keys of all product.* templates on this resource; kept only section.product.json.* keys (17 found; the 7 untranslated keys are testimonial author names, same pattern as sibling templates)"
+ ],
+ "gid://shopify/OnlineStoreThemeLocaleContent/193246757193": [
+  "sv translations partial: response over 60K chars, salvaged complete entries from truncated responses"
+ ]
+}

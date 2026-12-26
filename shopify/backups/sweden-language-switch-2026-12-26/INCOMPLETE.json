@@ -1,0 +1,44 @@
+{
+ "email_templates_sv_body_not_captured": {
+  "reason": "sv body_html over the 60,000-char tool limit; sv title captured",
+  "ids": {
+   "gid://shopify/EmailTemplate/108182012233": "Ett paket från order {{ name }} är klart för hämtning",
+   "gid://shopify/EmailTemplate/108182045001": "Din order har hämtats ({{ name }})",
+   "gid://shopify/EmailTemplate/108182274377": "Faktura {{name}}",
+   "gid://shopify/EmailTemplate/108182536521": "[{{shop.name}}] Betalning kunde inte behandlas för ordern {{ name }}",
+   "gid://shopify/EmailTemplate/108182602057": "[{{ shop.name }}] Betalning för {{ name }} har tagits emot",
+   "gid://shopify/EmailTemplate/108182569289": "[{{ shop.name }}] Betalningen för order {{ name }} kunde inte behandlas",
+   "gid://shopify/EmailTemplate/108182700361": "Slutför betalningen för order {{ name }}",
+   "gid://shopify/EmailTemplate/108182798665": "Köp på nätet från {{ shop_name }} när du är redo!",
+   "gid://shopify/EmailTemplate/108182765897": "Faktura {{name}}",
+   "gid://shopify/EmailTemplate/108182733129": "Streckkoden för {{ name }} har gått ut",
+   "gid://shopify/EmailTemplate/108182864201": "Kvitto för order {{name}}"
+  }
+ },
+ "email_templates_en_values_not_captured": {
+  "reason": "en translatableContent captured as key+digest only for all 67 email templates (en stays as source after the switch is not affected, but en bodies are not in this backup)",
+  "count": 67
+ },
+ "ONLINE_STORE_THEME": {
+  "reason": "sv translations array cannot be paged and is over 60K chars; complete entries salvaged from truncated responses",
+  "captured_strings": 429,
+  "content": "Shopify built-in shopify.checkout.* / shopify.sentence.* strings; theme custom strings are backed up via theme_locales/sv.json"
+ },
+ "ONLINE_STORE_THEME_LOCALE_CONTENT": {
+  "reason": "same as above",
+  "captured_strings": 288
+ },
+ "ONLINE_STORE_THEME_JSON_TEMPLATE product": {
+  "reason": "Shopify returns the sv keys of all product.* templates on templates/product; response truncated. Kept the 17 section.product.json.* sv keys found (sibling templates also have 17; the 7 untranslated keys are testimonial author names). 198 other-template keys duplicate sibling template records."
+ },
+ "mixed_locale_note": "templates/index translatableContent (marked locale en) contains Swedish source text in several hero/newsletter/review blocks; those are source values, not sv translations",
+ "not_gaps": {
+  "PRODUCT_OPTION_VALUE": "103 of 205 values have no sv translation (sizes/Silver/Small/Medium/Large/gift-card amounts) - same as source",
+  "MEDIA_IMAGE": "407 images, no sv alt texts",
+  "SHOP/BLOG/METAOBJECT/DELIVERY_METHOD_DEFINITION/SETTINGS_CATEGORY/SETTINGS_DATA_SECTIONS": "no sv translations exist"
+ },
+ "en_base_notes": {
+  "menu gid://shopify/Menu/319354143049 ('Info')": "in translatable resources but not returned by menus query; included from translatableContent only",
+  "product cavaier-gift-card": "no descriptionHtml in source"
+ }
+}

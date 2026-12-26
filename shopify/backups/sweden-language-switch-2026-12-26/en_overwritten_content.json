@@ -1,0 +1,857 @@
+{
+ "store": "cavaier_sweden",
+ "note": "English base values before Swedish overwrite, 2026-12-26. Values from translatableContent, verified equal to live by sha256 digest just before writing. Menus = live tree.",
+ "products": {
+  "gid://shopify/Product/10581629731145": {
+   "title": "2x Duo - Minimal Set",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "2x-duo-minimal-set-for-her",
+   "product_type": "Jewelry > Bracelets > Bracelet Sets",
+   "meta_title": "Women's 2-Piece Duo Minimal Bracelet Set – Stainless Steel | Cavaier",
+   "meta_description": "2-piece Duo Minimal Bracelet Set for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, adjustable fit. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581629763913": {
+   "title": "2x Duo Minimal Set",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "2x-duo-minimal-set-for-him",
+   "product_type": "Jewelry > Bracelets > Bracelet Sets",
+   "meta_title": "Men's 2-Piece Duo Minimal Bracelet Set – Stainless Steel | Cavaier",
+   "meta_description": "2-piece Duo Minimal Bracelet Set for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, adjustable fit. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581631205705": {
+   "title": "3x Minimal - Stack Set",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "3x-minimal-stack-set-for-her",
+   "product_type": "Jewelry > Bracelets > Bracelet Sets",
+   "meta_title": "Women's 3-Piece Minimal Bracelet Stack – Stainless Steel | Cavaier",
+   "meta_description": "3-piece Minimal Bracelet Stack for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, adjustable fit. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581631238473": {
+   "title": "3x Minimal Stack Set",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "3x-minimal-stack-set-for-him",
+   "product_type": "Jewelry > Bracelets > Bracelet Sets",
+   "meta_title": "Men's 3-Piece Minimal Bracelet Stack – Stainless Steel | Cavaier",
+   "meta_description": "3-piece Minimal Bracelet Stack for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, adjustable fit. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581631304009": {
+   "title": "4x Stacked Set",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "4x-stacked-set-for-him",
+   "product_type": "Jewelry > Bracelets > Bracelet Sets",
+   "meta_title": "Men's 4-Piece Stacked Bracelet Set – Stainless Steel | Cavaier",
+   "meta_description": "4-piece Stacked Bracelet Set for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, adjustable fit. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581632352585": {
+   "title": "Braid - Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "braid-bracelet-for-her",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Women's Braid Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Braid bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581632385353": {
+   "title": "Braid Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "braid-bracelet-for-him",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Men's Braid Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Braid bracelet for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581633106249": {
+   "title": "Crystal - Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "crystal-bracelet-for-her",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Women's Crystal Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Crystal bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581633171785": {
+   "title": "Crystal - Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "crystal-necklace-for-her",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Women's Crystal Necklace – Waterproof Stainless Steel, 55 cm | Cavaier",
+   "meta_description": "Crystal necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, 55 cm length. Available in black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581634089289": {
+   "title": "Cuban - Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "cuban-bracelet-for-her",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Women's Cuban Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cuban bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581634122057": {
+   "title": "Cuban Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "cuban-bracelet-for-him",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Men's Cuban Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cuban bracelet for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581636022601": {
+   "title": "Cuban - Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cuban-necklace-for-her",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Women's Cuban Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cuban chain necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581636088137": {
+   "title": "Cuban Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cuban-necklace-for-him",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Men's Cuban Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cuban chain necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581636710729": {
+   "title": "Cuban - Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cuban-pendant-necklace-for-her",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Women's Cuban Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cuban pendant necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581636776265": {
+   "title": "Cuban Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cuban-pendant-necklace-for-him",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Men's Cuban Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cuban pendant necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581637824841": {
+   "title": "Cube - Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "cube-bracelet-for-her",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Women's Cube Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cube bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581637857609": {
+   "title": "Cube Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "cube-bracelet-for-him",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Men's Cube Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cube bracelet for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581638152521": {
+   "title": "Cube - Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cube-necklace-for-her",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Women's Cube Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cube chain necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581638185289": {
+   "title": "Cube Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cube-necklace-for-him",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Men's Cube Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cube chain necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581638283593": {
+   "title": "Cube - Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cube-pendant-necklace-for-her",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Women's Cube Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cube pendant necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581638873417": {
+   "title": "Cube Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "cube-pendant-necklace-for-him",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Men's Cube Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Cube pendant necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581638971721": {
+   "title": "Duo Rope Necklace",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/clutch_66258f8c-adb2-40f0-a506-809dd467a14b.png?v=1744916794\" alt=\"Jewelry case icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">JEWELRY CASE INCLUDED</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Add two items to your cart and a jewelry case is included – it’s added automatically.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "duo-rope-necklace-for-him",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Men's 2-Piece Minimal Necklace Stack – Stainless Steel | Cavaier",
+   "meta_description": "2-piece Minimal Necklace Stack for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581639037257": {
+   "title": "Gloss Matte Cuff Duo",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Size Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ONE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Two open cuffs, both in one size.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "glossy-matte-cuff-duo-for-him",
+   "product_type": "Jewelry > Bracelets > Cuffs"
+  },
+  "gid://shopify/Product/10581639463241": {
+   "title": "Jewelry Case",
+   "body_html": "<p><img height=\"22\" width=\"22\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/soft.png?v=1739050588\" alt=\"\"> <strong style=\"font-size: 1rem; color: rgb(0, 0, 0);\">Lightweight &amp; Travel-Ready</strong></p>\n<p>Compact and effortless to carry, making it ideal for both daily use and travel.</p>\n<p><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/security.png?v=1739050802\" width=\"21\" height=\"21\"> <strong style=\"font-size: 1rem; color: rgb(0, 0, 0);\">Protective &amp; Minimal</strong></p>\n<p>Soft yet structured, offering protection without bulk—perfect for rings, earrings, and delicate accessories.</p>\n<p><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/flexibility_1.png?v=1739037425\" width=\"21\" height=\"21\"> <strong style=\"font-size: 1rem; color: rgb(0, 0, 0);\">Snap Closure</strong></p>\n<p>The <strong>automatic self-closing mechanism</strong> ensures secure storage with a simple press-and-release design.</p>\n<p><img height=\"20\" width=\"20\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/breathable.png?v=1739037204\" alt=\"\"> <strong style=\"font-size: 1rem; color: rgb(0, 0, 0);\">Soft &amp; Flexible</strong></p>\n<p>Designed with a <strong>minimalist, flexible structure</strong>, this case adapts to your jewelry while maintaining its elegant shape.</p>",
+   "handle": "jewelry-case",
+   "product_type": "Jewelry > Accessories > Jewelry Cases",
+   "meta_title": "Travel Jewelry Case – Compact Snap-Closure Jewelry Box | Cavaier",
+   "meta_description": "Compact travel jewelry case with a self-closing snap. Soft yet structured to protect rings, earrings, bracelets and necklaces. Lightweight and minimal, in black."
+  },
+  "gid://shopify/Product/10581639496009": {
+   "title": "Minimal - Cuff",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Size Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ONE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">An open cuff design in one size.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "minimal-cuff-for-her",
+   "product_type": "Jewelry > Bracelets > Cuffs",
+   "meta_title": "Women's Minimal Cuff Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Minimal cuff bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, one size. Available in black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581639528777": {
+   "title": "Minimal Cuff",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Size Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ONE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">An open cuff design in one size.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "minimal-cuff-for-him",
+   "product_type": "Jewelry > Bracelets > Cuffs",
+   "meta_title": "Men's Minimal Cuff Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Minimal cuff bracelet for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, one size. Available in black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581639921993": {
+   "title": "Role - Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "role-bracelet-for-her",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Women's Role Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Role bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581639987529": {
+   "title": "Role Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "role-bracelet-for-him",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Men's Role Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Role bracelet for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581640413513": {
+   "title": "Role - Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "role-necklace-for-her",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Women's Role Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Role chain necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581640446281": {
+   "title": "Role Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "role-necklace-for-him",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Men's Role Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Role chain necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581640479049": {
+   "title": "Role - Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "role-pendant-necklace-for-her",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Women's Role Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Role pendant necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581640905033": {
+   "title": "Role Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "role-pendant-necklace-for-him",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Men's Role Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Role pendant necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581640937801": {
+   "title": "Rope - Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "rope-bracelet-for-her",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Women's Rope Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Rope bracelet for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581641265481": {
+   "title": "Rope Bracelet",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/strect123_480x480.png?v=1682959319\" alt=\"Adjustable Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">ADJUSTABLE SIZE</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Adjust this bracelet to your perfect fit with the extension chain. Find your ideal size easily, whether you prefer it looser or tighter.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "rope-bracelet-for-him",
+   "product_type": "Jewelry > Bracelets",
+   "meta_title": "Men's Rope Bracelet – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Rope bracelet for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, with an adjustable extension chain. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581641298249": {
+   "title": "Rope - Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "rope-necklace-for-her",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Women's Rope Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Rope chain necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581641724233": {
+   "title": "Rope Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "rope-necklace-for-him",
+   "product_type": "Jewelry > Necklaces",
+   "meta_title": "Men's Rope Chain Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Rope chain necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581641757001": {
+   "title": "Rope - Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "rope-pendant-necklace-for-her",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Women's Rope Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Rope pendant necklace for women in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10581641822537": {
+   "title": "Rope Pendant Necklace",
+   "body_html": "<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n",
+   "handle": "rope-pendant-necklace-for-him",
+   "product_type": "Jewelry > Necklaces > Pendant Necklaces",
+   "meta_title": "Men's Rope Pendant Necklace – Waterproof Stainless Steel | Cavaier",
+   "meta_description": "Rope pendant necklace for men in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant, scratch- and corrosion-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10582030483785": {
+   "title": "Cavaier Gift Card",
+   "body_html": "",
+   "handle": "cavaier-gift-card",
+   "product_type": ""
+  },
+  "gid://shopify/Product/10590917034313": {
+   "title": "Minimal Ring",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/clutch_66258f8c-adb2-40f0-a506-809dd467a14b.png?v=1744916794\" alt=\"Jewelry case icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">JEWELRY CASE INCLUDED</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Add two items to your cart and a jewelry case is included – it’s added automatically.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "minimal-ring",
+   "product_type": "Jewelry > Rings",
+   "meta_title": "Minimal Ring – Stainless Steel | Cavaier",
+   "meta_description": "Minimal band ring in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant. Black, silver or gold-plated."
+  },
+  "gid://shopify/Product/10590919721289": {
+   "title": "Signet Ring",
+   "body_html": "<p><br></p>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/clutch_66258f8c-adb2-40f0-a506-809dd467a14b.png?v=1744916794\" alt=\"Jewelry case icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">JEWELRY CASE INCLUDED</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Add two items to your cart and a jewelry case is included – it’s added automatically.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/water-drops_480x480.png?v=1682958937\" alt=\"Waterproof Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">WATERPROOF &amp; LONG-LASTING</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Style and durability combined. Wear it anywhere thanks to waterproof, sweat-resistant, and heat-resistant material.</p>\n</div>\n</div>\n<div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okok34_480x480.png?v=1682959214\" alt=\"Recycled Icon\" style=\"width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; margin-top: -4px;\">\n<div>\n<h5 style=\"margin: 0; font-size: 12px; font-weight: 500; color: #000000; line-height: 1.2;\">RECYCLED STAINLESS STEEL</h5>\n<p style=\"margin: 4px 0 0; color: #808080; font-size: 14px; line-height: 1.5;\">Experience the strength and beauty of 316L stainless steel jewelry. Known for its durability &amp; resistance to scratches and corrosion. Embrace its superior quality and style.</p>\n</div>\n</div>",
+   "handle": "signet-ring",
+   "product_type": "Jewelry > Rings",
+   "meta_title": "Signet Ring – Stainless Steel | Cavaier",
+   "meta_description": "Minimal signet ring in recycled 316L stainless steel. Waterproof, sweat- and heat-resistant. Black, silver or gold-plated."
+  }
+ },
+ "collections": {
+  "gid://shopify/Collection/703570542921": {
+   "title": "Home page",
+   "handle": "frontpage"
+  },
+  "gid://shopify/Collection/703595282761": {
+   "title": "For Her",
+   "body_html": "For Her (Jewelry)",
+   "handle": "for-her"
+  },
+  "gid://shopify/Collection/703595315529": {
+   "title": "For Him",
+   "body_html": "For Him (Jewelry)",
+   "handle": "for-him"
+  },
+  "gid://shopify/Collection/703595348297": {
+   "title": "All Products",
+   "handle": "all-products"
+  },
+  "gid://shopify/Collection/703595381065": {
+   "title": "Men Necklace",
+   "handle": "necklace"
+  },
+  "gid://shopify/Collection/703595413833": {
+   "title": "All Products (ex: lifetime warranty / Sets)",
+   "handle": "all-products-excluding-case"
+  },
+  "gid://shopify/Collection/703595446601": {
+   "title": "Women Necklace",
+   "handle": "women-necklace"
+  },
+  "gid://shopify/Collection/703595479369": {
+   "title": "Women's Sets",
+   "handle": "sets-for-her"
+  },
+  "gid://shopify/Collection/703595512137": {
+   "title": "Men's Sets",
+   "handle": "sets-for-him"
+  },
+  "gid://shopify/Collection/703595544905": {
+   "title": "Free case – single pieces",
+   "body_html": "<p>Single pieces that earn a free jewelry case (one per two pieces). Used by the free-case discount and the theme. Not linked in menus.</p>",
+   "handle": "free-case-pieces",
+   "meta_title": "Free case – single pieces",
+   "meta_description": "Internal collection"
+  }
+ },
+ "pages": {
+  "gid://shopify/Page/177229037897": {
+   "title": "Contact us",
+   "body_html": "<div style=\"text-align: center;\">\n<p>Cavaier</p>\n<p>BOX 684<br>175 27 Järfälla<br>Stockholm, Sweden</p>\n<p>Have a question or inquiry? We're here to help. Simply fill in the form below or email us directly at:</p>\n<p><a href=\"mailto:info@cavaier.com\">info@cavaier.com</a></p>\n<p>Our Customer Service is open 9am to 5pm, Monday to Friday.</p>\n</div>",
+   "handle": "contact-us-2"
+  },
+  "gid://shopify/Page/177232576841": {
+   "title": "Our Story",
+   "body_html": "<div style=\"text-align: center;\">\n<h3>The idea</h3>\n<p>The industry kept adding bigger chains, heavier pendants, more shine. We did the opposite.</p>\n<p>Cavaier was born in Sweden on one conviction: standing out isn't about size. It's about precision.</p>\n<hr>\n<h3>Precision, down to the smallest detail</h3>\n<p>Every piece is engineered, not decorated. Monochrome by conviction. While jewelry chased more color and more shine, we went black and disturbed the whole picture.</p>\n<hr>\n<h3>The point</h3>\n<p>Anyone can be loud. It takes confidence to be minimal.<br><br><em>Swedish jewelry brand founded in 2020</em></p>\n</div>",
+   "handle": "about-us"
+  },
+  "gid://shopify/Page/177232609609": {
+   "title": "FAQ",
+   "body_html": "<div style=\"text-align: center;\">Here you can find the most frequently asked questions we get.</div><div style=\"text-align: center;\">If you have further questions you can always contact us via email or through our contact page.</div>",
+   "handle": "faq"
+  },
+  "gid://shopify/Page/177232642377": {
+   "title": "Care",
+   "body_html": "<div style=\"text-align: center;\">In order to preserve the condition of the jewelry, it is good to avoid any acidic (sweat) and basic (or salt, such as sea water) fluid to come in contact with the jewelry. Use a soft cloth to gently wipe clean.</div><div style=\"text-align: center;\"><br></div><div style=\"text-align: center;\">After usage, always dry thoroughly before storing in the provided jewelry pouch. Do not use abrasive cleaners, steamers or ultrasonic machines.</div>",
+   "handle": "care"
+  },
+  "gid://shopify/Page/177232675145": {
+   "title": "Shipping Information",
+   "body_html": "<p style=\"text-align: center;\">Standard shipping is free from 399 kr, otherwise 69 kr. Express (169 kr) is always available. Delivery times are shown at checkout.</p>",
+   "handle": "shipping-information"
+  },
+  "gid://shopify/Page/177232707913": {
+   "title": "Size Guide",
+   "body_html": "<p><strong>Small</strong><br>15.5 cm (extendable to max 17.5 cm)</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/smallsizeguide.png?v=1740955351\"></p><p><strong>Medium (fits most wrists)</strong><br>18.5 cm (extendable to max 20.5 cm)</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/mediumsizeguide.png?v=1740955406\"></p><p><strong>Large</strong><br>20.5 cm (extendable to max 22.5 cm)</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/largesizeguide.png?v=1740955451\"></p>",
+   "handle": "size-guide"
+  },
+  "gid://shopify/Page/177232740681": {
+   "title": "Size Guide - Necklace",
+   "body_html": "<p><strong>One-Size</strong><br>Length: 55 cm</p><p><img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/okokok_4777aa1f-4892-4258-b75f-b87c39656a49.png?v=1744713405\" alt=\"\"></p>",
+   "handle": "size-guide-necklace"
+  },
+  "gid://shopify/Page/177232773449": {
+   "title": "Size Guide - Pendant Necklace",
+   "body_html": "<p><strong>One-Size</strong><br>Length: 58 cm</p><p><img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/k.png?v=1744710362\" alt=\"\"></p>",
+   "handle": "size-guide-pendant-necklace"
+  },
+  "gid://shopify/Page/177232806217": {
+   "title": "Size Guide - Minimal Cuff",
+   "body_html": "<p><img src=\"https://cdn.shopify.com/s/files/1/0112/3631/1106/files/Generated_Image_March_21_2026_-_5_54PM.jpg?v=1774112117\" alt=\"\"></p>",
+   "handle": "size-guide-minimal-cuff"
+  },
+  "gid://shopify/Page/177232838985": {
+   "title": "Impressum",
+   "body_html": "<h4>(Legal Notice)</h4><p>Information provided in accordance with statutory disclosure obligations for service providers.</p><p><strong>Cavaier AB</strong> Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden</p><p><strong>Represented by:</strong> the management of Cavaier AB</p><p><strong>Contact</strong> Email: info@cavaier.com</p><p><strong>Company registration</strong> Registered with the Swedish Companies Registration Office (Bolagsverket), company registration number (org. nr): 559267-9541</p><p><strong>VAT identification number</strong> SE559267954101</p><p><strong>Responsible for content</strong> Cavaier AB, address as above.</p><p><strong>Consumer dispute resolution</strong> As Cavaier AB is established in Sweden, the competent alternative dispute resolution body for complaints is the Swedish National Board for Consumer Disputes (Allmänna reklamationsnämnden, ARN), Box 174, 101 23 Stockholm, www.arn.se. Consumers in other EU/EEA countries can contact the European Consumer Centres Network (ECC-Net, www.eccnet.eu). For more information on your rights, see our refund policy.</p><p><em>Last updated: December 6, 2026</em></p>",
+   "handle": "impressum"
+  },
+  "gid://shopify/Page/177232871753": {
+   "title": "Withdrawal form",
+   "body_html": "<p>You can withdraw from your purchase within 14 days of receiving the goods, without giving a reason. Full details are in our Returns, Refunds &amp; Consumer Rights policy.</p><h3>Model withdrawal form</h3><p><em>(Complete and return this form only if you wish to withdraw from the contract.)</em></p><p>To: Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden, info@cavaier.com</p><ul>\n<li>I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract of sale of the following goods: ____________________</li>\n<li>Ordered on (*) / received on (*): ____________________</li>\n<li>Name of consumer(s): ____________________</li>\n<li>Address of consumer(s): ____________________</li>\n<li>Order number: ____________________</li>\n<li>Signature of consumer(s) (only if this form is sent on paper): ____________________</li>\n<li>Date: ____________________</li>\n</ul><p><em>(*) Delete as appropriate.</em></p><p>Send the completed form by email to <a href=\"mailto:info@cavaier.com\">info@cavaier.com</a>. You can also tell us in any other clear statement, for example a plain email with your order number.</p>",
+   "handle": "eu-withdrawal-form"
+  }
+ },
+ "menus": [
+  {
+   "id": "gid://shopify/Menu/319346868553",
+   "handle": "main-menu",
+   "title": "Main menu",
+   "isDefault": true,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/787401277769",
+     "title": "Home",
+     "type": "FRONTPAGE",
+     "url": "/en",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787466748233",
+     "title": "Men",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-him",
+     "resourceId": "gid://shopify/Collection/703595315529",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787466781001",
+     "title": "Women",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-her",
+     "resourceId": "gid://shopify/Collection/703595282761",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787614237001",
+     "title": "Gift Card",
+     "type": "PRODUCT",
+     "url": "/en/products/cavaier-gift-card",
+     "resourceId": "gid://shopify/Product/10582030483785",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401343305",
+     "title": "Info",
+     "type": "FRONTPAGE",
+     "url": "/en",
+     "resourceId": null,
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/787401376073",
+       "title": "Our Story",
+       "type": "PAGE",
+       "url": "/en/pages/about-us",
+       "resourceId": "gid://shopify/Page/177232576841",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/787401408841",
+       "title": "FAQ",
+       "type": "PAGE",
+       "url": "/en/pages/faq",
+       "resourceId": "gid://shopify/Page/177232609609",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/787401441609",
+       "title": "Track order",
+       "type": "CUSTOMER_ACCOUNT_PAGE",
+       "url": "https://shopify.com/104778203465/account/orders",
+       "resourceId": "gid://shopify/CustomerAccountPage/141066338633",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/787401474377",
+       "title": "Contact us",
+       "type": "PAGE",
+       "url": "/en/pages/contact-us-2",
+       "resourceId": "gid://shopify/Page/177229037897",
+       "tags": [],
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Menu/319346901321",
+   "handle": "footer",
+   "title": "Footer 1",
+   "isDefault": true,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/787401507145",
+     "title": "Privacy Policy",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/privacy-policy",
+     "resourceId": "gid://shopify/ShopPolicy/57405571401",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401539913",
+     "title": "Terms of Service",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/terms-of-service",
+     "resourceId": "gid://shopify/ShopPolicy/57405931849",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401572681",
+     "title": "Shipping Policy",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/shipping-policy",
+     "resourceId": "gid://shopify/ShopPolicy/57405964617",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401605449",
+     "title": "Return & Refund policy",
+     "type": "SHOP_POLICY",
+     "url": "/en/policies/refund-policy",
+     "resourceId": "gid://shopify/ShopPolicy/57406128457",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401638217",
+     "title": "Withdrawal form",
+     "type": "PAGE",
+     "url": "/en/pages/eu-withdrawal-form",
+     "resourceId": "gid://shopify/Page/177232871753",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401670985",
+     "title": "Impressum",
+     "type": "PAGE",
+     "url": "/en/pages/impressum",
+     "resourceId": "gid://shopify/Page/177232838985",
+     "tags": [],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Menu/319346934089",
+   "handle": "customer-account-main-menu",
+   "title": "Customer account main menu",
+   "isDefault": true,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/787381780809",
+     "title": "Orders",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/104778203465/account/orders",
+     "resourceId": "gid://shopify/CustomerAccountPage/141066338633",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787381813577",
+     "title": "Profile",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/104778203465/account/profile",
+     "resourceId": "gid://shopify/CustomerAccountPage/141066371401",
+     "tags": [],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Menu/319354175817",
+   "handle": "information",
+   "title": "Information",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/787401703753",
+     "title": "Our Story",
+     "type": "PAGE",
+     "url": "/en/pages/about-us",
+     "resourceId": "gid://shopify/Page/177232576841",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401736521",
+     "title": "FAQ",
+     "type": "PAGE",
+     "url": "/en/pages/faq",
+     "resourceId": "gid://shopify/Page/177232609609",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401769289",
+     "title": "Contact us",
+     "type": "PAGE",
+     "url": "/en/pages/contact-us-2",
+     "resourceId": "gid://shopify/Page/177229037897",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787401802057",
+     "title": "Track order",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/104778203465/account/orders",
+     "resourceId": "gid://shopify/CustomerAccountPage/141066338633",
+     "tags": [],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Menu/319391498569",
+   "handle": "footer-2",
+   "title": "For Him",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/787516817737",
+     "title": "For Him",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-him",
+     "resourceId": "gid://shopify/Collection/703595315529",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787516850505",
+     "title": "Bracelets",
+     "type": "HTTP",
+     "url": "/collections/for-him?tab=bracelets",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787516883273",
+     "title": "Necklaces",
+     "type": "HTTP",
+     "url": "/collections/for-him?tab=necklaces",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787516916041",
+     "title": "Men's Sets",
+     "type": "COLLECTION",
+     "url": "/en/collections/sets-for-him",
+     "resourceId": "gid://shopify/Collection/703595512137",
+     "tags": [],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Menu/319391531337",
+   "handle": "footer-3",
+   "title": "For Her",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/787516948809",
+     "title": "For Her",
+     "type": "COLLECTION",
+     "url": "/en/collections/for-her",
+     "resourceId": "gid://shopify/Collection/703595282761",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787516981577",
+     "title": "Bracelets",
+     "type": "HTTP",
+     "url": "/collections/for-her?tab=bracelets",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787517014345",
+     "title": "Necklaces",
+     "type": "HTTP",
+     "url": "/collections/for-her?tab=necklaces",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/787517047113",
+     "title": "Women's Sets",
+     "type": "COLLECTION",
+     "url": "/en/collections/sets-for-her",
+     "resourceId": "gid://shopify/Collection/703595479369",
+     "tags": [],
+     "items": []
+    }
+   ]
+  }
+ ],
+ "links": {
+  "gid://shopify/Link/787381780809": {
+   "title": "Orders"
+  },
+  "gid://shopify/Link/787381813577": {
+   "title": "Profile"
+  },
+  "gid://shopify/Link/787401277769": {
+   "title": "Home"
+  },
+  "gid://shopify/Link/787401343305": {
+   "title": "Info"
+  },
+  "gid://shopify/Link/787401376073": {
+   "title": "Our Story"
+  },
+  "gid://shopify/Link/787401408841": {
+   "title": "FAQ"
+  },
+  "gid://shopify/Link/787401441609": {
+   "title": "Track order"
+  },
+  "gid://shopify/Link/787401474377": {
+   "title": "Contact us"
+  },
+  "gid://shopify/Link/787401507145": {
+   "title": "Privacy Policy"
+  },
+  "gid://shopify/Link/787401539913": {
+   "title": "Terms of Service"
+  },
+  "gid://shopify/Link/787401572681": {
+   "title": "Shipping Policy"
+  },
+  "gid://shopify/Link/787401605449": {
+   "title": "Return & Refund policy"
+  },
+  "gid://shopify/Link/787401638217": {
+   "title": "Withdrawal form"
+  },
+  "gid://shopify/Link/787401670985": {
+   "title": "Impressum"
+  },
+  "gid://shopify/Link/787401703753": {
+   "title": "Our Story"
+  },
+  "gid://shopify/Link/787401736521": {
+   "title": "FAQ"
+  },
+  "gid://shopify/Link/787401769289": {
+   "title": "Contact us"
+  },
+  "gid://shopify/Link/787401802057": {
+   "title": "Track order"
+  },
+  "gid://shopify/Link/787466748233": {
+   "title": "Men"
+  },
+  "gid://shopify/Link/787466781001": {
+   "title": "Women"
+  },
+  "gid://shopify/Link/787516817737": {
+   "title": "For Him"
+  },
+  "gid://shopify/Link/787516850505": {
+   "title": "Bracelets"
+  },
+  "gid://shopify/Link/787516883273": {
+   "title": "Necklaces"
+  },
+  "gid://shopify/Link/787516916041": {
+   "title": "Men's Sets"
+  },
+  "gid://shopify/Link/787516948809": {
+   "title": "For Her"
+  },
+  "gid://shopify/Link/787516981577": {
+   "title": "Bracelets"
+  },
+  "gid://shopify/Link/787517014345": {
+   "title": "Necklaces"
+  },
+  "gid://shopify/Link/787517047113": {
+   "title": "Women's Sets"
+  },
+  "gid://shopify/Link/787614237001": {
+   "title": "Gift Card"
+  }
+ },
+ "shopPolicies": {
+  "gid://shopify/ShopPolicy/57405931849": {
+   "body": "<h2>Overview</h2>\n<p>This website is operated by Cavaier AB (\"Cavaier\", \"we\", \"us\", or \"our\"), a company registered in Sweden (org. nr 559267-9541, VAT SE559267954101), Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden. We offer this website, including all information, tools and services available from it, conditioned on your acceptance of the terms, conditions, policies and notices stated here.</p>\n<p>By visiting our site or buying from us, you engage in our \"Service\" and agree to these Terms of Service (\"Terms\"), including the additional policies referenced here (such as our Returns, Refunds &amp; Consumer Rights policy, Shipping policy and Privacy Policy). These Terms apply to all users of the site. Please read them carefully. If you do not agree to them, do not use the site.</p>\n<p>Our store is hosted on Shopify Inc., which provides the e-commerce platform that allows us to sell to you.</p>\n<h2>Your rights as a consumer</h2>\n<p>If you are a consumer (a person acting outside a trade or profession), you have mandatory rights under the law that <strong>cannot be excluded or limited</strong> by these Terms. In particular:</p>\n<ul><li>You have a <strong>right of withdrawal</strong> (EU/EEA) and a <strong>legal guarantee for faulty goods</strong>, as set out in our Returns, Refunds &amp; Consumer Rights policy.</li><li>You keep the protection of the <strong>mandatory consumer law of the country where you live</strong>.</li></ul>\n<p>Nothing in these Terms removes or reduces these rights. Where any term conflicts with mandatory consumer law that applies to you, that law prevails and the term applies only to the extent permitted.</p>\n<h2>Section 1 — Online store terms</h2>\n<p>By using the Service you confirm that you are at least 18 years old (the age of majority in Sweden), or that you have the consent of a parent or guardian to use the site. We do not knowingly sell to minors without such consent; an order placed by a minor without it may be cancelled, and a parent or guardian may contact us to unwind the purchase.</p>\n<p>You may not use our products for any unlawful purpose, violate any laws in your jurisdiction (including copyright laws), or transmit any malicious code. A breach of these Terms may result in termination of your access to the Service.</p>\n<h2>Section 2 — General conditions</h2>\n<p>We reserve the right to refuse or cancel service for legitimate reasons (such as suspected fraud, unlawful use, or breach of these Terms). You understand that your content (excluding payment card details, which are always encrypted in transit) may be transferred unencrypted over networks and adapted to technical requirements. You agree not to reproduce, copy, sell or exploit any part of the Service without our written permission.</p>\n<h2>Section 3 — Accuracy of information</h2>\n<p>The material on this site is provided for general information and may not always be complete or current. We may update the contents of the site at any time but are not obliged to. This does not affect our obligations to you as a consumer, including the accuracy of the information we are legally required to provide before you place an order.</p>\n<h2>Section 4 — Prices, taxes and fees</h2>\n<p>Prices may change over time; however, the price that applies to your order is the price displayed at the time you place it. Prices are shown in your local currency and include Swedish VAT (25%) or the applicable VAT of your EU country. The total price payable, including all taxes and any shipping costs, is shown to you at checkout before you complete your order. We do not charge any hidden fees. For deliveries outside the EU, import VAT, customs duties or carrier handling fees may apply on delivery, as described in our Shipping policy. We may modify or discontinue products or parts of the Service. Where you have already placed an order, any change to that order is governed by the section on errors below and by your statutory rights.</p>\n<h2>Section 5 — Products</h2>\n<p>We try to display product colours and images as accurately as possible but cannot guarantee your screen will show them accurately. Products may have limited quantities and are subject to our Returns, Refunds &amp; Consumer Rights policy. We may limit sales of our products to any person, region or jurisdiction on a case-by-case basis.</p>\n<h2>Section 6 — Billing and account information</h2>\n<p>We may refuse or, for legitimate reasons, limit or cancel an order (for example, where it appears to be placed by a reseller, or where there is suspected fraud or a pricing error). If we change or cancel an order, we will try to contact you using the details you provided, and we will refund any amount you have paid for a cancelled order. You agree to provide current, complete and accurate purchase and account information.</p>\n<h2>Section 7 — Delivery</h2>\n<p>Orders are processed within 2–4 business days and delivery times are shown at checkout. Full details are set out in our Shipping policy.</p>\n<h2>Section 8 — Optional tools and third-party services</h2>\n<p>We may give you access to third-party tools that we do not control, provided \"as is\". We are not responsible for your use of optional third-party tools; please review the relevant provider's terms.</p>\n<h2>Section 9 — Third-party links</h2>\n<p>Our Service may include links to third-party sites we do not control. We are not responsible for their content or practices. This does not limit your statutory rights against us for products we sell to you.</p>\n<h2>Section 10 — User comments and submissions</h2>\n<p>If you send us comments, ideas or suggestions, you agree we may use them without restriction or compensation, and that we are under no obligation to keep them confidential. Your comments must not be unlawful, infringe any third party's rights, or contain malicious code, and you must not misrepresent your identity.</p>\n<h2>Section 11 — Personal information</h2>\n<p>Your submission of personal data through the store is governed by our Privacy Policy, which explains how we collect, use and protect your data and your rights under the GDPR.</p>\n<h2>Section 12 — Errors, inaccuracies and omissions</h2>\n<p>Occasionally information on the site may contain errors relating to descriptions, pricing, promotions or availability. Where an order is affected by an obvious or manifest error (for example, a clearly incorrect price), we may correct it or cancel the order and refund you in full, even after the order is placed. We will not cancel an order simply because a price has since changed. This does not affect your statutory rights.</p>\n<h2>Section 13 — Prohibited uses</h2>\n<p>You may not use the site or its content: for any unlawful purpose; to violate any applicable laws or regulations; to infringe intellectual-property rights; to harass, abuse or discriminate against anyone; to submit false information; to upload malicious code; to collect others' personal information; to spam or scrape; or to interfere with the security of the Service. We may terminate your use of the Service for any prohibited use.</p>\n<h2>Section 14 — Disclaimer and limitation of liability</h2>\n<p>Except as expressly stated by us and except for your mandatory rights as a consumer, the Service is provided without warranties of any kind, to the maximum extent permitted by law. We do not guarantee that the Service will be uninterrupted, secure or error-free. To the maximum extent permitted by law, we are not liable for indirect or consequential losses arising from your use of the Service.</p>\n<p><strong>Nothing in these Terms excludes or limits our liability where it would be unlawful to do so.</strong> This includes liability for death or personal injury caused by our negligence, for fraud, for defective products under applicable product-liability law, or for breach of the statutory guarantees that apply to goods sold to consumers.</p>\n<h2>Section 15 — Severability</h2>\n<p>If any provision of these Terms is found unlawful or unenforceable, it will be enforced to the fullest extent permitted, and the remaining provisions will continue in force.</p>\n<h2>Section 16 — Termination</h2>\n<p>These Terms are effective until terminated by either you or us. You may terminate at any time by ceasing to use the site. We may terminate or suspend access where you breach these Terms. Obligations incurred before termination survive it.</p>\n<h2>Section 17 — Governing law and disputes</h2>\n<p>These Terms are governed by the laws of Sweden. If you are a consumer, you also benefit from the mandatory provisions of the law of the country where you live. Disputes may be referred to the Swedish National Board for Consumer Disputes (ARN), www.arn.se, as described in our Returns, Refunds &amp; Consumer Rights policy.</p>\n<h2>Section 18 — Changes to these Terms</h2>\n<p>We may update these Terms by posting changes here. Changes apply to orders placed after they are posted; they do not retroactively reduce your rights on an order already placed.</p>\n<h2>Section 19 — Intellectual property</h2>\n<p>All content on this site — including the \"Cavaier\" name and logo, images, text and designs — is owned by Cavaier AB or used under licence. The \"Cavaier\" word mark (EUTM No. 019085852) and logo (EUTM No. 019040981) are registered European Union trade marks owned by Cavaier AB. You may not use them without our prior written permission.</p>\n<h2>Section 20 — Contact information</h2>\n<p>Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden<br>Org. nr: 559267-9541 · VAT: SE559267954101<br>Email: info@cavaier.com</p>\n<p><em>Last updated: December 6, 2026</em></p>",
+   "type": "TERMS_OF_SERVICE"
+  },
+  "gid://shopify/ShopPolicy/57405964617": {
+   "body": "<p>This policy explains how we process and ship orders placed in this store.</p>\n<h2>Order processing time</h2>\n<p>Please allow <strong>2–4 business days</strong> for us to process your order after payment is confirmed. During sale periods and peak seasons, processing may take up to <strong>5 business days</strong>. Once your order has shipped, we send a confirmation email with a tracking number.</p>\n<h2>Expected delivery times</h2>\n<p>We ship within Sweden. Delivery normally takes <strong>1–3 business days</strong> from the date of dispatch. This is an estimate, and delivery can take longer due to an incorrect address, peak seasons or other factors outside our control. If your order is more than 4 business days past its expected delivery date, please contact us.</p>\n<h2>Shipping rates</h2>\n<p>Standard shipping costs 69 kr and is free on orders from 399 kr. Express costs 169 kr. The cost is shown at checkout before you complete your purchase.</p>\n<h2>Taxes and fees</h2>\n<p>All prices include VAT (25%). There are no additional fees beyond the product price and the shipping cost shown at checkout.</p>\n<h2>Lost, delayed or damaged packages</h2>\n<p>Until you receive your order, the risk of loss or damage in transit is ours. If your order is lost, does not arrive, or arrives damaged, contact us at <strong>info@cavaier.com</strong> with your order number and we will put it right — by reshipment or refund as appropriate.</p>\n<h2>Refused or uncollected deliveries</h2>\n<p>If a parcel is refused or not collected and is returned to us, any refund is handled in accordance with our Returns, Refunds &amp; Consumer Rights policy.</p>\n<h2>Contact</h2>\n<p>Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden<br>Org. nr: 559267-9541 · VAT: SE559267954101<br>Email: info@cavaier.com</p>\n<p><em>Last updated: December 22, 2026</em></p>",
+   "type": "SHIPPING_POLICY"
+  },
+  "gid://shopify/ShopPolicy/57406030153": {
+   "body": "<p>Company name: Cavaier AB<br>Trade name: Cavaier</p>\n<p>Email: info@cavaier.com</p>\n<p>Physical address: Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden</p>\n<p>VAT number: SE559267954101<br>Org. nr: 559267-9541</p>",
+   "type": "CONTACT_INFORMATION"
+  },
+  "gid://shopify/ShopPolicy/57406095689": {
+   "body": "<p>Company name: Cavaier AB<br>Trade name: Cavaier</p>\n<p>Email: info@cavaier.com</p>\n<p>Physical address: Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden</p>\n<p>VAT number: SE559267954101<br>Org. nr: 559267-9541</p>",
+   "type": "LEGAL_NOTICE"
+  },
+  "gid://shopify/ShopPolicy/57406128457": {
+   "body": "<h2>Returns, Refunds &amp; Consumer Rights</h2>\n<p>This policy applies to orders placed in this online store. The rights described here are those of consumers — natural persons buying for purposes outside a trade or profession.</p>\n<p>These terms are governed by Swedish law, as Cavaier AB is based in Sweden. Where mandatory consumer law in your country of residence gives you stronger rights, those rights continue to apply.</p>\n<h3>1. Right of withdrawal (14 days)</h3>\n<p>As a consumer in the EU or EEA buying at a distance, you have the right to withdraw from your purchase within <strong>14 days</strong> without giving a reason. The period begins on the day you take physical possession of the goods (or the last item, if delivered in several shipments).</p>\n<p><strong>How to withdraw.</strong> Before the 14 days expire, email <strong>info@cavaier.com</strong> with your order number and postal code, or use the model withdrawal form. You meet the deadline as long as you send your notice before the period ends.</p>\n<p><strong>Returning the goods.</strong> After notifying us, send the goods back within <strong>14 days</strong>. You bear the direct cost of returning them.</p>\n<p><strong>Condition of the goods.</strong> You are liable for any reduction in value resulting from handling beyond what is necessary to establish the nature, characteristics and functioning of the goods.</p>\n<p><strong>Your refund.</strong> We refund all payments received, including the standard outbound delivery cost, no later than <strong>14 days</strong> from the day we are informed of your withdrawal. If you chose a delivery option more expensive than our standard service, we refund only up to the cost of the standard option. We may withhold the refund until we receive the goods back, or until you provide proof that you have sent them, whichever is earlier. Refunds are made to your original payment method, at no cost to you. Where you return only part of an order, the outbound delivery cost is not refunded.</p>\n<h3>2. Exceptions</h3>\n<p>The right of withdrawal does not apply to:</p>\n<ul><li><strong>Sealed goods unsuitable for return for health or hygiene reasons, where the seal has been broken after delivery</strong> — including pierced earrings supplied in a sealed hygiene package. If the seal is intact, the item may be returned.</li><li><strong>Goods made to your specifications or clearly personalised.</strong></li></ul>\n<h3>3. Cost of returns</h3>\n<p>For change-of-mind returns you arrange and pay for the return yourself with any carrier. We recommend a tracked, insured service and ask that you send us the tracking number. We do not charge any administration, handling or restocking fee.</p>\n<h3>4. Faulty or incorrect goods</h3>\n<p>If an item is faulty, damaged on arrival, incorrectly described, or not what you ordered, you have a legal guarantee of <strong>3 years</strong> from delivery under the Swedish Consumer Sales Act (or the longer period provided by the law of your country). Faults that appear within the first 2 years are presumed to have existed at delivery. You may choose repair or replacement free of charge; if that is not possible, you are entitled to a price reduction or a refund. Email <strong>info@cavaier.com</strong> with your order number and a description (photos help). For a confirmed fault you pay nothing — we cover return shipping and the remedy.</p>\n<h3>5. Refused or uncollected deliveries</h3>\n<p>If a parcel is refused or not collected and is returned to us, it is treated as a withdrawal. We refund the price paid and the standard outbound delivery cost, and may deduct only the actual return-transport cost incurred. We do not apply any penalty or flat fee.</p>\n<h3>6. How to start a return</h3>\n<p>Email <a href=\"mailto:info@cavaier.com\">info@cavaier.com</a> with your order number, postal code and your request. We will confirm the return address and next steps. Please do not ship a return until we have confirmed the address.</p>\n<h3>7. Dispute resolution</h3>\n<p>If we cannot resolve a dispute directly, you can refer it to the Swedish National Board for Consumer Disputes (Allmänna reklamationsnämnden, ARN), Box 174, 101 23 Stockholm, www.arn.se. Consumers in other EU countries can also get free help from the European Consumer Centre network (www.eccnet.eu).</p>\n<h3>Company details</h3>\n<p>Cavaier AB, Birger Dahlerus Väg 12, 176 69 Järfälla, Sweden<br>Org. nr: 559267-9541 · VAT: SE559267954101<br>Email: info@cavaier.com</p>\n<p><em>Last updated: December 6, 2026</em></p>",
+   "type": "REFUND_POLICY"
+  }
+ }
+}

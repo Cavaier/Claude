@@ -1,0 +1,29 @@
+{
+ "missing_in_sv": {
+  "cart.general.subtotal_note": " ",
+  "shopify.checkout.alternative_payment_method_banner.or": "★★★★★ Rated 4.7/5 10,000 Satisfied Customers",
+  "shopify.checkout.order_summary.alternative_payment_currency_total": "ㅤ",
+  "shopify.checkout.payment.alternative_payment_currency_total_notice": "ㅤ"
+ },
+ "only_in_sv": [
+  "customer_accounts.order_details.contact_information",
+  "customer_accounts.order_details.marketing_description",
+  "customer_accounts.order_details.payment.card_payment_details",
+  "customer_accounts.order_details.payment.gift_card_payment_details",
+  "customer_accounts.order_details.payment.manual_payment_methods.bank_deposit",
+  "customer_accounts.order_details.payment.manual_payment_methods.cash_on_delivery",
+  "customer_accounts.order_details.payment.manual_payment_methods.manual",
+  "customer_accounts.order_details.payment.manual_payment_methods.money_order",
+  "customer_accounts.order_details.payment.shop_pay_installments.paid_in_installments",
+  "customer_accounts.order_details.payment.store_credit_payment_details",
+  "customer_accounts.orders.list_title_with_pending_orders",
+  "customer_accounts.orders.order_list.empty_state_subtitle",
+  "customer_accounts.orders.order_list.filter.clear_all",
+  "customer_accounts.orders.order_status.delivery_promise.details_modal.shop_cash_claim.expired_label",
+  "customer_accounts.orders.order_status.delivery_promise_v2.details_modal.expired_delivery_guarantee_description",
+  "customer_accounts.payment_methods.store_credit.accesibility_label",
+  "shopify.checkout.local_pickup.selected_pickup_option_no_longer_available.ship_to_address_link",
+  "shopify.checkout.payment_errors.decision_rule_block",
+  "shopify.checkout.shipping.split_shipping_merchandise_quantity_label_inline_primary"
+ ]
+}

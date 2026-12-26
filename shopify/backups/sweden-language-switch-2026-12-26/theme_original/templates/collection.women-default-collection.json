@@ -1,0 +1,534 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+ "sections": {
+  "bfcm": {
+   "type": "bfcm-collection",
+   "blocks": {
+    "tab_all": {
+     "type": "tab",
+     "settings": {
+      "label": "All",
+      "kind": "all",
+      "products": []
+     }
+    },
+    "tab_sets": {
+     "type": "tab",
+     "settings": {
+      "label": "Sets",
+      "kind": "sets",
+      "products": []
+     }
+    },
+    "tab_bracelets": {
+     "type": "tab",
+     "settings": {
+      "label": "Bracelets",
+      "kind": "products",
+      "products": [
+       "rope-bracelet-for-her",
+       "cube-bracelet-for-her",
+       "role-bracelet-for-her",
+       "cuban-bracelet-for-her",
+       "crystal-bracelet-for-her",
+       "braid-bracelet-for-her",
+       "minimal-cuff-for-her"
+      ],
+      "lift": true
+     }
+    },
+    "tab_pendants": {
+     "type": "tab",
+     "settings": {
+      "label": "Pendants",
+      "kind": "products",
+      "products": [
+       "rope-pendant-necklace-for-her",
+       "cube-pendant-necklace-for-her",
+       "role-pendant-necklace-for-her",
+       "cuban-pendant-necklace-for-her"
+      ]
+     }
+    },
+    "tab_necklaces": {
+     "type": "tab",
+     "settings": {
+      "label": "Necklaces",
+      "kind": "products",
+      "products": [
+       "rope-necklace-for-her",
+       "cube-necklace-for-her",
+       "role-necklace-for-her",
+       "cuban-necklace-for-her",
+       "crystal-necklace-for-her"
+      ]
+     }
+    },
+    "tab_cuff": {
+     "type": "tab",
+     "settings": {
+      "label": "Cuffs",
+      "kind": "products",
+      "products": [
+       "minimal-cuff-for-her"
+      ],
+      "group": false
+     }
+    }
+   },
+   "block_order": [
+    "tab_all",
+    "tab_sets",
+    "tab_bracelets",
+    "tab_pendants",
+    "tab_necklaces",
+    "tab_cuff"
+   ],
+   "settings": {
+    "title": "",
+    "offer": "",
+    "default_finish": "black",
+    "finish_label": "Färg",
+    "finish_black": "Black",
+    "finish_silver": "Silver",
+    "finish_gold": "Gold",
+    "show_bar": true,
+    "filter_label": "Filtrera",
+    "sets_collection": "sets-for-her",
+    "sets_heading": "Our sets",
+    "case_product": "",
+    "case_label": "",
+    "tag_label": "Sale",
+    "drop_eyebrow": "",
+    "drop_heading": "",
+    "drop_text": "Shower, swim, sweat. Stainless steel that <strong>doesn’t tarnish or fade</strong>, made to be worn every&nbsp;day.",
+    "drop_button": "Shop bracelets",
+    "drop_link": "",
+    "case_eyebrow": "",
+    "case_number": "",
+    "case_heading_1": "",
+    "case_heading_2": "",
+    "case_text": "",
+    "case_card_title": "",
+    "case_card_text": "",
+    "trust": "★★★★★ 3,000+ reviews",
+    "drop_video": "shopify://files/videos/0923.mp4"
+   }
+  },
+  "section_hero_6dxw63": {
+   "type": "section-hero",
+   "blocks": {
+    "heading_7QCLaP": {
+     "type": "heading",
+     "settings": {
+      "title": "Minimal Jewelry",
+      "heading_font_size": "heading-medium",
+      "font_size_desktop": 0,
+      "font_size_mobile": 0,
+      "custom_spacing": false,
+      "space_below_desktop": 16,
+      "space_below_mobile": 12,
+      "heading_tag": "automatic"
+     }
+    },
+    "text_7yGwAB": {
+     "type": "text",
+     "settings": {
+      "text": "<p>VERSATILE AND ADJUSTABLE</p>",
+      "text_font_size": "body-x-small",
+      "font_size_desktop": 0,
+      "font_size_mobile": 0,
+      "custom_spacing": false,
+      "space_below_desktop": 16,
+      "space_below_mobile": 12
+     }
+    }
+   },
+   "block_order": [
+    "heading_7QCLaP",
+    "text_7yGwAB"
+   ],
+   "disabled": true,
+   "settings": {
+    "image_1": "",
+    "link": "",
+    "width": "wrapper--full-padded",
+    "height": "four-fifty-height-hero",
+    "custom_height_unit_desktop": "px",
+    "focus_x_desktop": 50,
+    "focus_y_desktop": 50,
+    "flex_align_desktop": "align--middle-center-desktop",
+    "content_width": 40,
+    "mobile_height": "image-height--mobile",
+    "custom_height_unit_mobile": "px",
+    "focus_x_mobile": 50,
+    "focus_y_mobile": 50,
+    "flex_align_mobile": "align--middle-center-mobile",
+    "custom_content_padding": false,
+    "content_pad_x_desktop": 40,
+    "content_pad_y_desktop": 40,
+    "content_pad_x_mobile": 20,
+    "content_pad_y_mobile": 16,
+    "color_scheme": "",
+    "show_text_background": false,
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "padding_top": 14,
+    "padding_bottom": 0,
+    "show_placeholder": true
+   }
+  },
+  "section_text_promo_qJPeRc": {
+   "type": "section-text-promo",
+   "blocks": {
+    "heading_hX7MR9": {
+     "type": "heading",
+     "settings": {
+      "title": "BUY 2",
+      "heading_font_size": "heading-small",
+      "heading_tag": "automatic"
+     }
+    },
+    "text_U9hYHP": {
+     "type": "text",
+     "settings": {
+      "cv_free_shipping": "rewrite",
+      "text": "<p>FREE SHIPPING</p>",
+      "text_font_size": "body-small"
+     }
+    }
+   },
+   "block_order": [
+    "heading_hX7MR9",
+    "text_U9hYHP"
+   ],
+   "disabled": true,
+   "settings": {
+    "border": true,
+    "width": "wrapper",
+    "color_scheme": "scheme-6",
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "inner_padding": 0,
+    "padding_top": 0,
+    "padding_bottom": 5
+   }
+  },
+  "section_text_promo_fEyqEt": {
+   "type": "section-text-promo",
+   "blocks": {
+    "heading_zXybgx": {
+     "type": "heading",
+     "settings": {
+      "title": "BUY 3",
+      "heading_font_size": "heading-small",
+      "heading_tag": "automatic"
+     }
+    },
+    "text_GanCgV": {
+     "type": "text",
+     "settings": {
+      "cv_free_shipping": "rewrite",
+      "text": "<p>30% OFF SITEWIDE + FREE SHIPPING</p>",
+      "text_font_size": "body-small"
+     }
+    }
+   },
+   "block_order": [
+    "heading_zXybgx",
+    "text_GanCgV"
+   ],
+   "disabled": true,
+   "settings": {
+    "border": true,
+    "width": "wrapper",
+    "color_scheme": "scheme-6",
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "inner_padding": 0,
+    "padding_top": 0,
+    "padding_bottom": 0
+   }
+  },
+  "hero": {
+   "type": "collection-image-with-title",
+   "disabled": true,
+   "settings": {
+    "show_title": true,
+    "show_description": false,
+    "flex_align": "align--middle-center",
+    "color_scheme": "",
+    "show_text_background": false,
+    "show_image": true,
+    "banner_layout": "overlay",
+    "height": "screen-height-one-third",
+    "mobile_height": "screen-height-one-half--mobile",
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "padding_top": 0,
+    "padding_bottom": 0
+   }
+  },
+  "subcollections": {
+   "type": "subcollections",
+   "disabled": true,
+   "settings": {
+    "subcollection_layout": "grid",
+    "subcollection_description": false,
+    "select_image": "collection",
+    "color_scheme": "",
+    "color": "#ffffff",
+    "bg_color": "",
+    "padding_top": 20,
+    "padding_bottom": 20
+   }
+  },
+  "main": {
+   "type": "collection",
+   "blocks": {
+    "featured_image_Pdgkge": {
+     "type": "featured_image",
+     "settings": {
+      "featured_image": "shopify://shop_images/Frame_5_11.jpg",
+      "position": 4,
+      "featured_heading": "30% OFF SITEWIDE",
+      "heading_font_size": "heading-medium",
+      "featured_text": "<p>THE ONE YOU NEVER TAKE OFF</p>",
+      "desktop_heading_size": 18,
+      "desktop_text_size": 9,
+      "heading_gap_desktop": 0,
+      "button_gap_desktop": 20,
+      "text_position_desktop": "top-center",
+      "text_align_desktop": "auto",
+      "text_offset_x_desktop": 0,
+      "text_offset_y_desktop": 5,
+      "text_max_width_desktop": 100,
+      "padding_desktop": 32,
+      "mobile_heading_size": 13,
+      "mobile_text_size": 6,
+      "heading_gap_mobile": 0,
+      "button_gap_mobile": 16,
+      "text_position_mobile": "top-center",
+      "text_align_mobile": "auto",
+      "text_offset_x_mobile": 0,
+      "text_offset_y_mobile": 8,
+      "text_max_width_mobile": 100,
+      "padding_mobile": 20,
+      "featured_button_text": "SHOP THE SALE",
+      "featured_button_link": "shopify://products/3x-minimal-stack-set-for-her",
+      "button_type": "btn--black",
+      "button_size": "btn--small",
+      "button_style": "btn--outline",
+      "show_arrow": false,
+      "button_placement": "independent",
+      "button_font_size_desktop": 0,
+      "button_padding_y_desktop": 0,
+      "button_padding_x_desktop": 0,
+      "button_font_size_mobile": 7,
+      "button_padding_y_mobile": 0,
+      "button_padding_x_mobile": 0,
+      "button_position_desktop": "bottom-center",
+      "button_offset_x_desktop": 0,
+      "button_offset_y_desktop": 0,
+      "button_position_mobile": "bottom-center",
+      "button_offset_x_mobile": 0,
+      "button_offset_y_mobile": 0,
+      "frame_enable": false,
+      "frame_show_desktop": true,
+      "frame_show_mobile": true,
+      "frame_color": "#ffffff",
+      "frame_opacity": 100,
+      "frame_style": "solid",
+      "frame_radius": 0,
+      "frame_layer": "below_text",
+      "frame_thickness_desktop": 1,
+      "frame_offset_desktop": 3,
+      "frame_thickness_mobile": 1,
+      "frame_offset_mobile": 12,
+      "featured_color_text": "#343434",
+      "featured_color_overlay": "#c3c3c3",
+      "featured_overlay_opacity": 10,
+      "hide_on_mobile": false,
+      "mobile_full_width": false,
+      "mobile_aspect_ratio": "auto",
+      "mobile_image_position": "center",
+      "heading_tag": "automatic"
+     }
+    },
+    "featured_image_f8Pypw": {
+     "type": "featured_image",
+     "settings": {
+      "featured_image": "",
+      "position": 9,
+      "featured_heading": "MINIMAL JEWELRY",
+      "heading_font_size": "heading-small",
+      "featured_text": "",
+      "desktop_heading_size": 12,
+      "desktop_text_size": 0,
+      "heading_gap_desktop": 12,
+      "button_gap_desktop": 20,
+      "text_position_desktop": "middle-center",
+      "text_align_desktop": "auto",
+      "text_offset_x_desktop": 0,
+      "text_offset_y_desktop": 0,
+      "text_max_width_desktop": 100,
+      "padding_desktop": 32,
+      "mobile_heading_size": 10,
+      "mobile_text_size": 13,
+      "heading_gap_mobile": 8,
+      "button_gap_mobile": 16,
+      "text_position_mobile": "middle-center",
+      "text_align_mobile": "auto",
+      "text_offset_x_mobile": 0,
+      "text_offset_y_mobile": 0,
+      "text_max_width_mobile": 100,
+      "padding_mobile": 20,
+      "featured_button_text": "",
+      "featured_button_link": "shopify://products/3x-minimal-stack-set-for-her",
+      "button_type": "btn--white",
+      "button_size": "btn--small",
+      "button_style": "btn--outline",
+      "show_arrow": false,
+      "button_placement": "with_text",
+      "button_font_size_desktop": 0,
+      "button_padding_y_desktop": 0,
+      "button_padding_x_desktop": 0,
+      "button_font_size_mobile": 0,
+      "button_padding_y_mobile": 0,
+      "button_padding_x_mobile": 0,
+      "button_position_desktop": "bottom-center",
+      "button_offset_x_desktop": 0,
+      "button_offset_y_desktop": 0,
+      "button_position_mobile": "bottom-center",
+      "button_offset_x_mobile": 0,
+      "button_offset_y_mobile": 0,
+      "frame_enable": true,
+      "frame_show_desktop": true,
+      "frame_show_mobile": true,
+      "frame_color": "#ffffff",
+      "frame_opacity": 100,
+      "frame_style": "solid",
+      "frame_radius": 0,
+      "frame_layer": "below_text",
+      "frame_thickness_desktop": 0.7,
+      "frame_offset_desktop": 3,
+      "frame_thickness_mobile": 0.7,
+      "frame_offset_mobile": 3,
+      "featured_color_text": "#fcfcfc",
+      "featured_color_overlay": "#c3c3c3",
+      "featured_overlay_opacity": 10,
+      "hide_on_mobile": false,
+      "mobile_full_width": false,
+      "mobile_aspect_ratio": "auto",
+      "mobile_image_position": "center",
+      "heading_tag": "automatic"
+     }
+    }
+   },
+   "block_order": [
+    "featured_image_Pdgkge",
+    "featured_image_f8Pypw"
+   ],
+   "disabled": true,
+   "custom_css": [
+    "@media only screen and (min-width: 1100px) {.collection__products .grid-outer {padding-left: 10% !important; padding-right: 10% !important; }}"
+   ],
+   "settings": {
+    "enable_sort": false,
+    "enable_filters": false,
+    "filter_layout": "inline-closed",
+    "default_open": true,
+    "collection_linklist": "",
+    "grid": 4,
+    "grid_mobile": "2",
+    "products_per_page": 24,
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0
+   }
+  },
+  "section_hero_kmbyNP": {
+   "type": "section-hero",
+   "blocks": {
+    "heading_69TGkE": {
+     "type": "heading",
+     "settings": {
+      "title": "BLACK FRIDAY",
+      "heading_font_size": "heading-medium",
+      "font_size_desktop": 0,
+      "font_size_mobile": 12,
+      "custom_spacing": true,
+      "space_below_desktop": -4,
+      "space_below_mobile": -4,
+      "heading_tag": "automatic"
+     }
+    },
+    "text_BQyxrn": {
+     "type": "text",
+     "settings": {
+      "text": "<p>30% OFF SITEWIDE</p>",
+      "text_font_size": "body-small",
+      "font_size_desktop": 0,
+      "font_size_mobile": 7,
+      "custom_spacing": false,
+      "space_below_desktop": 0,
+      "space_below_mobile": 0
+     }
+    }
+   },
+   "block_order": [
+    "heading_69TGkE",
+    "text_BQyxrn"
+   ],
+   "disabled": true,
+   "settings": {
+    "image_1": "",
+    "link": "",
+    "width": "wrapper--full-padded",
+    "height": "screen-height-one-third",
+    "custom_height_desktop": 0,
+    "custom_height_unit_desktop": "px",
+    "focus_x_desktop": 50,
+    "focus_y_desktop": 50,
+    "flex_align_desktop": "align--middle-left-desktop",
+    "content_width": 40,
+    "mobile_height": "image-height--mobile",
+    "custom_height_mobile": 100,
+    "custom_height_unit_mobile": "px",
+    "focus_x_mobile": 50,
+    "focus_y_mobile": 18,
+    "flex_align_mobile": "align--bottom-left-mobile",
+    "custom_content_padding": true,
+    "content_pad_x_desktop": 40,
+    "content_pad_y_desktop": 40,
+    "content_pad_x_mobile": 10,
+    "content_pad_y_mobile": 75,
+    "color_scheme": "scheme-2",
+    "show_text_background": false,
+    "overlay_opacity": 0,
+    "show_overlay_text": false,
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "show_placeholder": true
+   }
+  }
+ },
+ "order": [
+  "bfcm",
+  "section_hero_6dxw63",
+  "section_hero_kmbyNP",
+  "section_text_promo_qJPeRc",
+  "section_text_promo_fEyqEt",
+  "hero",
+  "subcollections",
+  "main"
+ ]
+}
