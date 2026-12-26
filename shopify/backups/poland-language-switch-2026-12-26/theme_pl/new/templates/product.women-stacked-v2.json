@@ -1,0 +1,361 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_divider_G6Pdkc": {
+      "type": "section-divider",
+      "custom_css": [
+        "@media screen and (max-width: 768px) {.section-padding {padding: 0 !important; }}"
+      ],
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 50
+      }
+    },
+    "17741011901db5edff": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "main": {
+      "type": "product",
+      "blocks": {
+        "code_DJNKDn": {
+          "type": "code",
+          "name": "TAG Product Image",
+          "settings": {
+            "code": "{% render 'cv-pdp-gallery-tags' %}",
+            "padding_bottom": 16
+          }
+        },
+        "code_efRdmJ": {
+          "type": "code",
+          "settings": {
+            "code": "{% render 'cv-pdp-title-price', product: product %}",
+            "padding_bottom": 0
+          }
+        },
+        "code_KN8eFF": {
+          "type": "code",
+          "settings": {
+            "code": "{% render 'cv-pdp-reviews-stock', product: product %}",
+            "padding_bottom": 16
+          }
+        },
+        "variants": {
+          "type": "variants",
+          "settings": {
+            "info_page": "size-guide",
+            "size_chart_style": "text",
+            "subscriptions_enable_selectors": false,
+            "padding_bottom": 8
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "show_quantity": false,
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_payment_button": false,
+            "button_type_dynamic": "btn--secondary",
+            "button_style_dynamic": "btn--solid",
+            "show_gift_card_recipient": false,
+            "padding_bottom": 10
+          }
+        },
+        "code_YfXpDi": {
+          "type": "code",
+          "settings": {
+            "code": "{% render 'cv-pdp-info-bar' %}",
+            "padding_bottom": 40
+          }
+        },
+        "code_y4KGPJ": {
+          "type": "code",
+          "settings": {
+            "code": "{% render 'cv-pdp-features' %}",
+            "padding_bottom": 30
+          }
+        },
+        "divider_1": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 16
+          }
+        },
+        "complementary-products": {
+          "type": "complementary-products",
+          "settings": {
+            "complementary_limit": 3,
+            "layout": "slider",
+            "autoplay": true,
+            "autoplay_speed": 5,
+            "bg_color": "#f6f6f6",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "code_DJNKDn",
+        "code_efRdmJ",
+        "code_KN8eFF",
+        "variants",
+        "buttons",
+        "code_YfXpDi",
+        "code_y4KGPJ",
+        "divider_1",
+        "complementary-products"
+      ],
+      "custom_css": [],
+      "settings": {
+        "product_sticky_enable": true,
+        "variant_image_scroll": true,
+        "show_cart_bar": false,
+        "enable_zoom": false,
+        "enable_video_looping": false,
+        "image_layout": "thumbnails",
+        "image_size": "normal",
+        "mobile_image_style": "slider",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 57
+      }
+    },
+    "section_divider_CXtXWw": {
+      "type": "section-divider",
+      "name": "Divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 25
+      }
+    },
+    "ss_testimonial_8_Yr3gEa": {
+      "type": "ss-testimonial-8",
+      "blocks": {
+        "slide_nwhFGi": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Uwielbiam! 😍",
+            "text": "Obsługa klienta była świetna i szybko odpowiedziała na wszystkie moje pytania. Ten zakup to strzał w dziesiątkę!",
+            "author_date": "Adam A"
+          }
+        },
+        "slide_QLztfi": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Elegancka i minimalistyczna biżuteria!",
+            "text": "Był drobny problem z zamówieniem, ale obsługa klienta rozwiązała go szybko i bez kłopotu. Bardzo dziękuję za pomoc!",
+            "author_date": "Peter M"
+          }
+        },
+        "slide_NFcDHV": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "⭐ Przepiękna biżuteria",
+            "text": "Zrobiła na mnie wrażenie jakość, a jeszcze bardziej pomoc obsługi klienta. Odpowiedzieli na wszystkie moje pytania – zakup w stu procentach udany.",
+            "author_date": "Carl K"
+          }
+        },
+        "slide_KpnGX9": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Piękna!",
+            "text": "Za taką jakość można by zapłacić dużo więcej, więc cena bardzo mnie cieszy. Produkt przerósł moje oczekiwania.",
+            "author_date": "Patric S"
+          }
+        },
+        "slide_4Kx8bg": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Piękna biżuteria dobrej jakości!",
+            "text": "Na początku trudno było zrezygnować z ulubionej marki, ale to była świetna decyzja! Produkt przerósł moje oczekiwania: przystępny cenowo, piękny i świetnej jakości.",
+            "author_date": "Stefan E"
+          }
+        },
+        "slide_HQEjYB": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Mam już wszystkie ich bransoletki 😍",
+            "text": "Dobrze wykonana i bardzo dobrej jakości. Do tego przystępna cenowo – świetny stosunek jakości do ceny.",
+            "author_date": "Lucas S"
+          }
+        },
+        "slide_aJnry6": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Prezent, który zachwycił!",
+            "text": "Zaskoczyła mnie jakość, zwłaszcza w tej cenie. Polecam bez wahania.",
+            "author_date": "Eric C"
+          }
+        }
+      },
+      "block_order": [
+        "slide_nwhFGi",
+        "slide_QLztfi",
+        "slide_NFcDHV",
+        "slide_KpnGX9",
+        "slide_4Kx8bg",
+        "slide_HQEjYB",
+        "slide_aJnry6"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_custom": true,
+        "heading_font": "figtree_n4",
+        "heading_size": 40,
+        "heading_size_mobile": 24,
+        "heading_height": 130,
+        "heading_align": "center",
+        "rating_text": "Doskonały",
+        "rating_text_custom": false,
+        "rating_text_font": "josefin_sans_n4",
+        "rating_text_size": 24,
+        "rating_text_size_mobile": 12,
+        "rating_text_height": 130,
+        "rating_text_mt": 16,
+        "rating": 4.7,
+        "rating_hide": false,
+        "rating_text_hide": false,
+        "rating_align": "center",
+        "stars_count": 5,
+        "stars_size": 28,
+        "stars_size_mobile": 14,
+        "stars_align": "center",
+        "text": "",
+        "text_custom": true,
+        "text_font": "figtree_n4",
+        "text_size": 20,
+        "text_size_mobile": 16,
+        "text_height": 130,
+        "text_align": "center",
+        "text_mt": 16,
+        "slider_width": 66,
+        "slider_view": 3,
+        "slider_view_mobile": 1.2,
+        "slider_gap": 20,
+        "slider_gap_mobile": 20,
+        "slider_mt": 36,
+        "card_padding_vertical": 32,
+        "card_padding_vertical_mobile": 24,
+        "card_padding_horizontal": 40,
+        "card_padding_horizontal_mobile": 24,
+        "card_radius": 16,
+        "card_border_thickness": 0,
+        "card_shadow": true,
+        "card_heading_custom": true,
+        "card_heading_font": "figtree_n4",
+        "card_heading_size": 24,
+        "card_heading_size_mobile": 20,
+        "card_heading_height": 130,
+        "card_heading_align": "center",
+        "card_heading_mt": 16,
+        "card_text_custom": true,
+        "card_text_font": "figtree_n4",
+        "card_text_size": 14,
+        "card_text_size_mobile": 14,
+        "card_text_height": 150,
+        "card_text_align": "center",
+        "card_text_mt": 16,
+        "card_text_more": "Pokaż więcej",
+        "card_text_less": "Pokaż mniej",
+        "card_count_words": 20,
+        "card_author_date_text_custom": true,
+        "card_author_date_text_font": "figtree_n4",
+        "card_author_date_text_size": 16,
+        "card_author_date_text_size_mobile": 16,
+        "card_author_date_text_height": 130,
+        "card_author_date_text_align": "center",
+        "card_author_date_text_mt": 16,
+        "arrow_size": 50,
+        "arrow_size_mobile": 50,
+        "arrow_icon_size": 28,
+        "arrow_icon_size_mobile": 28,
+        "arrow_border_thickness": 0,
+        "arrow_show_desktop": true,
+        "arrow_show_mobile": false,
+        "dots_size": 12,
+        "dots_size_mobile": 12,
+        "dots_show_desktop": false,
+        "dots_show_mobile": false,
+        "button": "",
+        "button_url": "",
+        "button_custom": true,
+        "button_font": "figtree_n4",
+        "button_size": 16,
+        "button_size_mobile": 14,
+        "button_height": 100,
+        "button_align": "center",
+        "button_mt": 16,
+        "button_padding_vertical": 20,
+        "button_padding_horizontal": 16,
+        "button_radius": 8,
+        "button_border_thickness": 0,
+        "button_color": "#ffffff",
+        "button_hover_color": "#ffffff",
+        "button_bg_color": "#000000",
+        "button_bg_hover_color": "#000000",
+        "button_border_color": "#000000",
+        "button_border_hover_color": "#000000",
+        "card_bg_color": "#ffffff",
+        "card_border_color": "#000000",
+        "card_shadow_color": "#fcfcfc",
+        "card_heading_color": "#000000",
+        "card_text_color": "#000000",
+        "card_author_date_text_color": "#000000",
+        "arrow_color": "#000000",
+        "arrow_hover_color": "#000000",
+        "arrow_bg_color": "#ffffff",
+        "arrow_bg_hover_color": "#ffffff",
+        "arrow_border_color": "#ffffff",
+        "arrow_border_hover_color": "#ffffff",
+        "dots_color": "#000000",
+        "heading_color": "#000000",
+        "rating_text_color": "#000000",
+        "stars_bg_color": "#00b67a",
+        "stars_color": "#ffffff",
+        "text_color": "#000000",
+        "background_color": "#ffffff",
+        "background_gradient": "linear-gradient(180deg, rgba(241, 241, 241, 1), rgba(244, 244, 244, 1) 100%)",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0,
+        "lazy": true
+      }
+    }
+  },
+  "order": [
+    "section_divider_G6Pdkc",
+    "17741011901db5edff",
+    "main",
+    "section_divider_CXtXWw",
+    "ss_testimonial_8_Yr3gEa"
+  ]
+}

@@ -1,0 +1,459 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_divider_G6Pdkc": {
+      "type": "section-divider",
+      "custom_css": [
+        "@media screen and (max-width: 768px) {.section-padding {padding: 0 !important; }}"
+      ],
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 50
+      }
+    },
+    "main": {
+      "type": "product",
+      "blocks": {
+        "code_efRdmJ": {
+          "type": "code",
+          "settings": {
+            "code": "{% render 'cv-pdp-title-price', product: product %}",
+            "padding_bottom": 0
+          }
+        },
+        "variants": {
+          "type": "variants",
+          "settings": {
+            "info_page": "",
+            "size_chart_style": "text",
+            "subscriptions_enable_selectors": false,
+            "padding_bottom": 0
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "show_quantity": false,
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_payment_button": false,
+            "button_type_dynamic": "btn--secondary",
+            "button_style_dynamic": "btn--solid",
+            "show_gift_card_recipient": false,
+            "padding_bottom": 32
+          }
+        },
+        "code_PGhDUC": {
+          "type": "code",
+          "settings": {
+            "code": "<div id='ss-buy-more'></div>",
+            "padding_bottom": 16
+          }
+        },
+        "tabs": {
+          "type": "tab_richtext",
+          "settings": {
+            "show_description": true,
+            "show_read_more": false,
+            "title_1": "",
+            "raw_content_1": "<p>To pole obsługuje <strong>tekst sformatowany</strong>, dzięki czemu możesz dodać style i linki do innych stron. Użyj go, aby przekazać klientom dodatkowe informacje.</p>",
+            "title_2": "Tabela rozmiarów",
+            "raw_content_2": "<p><strong>Small:</strong></p><p>15,5 cm (z regulacją do 17,5 cm)</p><p><strong>Medium:</strong> <strong>Pasuje większości</strong></p><p>(Pasuje ponad 95% naszych klientów)</p><p>18,5 cm (z regulacją do 20,5 cm)</p><p><strong>Large:</strong></p><p>20,5 cm (z regulacją do 22,5 cm)</p><p>___________________________<br/><strong><br/>Jak wybrać odpowiedni rozmiar?</strong></p><p>Aby wybrać rozmiar, wykonaj te kroki:<br/></p><ol><li>Owiń nitkę wokół nadgarstka.<br/></li><li>Zmierz długość nitki.<br/></li><li>Wybierz rozmiar bransoletki odpowiadający Twojemu pomiarowi.</li></ol>",
+            "title_3": "Dożywotnia gwarancja",
+            "raw_content_3": "<p>Tak bardzo ufamy jakości naszej biżuterii, że dajemy wyjątkową gwarancję: jeśli biżuteria się zepsuje, bez problemu wymienimy ją na nową. Dożywotnia gwarancja to część naszego zobowiązania wobec Ciebie: nie tylko biżuteria najwyższej jakości, ale też obsługa i wsparcie przez całe jej życie. To długoterminowe zaufanie jest podstawą naszej filozofii – tak chcemy budować z Tobą trwałą relację.</p>",
+            "title_4": "",
+            "raw_content_4": "",
+            "title_5": "",
+            "raw_content_5": "",
+            "padding_bottom": 0
+          }
+        },
+        "divider_1": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 16
+          }
+        },
+        "complementary-products": {
+          "type": "complementary-products",
+          "settings": {
+            "complementary_limit": 1,
+            "layout": "stacked",
+            "autoplay": false,
+            "autoplay_speed": 8,
+            "bg_color": "#f6f6f6",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "code_efRdmJ",
+        "variants",
+        "buttons",
+        "code_PGhDUC",
+        "tabs",
+        "divider_1",
+        "complementary-products"
+      ],
+      "custom_css": [],
+      "settings": {
+        "product_sticky_enable": true,
+        "variant_image_scroll": true,
+        "show_cart_bar": false,
+        "enable_zoom": false,
+        "enable_video_looping": false,
+        "image_layout": "thumbnails",
+        "image_size": "normal",
+        "mobile_image_style": "slider",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 30
+      }
+    },
+    "ss_product_addons_dHG6j6": {
+      "type": "ss-product-addons",
+      "settings": {
+        "products": [
+          "lifetime-warranty"
+        ],
+        "products_space": 14,
+        "product_border_thickness": 1,
+        "product_radius": 5,
+        "product_padding_horizontal": 14,
+        "product_padding_vertical": 12,
+        "product_heading_prefix": "Dodaj",
+        "product_heading_custom": false,
+        "product_heading_font": "assistant_n4",
+        "product_heading_size": 15,
+        "product_heading_size_mobile": 15,
+        "product_heading_height": 100,
+        "product_image_size": 40,
+        "product_image_radius": 5,
+        "link_product_image": false,
+        "product_price_custom": false,
+        "product_price_font": "assistant_n4",
+        "product_price_size": 15,
+        "product_price_size_mobile": 15,
+        "product_price_height": 100,
+        "product_price_mt": 5,
+        "product_input_radius": 3,
+        "product_input_border_thickness": 1,
+        "product_background_color": "#f3f3f6",
+        "product_border_color": "#d9d9d9",
+        "product_heading_color": "#525252",
+        "product_price_color": "#525252",
+        "product_input_background_color": "#ffffff",
+        "product_input_background_active_color": "#121212",
+        "product_input_border_color": "#d9d9d9",
+        "product_input_border_active_color": "#121212",
+        "product_input_icon_color": "#ffffff",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 12,
+        "margin_bottom": 12,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "border_thickness": 0,
+        "lazy": false,
+        "form_class": ""
+      }
+    },
+    "section_custom_code_eQdgQr": {
+      "type": "section-custom-code",
+      "settings": {
+        "code": "<section class=\"section-container\">\n  <h2 class=\"section-title\">{{ 'section_title.faq' | t }}</h2>\n</section>",
+        "width": "wrapper--full",
+        "color_scheme": "scheme-4",
+        "padding_top": 43,
+        "padding_bottom": 0
+      }
+    },
+    "faq": {
+      "type": "section-accordion",
+      "blocks": {
+        "faq-4": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "heading_font_size": "heading-small",
+            "text": "<p>Dożywotnia gwarancja oznacza, że bezpłatnie naprawimy lub wymienimy biżuterię z wadą produkcyjną lub materiałową przy normalnym użytkowaniu. To nasze zobowiązanie do jakości i Twojego spokoju.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-4"
+      ],
+      "settings": {
+        "default_open": false,
+        "title": "DOŻYWOTNIA GWARANCJA: CO TO ZNACZY?",
+        "heading_font_size": "heading-small",
+        "show_icon": false,
+        "icon_name": "icon-award",
+        "icon_size": 20,
+        "width": "wrapper",
+        "color_scheme": "scheme-4",
+        "icon_color": "",
+        "padding_top": 30,
+        "padding_bottom": 0
+      }
+    },
+    "section_accordion_erTCcr": {
+      "type": "section-accordion",
+      "blocks": {
+        "text_mRgTJQ": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "heading_font_size": "heading-small",
+            "text": "<p>Tak, nasz złoty kolor to prawdziwa powłoka ze złota 18K (PVD) – wysokiej jakości i o trwałym blasku. Nasza srebrna biżuteria jest wykonana ze stali nierdzewnej, znanej z wytrzymałości i odporności na korozję. Nasza czarna biżuteria to również stal nierdzewna – trwała i stylowa alternatywa.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_mRgTJQ"
+      ],
+      "settings": {
+        "default_open": false,
+        "title": "CZY TO PRAWDZIWE ZŁOTO 18K?",
+        "heading_font_size": "heading-small",
+        "show_icon": false,
+        "icon_name": "icon-award",
+        "icon_size": 20,
+        "width": "wrapper",
+        "color_scheme": "scheme-4",
+        "icon_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "ss_testimonial_8_Yr3gEa": {
+      "type": "ss-testimonial-8",
+      "blocks": {
+        "slide_nwhFGi": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Uwielbiam! 😍",
+            "text": "Obsługa klienta była świetna i szybko odpowiedziała na wszystkie moje pytania. Ten zakup to strzał w dziesiątkę!",
+            "author_date": "Cathrine A"
+          }
+        },
+        "slide_QLztfi": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Elegancka i minimalistyczna biżuteria!",
+            "text": "Był drobny problem z zamówieniem, ale obsługa klienta rozwiązała go szybko i bez kłopotu. Bardzo dziękuję za pomoc!",
+            "author_date": "Julia M"
+          }
+        },
+        "slide_NFcDHV": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "⭐ Przepiękna biżuteria",
+            "text": "Zrobiła na mnie wrażenie jakość, a jeszcze bardziej pomoc obsługi klienta. Odpowiedzieli na wszystkie moje pytania – zakup w stu procentach udany.",
+            "author_date": "Jackie K"
+          }
+        },
+        "slide_KpnGX9": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Piękna!",
+            "text": "Za taką jakość można by zapłacić dużo więcej, więc cena bardzo mnie cieszy. Produkt przerósł moje oczekiwania.",
+            "author_date": "Paulina S"
+          }
+        },
+        "slide_4Kx8bg": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Piękna biżuteria dobrej jakości!",
+            "text": "Na początku trudno było zrezygnować z ulubionej marki, ale to była świetna decyzja! Produkt przerósł moje oczekiwania: przystępny cenowo, piękny i świetnej jakości.",
+            "author_date": "Natalia E"
+          }
+        },
+        "slide_HQEjYB": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Mam już wszystkie ich bransoletki 😍",
+            "text": "Dobrze wykonana i bardzo dobrej jakości. Do tego przystępna cenowo – świetny stosunek jakości do ceny.",
+            "author_date": "Peggy S"
+          }
+        },
+        "slide_aJnry6": {
+          "type": "slide",
+          "settings": {
+            "stars_count": 5,
+            "heading": "Prezent, który zachwycił!",
+            "text": "Zaskoczyła mnie jakość, zwłaszcza w tej cenie. Polecam bez wahania.",
+            "author_date": "Jennifer C"
+          }
+        }
+      },
+      "block_order": [
+        "slide_nwhFGi",
+        "slide_QLztfi",
+        "slide_NFcDHV",
+        "slide_KpnGX9",
+        "slide_4Kx8bg",
+        "slide_HQEjYB",
+        "slide_aJnry6"
+      ],
+      "settings": {
+        "heading": "Nasi klienci mówią to lepiej niż my",
+        "heading_custom": true,
+        "heading_font": "avenir_next_n4",
+        "heading_size": 40,
+        "heading_size_mobile": 24,
+        "heading_height": 130,
+        "heading_align": "center",
+        "rating_text": "Doskonały",
+        "rating_text_custom": false,
+        "rating_text_font": "josefin_sans_n4",
+        "rating_text_size": 24,
+        "rating_text_size_mobile": 12,
+        "rating_text_height": 130,
+        "rating_text_mt": 16,
+        "rating": 4.7,
+        "rating_hide": false,
+        "rating_text_hide": false,
+        "rating_align": "center",
+        "stars_count": 5,
+        "stars_size": 28,
+        "stars_size_mobile": 14,
+        "stars_align": "center",
+        "text": "",
+        "text_custom": true,
+        "text_font": "avenir_next_n4",
+        "text_size": 20,
+        "text_size_mobile": 16,
+        "text_height": 130,
+        "text_align": "center",
+        "text_mt": 16,
+        "slider_width": 66,
+        "slider_view": 3,
+        "slider_view_mobile": 1.2,
+        "slider_gap": 20,
+        "slider_gap_mobile": 20,
+        "slider_mt": 36,
+        "card_padding_vertical": 32,
+        "card_padding_vertical_mobile": 24,
+        "card_padding_horizontal": 40,
+        "card_padding_horizontal_mobile": 24,
+        "card_radius": 16,
+        "card_border_thickness": 0,
+        "card_shadow": true,
+        "card_heading_custom": true,
+        "card_heading_font": "avenir_next_n4",
+        "card_heading_size": 24,
+        "card_heading_size_mobile": 20,
+        "card_heading_height": 130,
+        "card_heading_align": "center",
+        "card_heading_mt": 16,
+        "card_text_custom": true,
+        "card_text_font": "avenir_next_n4",
+        "card_text_size": 14,
+        "card_text_size_mobile": 14,
+        "card_text_height": 150,
+        "card_text_align": "center",
+        "card_text_mt": 16,
+        "card_text_more": "Pokaż więcej",
+        "card_text_less": "Pokaż mniej",
+        "card_count_words": 20,
+        "card_author_date_text_custom": true,
+        "card_author_date_text_font": "avenir_next_n4",
+        "card_author_date_text_size": 16,
+        "card_author_date_text_size_mobile": 16,
+        "card_author_date_text_height": 130,
+        "card_author_date_text_align": "center",
+        "card_author_date_text_mt": 16,
+        "arrow_size": 50,
+        "arrow_size_mobile": 50,
+        "arrow_icon_size": 28,
+        "arrow_icon_size_mobile": 28,
+        "arrow_border_thickness": 0,
+        "arrow_show_desktop": true,
+        "arrow_show_mobile": false,
+        "dots_size": 12,
+        "dots_size_mobile": 12,
+        "dots_show_desktop": false,
+        "dots_show_mobile": false,
+        "button": "",
+        "button_url": "",
+        "button_custom": true,
+        "button_font": "avenir_next_n4",
+        "button_size": 16,
+        "button_size_mobile": 14,
+        "button_height": 100,
+        "button_align": "center",
+        "button_mt": 16,
+        "button_padding_vertical": 20,
+        "button_padding_horizontal": 16,
+        "button_radius": 8,
+        "button_border_thickness": 0,
+        "button_color": "#ffffff",
+        "button_hover_color": "#ffffff",
+        "button_bg_color": "#000000",
+        "button_bg_hover_color": "#000000",
+        "button_border_color": "#000000",
+        "button_border_hover_color": "#000000",
+        "card_bg_color": "#ffffff",
+        "card_border_color": "#000000",
+        "card_shadow_color": "#00b67a",
+        "card_heading_color": "#000000",
+        "card_text_color": "#000000",
+        "card_author_date_text_color": "#000000",
+        "arrow_color": "#000000",
+        "arrow_hover_color": "#000000",
+        "arrow_bg_color": "#ffffff",
+        "arrow_bg_hover_color": "#ffffff",
+        "arrow_border_color": "#ffffff",
+        "arrow_border_hover_color": "#ffffff",
+        "dots_color": "#000000",
+        "heading_color": "#000000",
+        "rating_text_color": "#000000",
+        "stars_bg_color": "#00b67a",
+        "stars_color": "#ffffff",
+        "text_color": "#000000",
+        "background_color": "#ffffff",
+        "background_gradient": "linear-gradient(180deg, rgba(241, 241, 241, 1), rgba(244, 244, 244, 1) 100%)",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0,
+        "lazy": true
+      }
+    }
+  },
+  "order": [
+    "section_divider_G6Pdkc",
+    "main",
+    "ss_product_addons_dHG6j6",
+    "section_custom_code_eQdgQr",
+    "faq",
+    "section_accordion_erTCcr",
+    "ss_testimonial_8_Yr3gEa"
+  ]
+}

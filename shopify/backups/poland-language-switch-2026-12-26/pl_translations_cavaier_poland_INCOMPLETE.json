@@ -1,0 +1,109 @@
+{
+ "note": "Resources NOT fully backed up. 'partial_truncated' = output cut off at 60k chars, only title salvaged. 'key_only' = only key inventory, no values.",
+ "partial_truncated": {
+  "gid://shopify/EmailTemplate/130876506444": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_011KYNyBptaD5J8eKjhoqtJ6.txt",
+   "chars": 60071,
+   "title": "Faktura {{name}}"
+  },
+  "gid://shopify/EmailTemplate/130875785548": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_016UgMpjfbWwvvaaWGE7V7CU.txt",
+   "chars": 60071,
+   "title": "Twoje zamówienie zostało odebrane ({{ name }})"
+  },
+  "gid://shopify/EmailTemplate/130876014924": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_019JPTCJTDRFiXcwWhv2fSwz.txt",
+   "chars": 60071,
+   "title": "Faktura {{name}}"
+  },
+  "gid://shopify/EmailTemplate/130876342604": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01BRFM9dhkoZNvneKD4XQT7U.txt",
+   "chars": 60071,
+   "title": "[{{ shop.name }}] Przyjęto płatność dla {{ name }}"
+  },
+  "gid://shopify/EmailTemplate/130876604748": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01BejyFFuUo9kUGKo5eCf7CN.txt",
+   "chars": 60071,
+   "title": "Paragon za zamówienie {{name}}"
+  },
+  "gid://shopify/EmailTemplate/130876440908": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01BngGdcQ99DLW2XUVcQvtma.txt",
+   "chars": 60071,
+   "title": "Dokończ płatność za zamówienie {{ name }}"
+  },
+  "gid://shopify/EmailTemplate/130876473676": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01ETM4FDB2xEqPJvvcsDbdou.txt",
+   "chars": 60071,
+   "title": "Kod kreskowy dla {{ name }} wygasł"
+  },
+  "gid://shopify/EmailTemplate/130876277068": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01Kb2YkaU6Rrnf589ZdTR5EE.txt",
+   "chars": 60071,
+   "title": "[{{shop.name}}] Przetworzenie płatności dla zamówienia {{ name }} było niemożliwe"
+  },
+  "gid://shopify/OnlineStoreTheme/213684289868": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01PSV8eNtgHLoCSFzm4FSvaL.txt",
+   "chars": 60071,
+   "title": null
+  },
+  "gid://shopify/OnlineStoreThemeLocaleContent/213684289868": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01QVpKM7s3ByVWUfreADzWDz.txt",
+   "chars": 60071,
+   "title": null
+  },
+  "gid://shopify/EmailTemplate/130876539212": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01SzWav1sfaRtcAYCEL3R2R9.txt",
+   "chars": 60071,
+   "title": "Kupuj online w {{ shop_name }}, gdy będziesz gotowy(-a)!"
+  },
+  "gid://shopify/EmailTemplate/130875752780": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01VQvCRuotijSMg3fncLF2ah.txt",
+   "chars": 60071,
+   "title": "Paczka do zamówienia {{ name }} jest gotowa do odbioru"
+  },
+  "gid://shopify/EmailTemplate/130876309836": {
+   "source": "/root/.claude/projects/-home-user-Claude/6f8354d4-f753-5a09-b293-58e35ed223ee/tool-results/toolu_01VwZkgxVYtyzNP18xQ2gEev.txt",
+   "chars": 60071,
+   "title": "[{{ shop.name }}] Nie udało się przetworzyć płatności za zamówienie {{ name }}"
+  }
+ },
+ "key_only": {
+  "EMAIL_TEMPLATE": [
+   {
+    "resourceId": "gid://shopify/EmailTemplate/130876440908",
+    "translation_keys": [
+     "title",
+     "body_html"
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/EmailTemplate/130876473676",
+    "translation_keys": [
+     "title",
+     "body_html"
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/EmailTemplate/130876506444",
+    "translation_keys": [
+     "title",
+     "body_html"
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/EmailTemplate/130876539212",
+    "translation_keys": [
+     "title",
+     "body_html"
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/EmailTemplate/130876604748",
+    "translation_keys": [
+     "title",
+     "body_html"
+    ]
+   }
+  ]
+ }
+}

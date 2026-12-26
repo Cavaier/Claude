@@ -1,0 +1,331 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+ "sections": {
+  "179018585186382e43": {
+   "type": "section-hero-overlay",
+   "blocks": {
+    "ai_gen_block_eab2f53_n8QMkR": {
+     "type": "ai_gen_block_eab2f53",
+     "settings": {
+      "video": "shopify://files/videos/0923.mp4",
+      "product": "3x-minimal-stack-set-for-him",
+      "product_description": "Trzy elementy stworzone do noszenia razem.",
+      "heading": "MINIMALISTYCZNA BIŻUTERIA",
+      "body": "<p>Minimalizm mówi językiem prostoty – każda linia i każda przestrzeń są wybrane tak, by wyrażać jasność, piękno i sens.</p>",
+      "line_breaks": "phones",
+      "button_label": "KUP TERAZ",
+      "button_link": "shopify://products/3x-minimal-stack-set-for-him",
+      "enable_quick_add": true,
+      "mobile_alignment": "right",
+      "mobile_card_alignment": "right",
+      "background": "#f1f1f1",
+      "text_color": "#ffffff",
+      "desktop_text_color": "#ffffff",
+      "mobile_text_color": "#ffffff",
+      "mobile_heading_color": "#ffffff",
+      "mobile_description_color": "#ffffff",
+      "desktop_button_color": "#ffffff",
+      "mobile_button_color": "#ffffff",
+      "mobile_button_size": 12,
+      "mobile_button_padding_y": 12,
+      "mobile_button_padding_x": 20,
+      "card_background": "#fbfbfb",
+      "card_text": "#212121",
+      "desktop_heading_size": 40,
+      "mobile_heading_size": 20,
+      "desktop_body_size": 16,
+      "mobile_body_size": 11,
+      "desktop_fit_screen": true,
+      "desktop_space_below": 310,
+      "desktop_space_below_short": 260,
+      "desktop_min_height": 380,
+      "overlay": 0
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_eab2f53_n8QMkR"
+   ],
+   "settings": {
+    "top_shade": 25
+   }
+  },
+  "section_divider_LTUnFj": {
+   "type": "section-divider",
+   "settings": {
+    "show_line": true,
+    "width": "wrapper--full-padded",
+    "color_scheme": "scheme-2",
+    "padding_top": 28,
+    "padding_bottom": 28
+   }
+  },
+  "bfcm_row_necklaces": {
+   "type": "bfcm-product-grid",
+   "settings": {
+    "collection": "women-necklace",
+    "heading": "Minimalistyczne naszyjniki",
+    "heading_devices": "mobile",
+    "limit": 4,
+    "tag_label": "",
+    "lift": false,
+    "link_text": "",
+    "side_mobile": 30,
+    "width": "page",
+    "width_percent": 90,
+    "width_percent_large": 80,
+    "padding_top": 40,
+    "padding_bottom": 40,
+    "padding_top_mobile": 28,
+    "padding_bottom_mobile": 36
+   }
+  },
+  "section_divider_V3VkKC": {
+   "type": "section-divider",
+   "settings": {
+    "show_line": true,
+    "width": "wrapper--full-padded",
+    "color_scheme": "scheme-2",
+    "padding_top": 50,
+    "padding_bottom": 50
+   }
+  },
+  "1762352521d8ea6d74": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_1f9be3f_7mAWy4": {
+     "type": "ai_gen_block_1f9be3f",
+     "name": "Image with text",
+     "settings": {
+      "text_position": "right",
+      "max_width": 1200,
+      "gap_desktop": 60,
+      "gap_mobile": 30,
+      "padding_desktop": 60,
+      "padding_mobile": 30,
+      "background_color": "#f1f1f1",
+      "image_layout": "one",
+      "image": "shopify://shop_images/ad-image-1781199845572.jpg",
+      "image_height_desktop": 800,
+      "image_height_mobile": 400,
+      "images_gap": 10,
+      "image_border_radius": 0,
+      "subheading": "MINIMALISTYCZNA BIŻUTERIA",
+      "subheading_color": "#212121",
+      "subheading_size": 12,
+      "subheading_spacing": 12,
+      "heading": "SZTUKA PROSTOTY",
+      "heading_color": "#212121",
+      "heading_size_desktop": 30,
+      "heading_size_mobile": 24,
+      "heading_spacing": 20,
+      "text": "<p>Starannie wybrana kolekcja monochromatycznej biżuterii, w której dopracowane formy spotykają się z naturalną elegancją. Stworzona, by podkreślać codzienny styl ze spokojną pewnością siebie.</p>",
+      "text_color": "#212121",
+      "text_size_desktop": 15,
+      "text_size_mobile": 15,
+      "text_spacing": 20,
+      "button_text": "CZYTAJ WIĘCEJ",
+      "button_link": "",
+      "button_style": "solid",
+      "button_bg_color": "#020303",
+      "button_text_color": "#ffffff",
+      "button_hover_bg_color": "#212121",
+      "button_hover_text_color": "#ffffff",
+      "button_font_size": 11,
+      "button_padding_vertical": 12,
+      "button_padding_horizontal": 24,
+      "button_border_radius": 4,
+      "button_spacing": 0,
+      "show_stamp": true,
+      "stamp_text": "STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~ STOCKHOLM ~",
+      "stamp_color": "#222222",
+      "stamp_size_desktop": 120,
+      "stamp_size_mobile": 90,
+      "stamp_font_size": 6,
+      "stamp_letter_spacing": 1.5,
+      "stamp_position_top_desktop": -30,
+      "stamp_position_right_desktop": -35,
+      "stamp_position_top_mobile": -20,
+      "stamp_position_right_mobile": -25
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_1f9be3f_7mAWy4"
+   ],
+   "settings": {}
+  },
+  "section_divider_UK8HEK": {
+   "type": "section-divider",
+   "settings": {
+    "show_line": true,
+    "width": "wrapper--full-padded",
+    "color_scheme": "scheme-2",
+    "padding_top": 50,
+    "padding_bottom": 50
+   }
+  },
+  "bfcm_row_bracelets": {
+   "type": "bfcm-product-grid",
+   "settings": {
+    "collection": "for-her",
+    "heading": "Minimalistyczne bransoletki",
+    "heading_devices": "all",
+    "limit": 4,
+    "tag_label": "",
+    "lift": true,
+    "link_text": "",
+    "side_mobile": 30,
+    "width": "page",
+    "width_percent": 90,
+    "width_percent_large": 80,
+    "padding_top": 40,
+    "padding_bottom": 40,
+    "padding_top_mobile": 28,
+    "padding_bottom_mobile": 36
+   }
+  },
+  "1762356413dddacfb3": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_fe0e3df_VmXFBY": {
+     "type": "ai_gen_block_fe0e3df",
+     "settings": {
+      "icon_1": "shopify://shop_images/image.png",
+      "icon_1_alt": "Metoda płatności",
+      "icon_1_width": 100,
+      "icon_2": "shopify://shop_images/image.svg",
+      "icon_2_alt": "Metoda płatności",
+      "icon_2_width": 100,
+      "icon_3": "shopify://shop_images/1-2-paypal-black-logo-png_1.png",
+      "icon_3_alt": "Metoda płatności",
+      "icon_3_width": 95,
+      "icon_4": "shopify://shop_images/image_1b2a4f3e-a87b-46dc-bcff-2ed65cbb31a2.svg",
+      "icon_4_alt": "Metoda płatności",
+      "icon_4_width": 95,
+      "icon_5_alt": "Metoda płatności",
+      "icon_5_width": 60,
+      "icon_6_alt": "Metoda płatności",
+      "icon_6_width": 60,
+      "background_color": "#f1f1f1",
+      "line_width": "normal",
+      "line_color": "#898989",
+      "line_thickness": 1,
+      "icon_spacing_desktop": 50,
+      "icon_spacing_mobile": 10,
+      "spacing": 30,
+      "max_width_desktop": 1050,
+      "max_width_mobile": 400,
+      "icon_max_width_mobile": 55,
+      "padding_top_desktop": 60,
+      "padding_bottom_desktop": 60,
+      "padding_horizontal_desktop": 20,
+      "padding_top_mobile": 25,
+      "padding_bottom_mobile": 25,
+      "padding_horizontal_mobile": 35
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_fe0e3df_VmXFBY"
+   ],
+   "settings": {}
+  },
+  "17627934025e201326": {
+   "type": "_blocks",
+   "blocks": {
+    "ai_gen_block_f61405c_eVJmgH": {
+     "type": "ai_gen_block_f61405c",
+     "settings": {
+      "heading_line_1": "Zapisz się do",
+      "heading_line_2": "naszego newslettera",
+      "subtext": "",
+      "email_placeholder": "Adres e-mail",
+      "button_text": "Zapisz się",
+      "success_message": "Dziękujemy za zapisanie się",
+      "show_terms": true,
+      "terms_url": "shopify://policies/terms-of-service",
+      "container_width": 1200,
+      "form_width": 450,
+      "heading_size": 30,
+      "text_size": 15,
+      "input_font_size": 14,
+      "button_font_size": 13,
+      "terms_font_size": 12,
+      "padding_top": 60,
+      "padding_bottom": 60,
+      "padding_horizontal": 20,
+      "heading_spacing": 10,
+      "input_padding": 14,
+      "button_padding_vertical": 11,
+      "button_padding_horizontal": 32,
+      "button_offset": 4,
+      "background_color": "#f6f6f6",
+      "heading_color": "#212121",
+      "text_color": "#000000",
+      "terms_color": "#666666",
+      "terms_link_color": "#000000",
+      "border_color": "#e0e0e0",
+      "input_bg_color": "#ffffff",
+      "input_text_color": "#000000",
+      "input_placeholder_color": "#000000",
+      "input_border_color": "#000000",
+      "button_bg_color": "#000000",
+      "button_hover_bg_color": "#ffffff",
+      "button_text_color": "#ffffff",
+      "button_hover_text_color": "#000000",
+      "button_border_color": "#000000",
+      "success_color": "#008060",
+      "error_color": "#d82c0d",
+      "border_width": 1,
+      "input_border_width": 1
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "ai_gen_block_f61405c_eVJmgH"
+   ],
+   "settings": {}
+  },
+  "bf26_type": {
+   "type": "bf26-type",
+   "settings": {
+    "enable": true,
+    "headline_weight": "300",
+    "body_weight": "300",
+    "secondary_color": "#555555",
+    "label_size": 12,
+    "label_tracking": 18,
+    "headline_tracking": 4,
+    "button_size": 12,
+    "mobile_tag_size": 8,
+    "mobile_title_size": 11,
+    "mobile_side": 30
+   }
+  }
+ },
+ "order": [
+  "179018585186382e43",
+  "section_divider_LTUnFj",
+  "bfcm_row_necklaces",
+  "section_divider_V3VkKC",
+  "1762352521d8ea6d74",
+  "section_divider_UK8HEK",
+  "bfcm_row_bracelets",
+  "1762356413dddacfb3",
+  "17627934025e201326",
+  "bf26_type"
+ ]
+}
