@@ -100,6 +100,9 @@ Before making any new batch, always ask Eli which method to use, with one short 
 ## Video, voice-over, delivery
 - Seedance + ElevenLabs rules: `bfcm26/docs/video-voice.md`. ClickUp + Frame.io delivery: `bfcm26/docs/delivery.md`. Read the relevant one before that job.
 
+## Meta country campaigns
+- SE, FI, NO, PL and NLB ad accounts: always incremental attribution, and links on the country's own domain. Read `bfcm26/docs/meta-local-campaigns.md` before creating anything there.
+
 ## Token discipline (Eli, Oct 20)
 - Load the detail docs only when the task needs them: `bfcm26/docs/video-voice.md` (Seedance, ElevenLabs), `bfcm26/docs/delivery.md` (ClickUp + Frame.io ids and steps), `bfcm26/docs/frame-method.md`, `bfcm26/docs/ideation-images.md`.
 - Hand multi-step jobs (new batches, redos, delivery) to subagents or helper sessions, and ask them for a report of at most ~10 lines: what changed, file paths, ROAS pass/fail, open questions. No long tables or id dumps.
