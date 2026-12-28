@@ -1,0 +1,45 @@
+{
+ "W415-C2": {
+  "f": [
+   "Black",
+   "Silver",
+   "Gold"
+  ],
+  "l": "One set, three pieces",
+  "h": "Pick your <b>finish.</b>",
+  "p": "Black, silver or gold. Same three pieces.",
+  "b": "Find your finish"
+ },
+ "W431-C2": {
+  "l": "Made for every day",
+  "h": "Everyday gold,<br><b>made to stay on</b>",
+  "p": "A flat polished cuff, a box chain and a square chain. Waterproof, so you can leave them on.",
+  "b": "Shop the gold set →"
+ },
+ "M470-C1": {
+  "s": "Take it off",
+  "h": "Keep it on",
+  "p": "Shower, gym, sleep. The 3x Minimal Stack Set is waterproof.",
+  "b": "Shop the stack",
+  "t": [
+   "316L stainless steel",
+   "Adjustable S/M/L"
+  ]
+ },
+ "W500-C1": {
+  "hook": "On in the<br>morning.<br>Still on<br>at night.",
+  "l": "The gold stack",
+  "h": "Never<br>take it off",
+  "s": [
+   "Waterproof",
+   "Sweat and heat resistant"
+  ]
+ },
+ "M531-C2": {
+  "l": "The black stack",
+  "h1": "Put to<br>the test",
+  "q": "Does it survive<br>the gym, pool<br>and shower?",
+  "a": "All of it.<br>Waterproof,<br>sweat and heat<br>resistant.",
+  "h2": "Always<br>on"
+ }
+}

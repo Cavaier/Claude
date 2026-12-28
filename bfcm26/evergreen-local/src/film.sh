@@ -1,0 +1,4 @@
+#!/bin/bash
+# film.sh <cut.mp4 4K high-fps> <start> <src fps> <out fps> <grade> <logo.png> <music> <out.mp4> : single take, 4x slow, every real frame
+D=8.8; PRE=${PRE:-null}
+ffmpeg -nostdin -v error -y -ss $2 -i "$1" -loop 1 -t $D -i "$6" -i "$7" -filter_complex "[0:v]setpts=N/$4/TB,fps=$4,scale=1080:1920:flags=lanczos,setsar=1,$PRE,$5,scale=w='1080*(1+0.03*t/$D)':h='1920*(1+0.03*t/$D)':eval=frame:flags=bicubic,crop=1080:1920[b];[1:v]format=rgba,fade=in:st=0.6:d=1.2:alpha=1[k];[b][k]overlay,format=yuv420p[v];[2:a]atrim=0:$D,afade=t=in:d=0.4,afade=t=out:st=7:d=1.8,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.84:level=0[a]" -map "[v]" -map "[a]" -t $D -threads 3 -c:v libx264 -profile:v high -level 4.0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -preset fast -crf 18 -maxrate 10M -bufsize 14M -r $4 -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$8"
