@@ -12,5 +12,23 @@
 | 🇳🇱 TCPA \| Adv+ \| Netherlands | `act_227440543146690` | `4191841874390859` | NL | cavaier.nl |
 | 🇧🇪 TCPA \| Adv+ \| Belgium | `act_227440543146690` | `4191841874390859` | BE, **Flanders region only, Dutch ads only** (Eli, Dec 28) | cavaier.be |
 
-- Other settings (not budget or attribution) copy campaign ⚫BF26 (`120250036004480617`) in Cavaier - EU. Create everything paused. No Black Friday copy or offer.
+- Other settings (not budget or attribution) copy campaign ⚫BF26 (`120250036004480617`) in Cavaier - EU. Create everything paused, read it back, then switch it on once Eli has said go. No Black Friday copy or offer.
 - **Starting budget: 1,000 SEK a day per campaign, always one shared campaign-level budget, never per ad set** (Eli, Dec 28), 6,000 SEK a day across all six. Cost cap 500 SEK.
+
+## Launched: W505 + M550, start 29 Dec 2026 00:00 Swedish time
+
+| Country | Campaign | Women's ad set (W505) | Men's ad set (M550) |
+|---|---|---|---|
+| SE | `120257561119650242` | `120257561120920242` | `120257561182310242` |
+| NO | `120252552402110593` | `120252552407400593` | `120252552407630593` |
+| FI | `52625963155227` | `52625963360027` | `52625963372427` |
+| PL | `120255514111570184` | `120255514121320184` | `120255514121690184` |
+| NL | `120252673701800103` | `120252673709190103` | `120252673710080103` |
+| BE | `120252673702030103` | `120252673710400103` | `120252673711060103` |
+
+- 6 ads per ad set, named `W505C1-SE` and so on (72 in all). C1-C3 are localized; C4-C6 are logo-only films shared by every country.
+- **Only share a video or cover between countries when the logo is its only text** (Eli, Dec 28).
+- How it was built (`bfcm26/evergreen-local/src/meta_specs.py` writes the ad definitions):
+  - All 12 ads of a country go in one `POST act_X/asyncadrequestsets` with `ad_specs`.
+  - A video uploaded to one account works in ads in the others. Images are copied with `POST act_X/adimages` and `copy_from {source_account_id, hash}`.
+  - Set `dsa_beneficiary` and `dsa_payor` to Cavaier AB (Norway does not keep them).
