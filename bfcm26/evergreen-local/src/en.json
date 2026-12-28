@@ -27,9 +27,9 @@
   ]
  },
  "W500-C1": {
-  "hook": "On in the<br>morning.<br>Still on<br>at night.",
+  "hook": "On in the<br>morning.<br><b>Still on<br>at night.</b>",
   "l": "The gold stack",
-  "h": "Never<br>take it off",
+  "h": "Never<br><b>take it off</b>",
   "s": [
    "Waterproof",
    "Sweat and heat resistant"

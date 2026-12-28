@@ -25,3 +25,5 @@ Reference: Vacier (Meta page 106321194484973, e.g. ad 1434993722012175). Use thi
 
 **Approved (Eli, Dec 24, "amazing love it"):** `W-S13-Black-TOF-Single-Take.mp4`: one slow take, soft light, natural colour, cream linen, logo only. Use it as the women's reference. Logo: black only on linen or plain backgrounds; over skin use white with a soft shadow (black on skin looks like a tattoo).
 Logo size (Eli, Dec 24): minimal, airy, luxury. 200 px wide on 1080 for logo-only films (300 px was "too big", 150 px "slightly too small").
+
+**On-screen video text follows the brand type (Eli, Dec 28):** Figtree capitals, weight 300 with 400 for emphasis (400 when white on skin), letter spacing 0.04em, headline about 58 px; small label 22 px, weight 500, 0.1em. Never 500/600 headlines (W500 C1 was rejected as off brand).
