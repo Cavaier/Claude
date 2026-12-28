@@ -23,7 +23,7 @@ for cc,c in C.items():
         if k in('W505C1','W505C2','M550C1'): s['link_data']=dict(link=u,message=p,name=h,description=d,image_hash=c['a'][k],call_to_action=cta)
         else: s['video_data']=dict(video_id=F.get(k) or c['a'][k],image_hash=P[k],message=p,title=h,link_description=d,call_to_action=cta)
         nm=f'{k}-{cc}'
-        L.append({'name':nm,'adset_id':c['w'] if k[0]=='W' else c['m'],'status':'PAUSED','creative':{'name':nm,'object_story_spec':s,'contextual_multi_ads':{'enroll_status':'OPT_OUT'},'url_tags':UT}})
+        L.append({'name':nm,'adset_id':c['w'] if k[0]=='W' else c['m'],'status':'PAUSED','creative':{'name':nm,'object_story_spec':s,'destination_spec': {'destination_type': 'WEBSITE_AND_SHOP_OPT_OUT'}, 'contextual_multi_ads':{'enroll_status':'OPT_OUT'},'url_tags':UT}})
     out[cc]=L
 json.dump(out,open('specs.json','w'),ensure_ascii=False)
 if __name__=='__main__':

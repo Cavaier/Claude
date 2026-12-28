@@ -32,3 +32,4 @@
   - All 12 ads of a country go in one `POST act_X/asyncadrequestsets` with `ad_specs`.
   - A video uploaded to one account works in ads in the others. Images are copied with `POST act_X/adimages` and `copy_from {source_account_id, hash}`.
   - Set `dsa_beneficiary` and `dsa_payor` to Cavaier AB (Norway does not keep them).
+- **Shop always off (Eli, Dec 28):** Meta switches the Shop destination on by itself. Put `"destination_spec": {"destination_type": "WEBSITE_AND_SHOP_OPT_OUT"}` in every creative and read it back. An existing ad needs a full new creative: sending `creative_id` plus `destination_spec` returns success but changes nothing.
