@@ -1,0 +1,52 @@
+{
+ "W415-C2": {
+  "f": [
+   "Musta",
+   "Hopea",
+   "Kulta"
+  ],
+  "l": "Yksi setti, kolme rannekorua",
+  "h": "Valitse <b>värisi.</b>",
+  "p": "Musta, hopea tai kulta. Samat kolme rannekorua.",
+  "b": "Löydä värisi"
+ },
+ "W431-C2": {
+  "l": "Joka päivään",
+  "h": "Arjen kultaa,<br><b>joka pysyy ranteessa</b>",
+  "p": "Kiiltävä, litteä rannekoru ja kaksi siroa ketjua. Vedenkestävät, joten voit pitää ne aina ranteessa.",
+  "b": "Katso kultainen setti →"
+ },
+ "M470-C1": {
+  "s": "Ota pois",
+  "h": "Pidä ranteessa",
+  "p": "Suihku, sali, uni. 3x Minimal Stack -setti on vedenkestävä.",
+  "b": "Katso setti",
+  "t": [
+   "316L-ruostumaton teräs",
+   "Säädettävä S/M/L"
+  ],
+  "hs": 88
+ },
+ "W500-C1": {
+  "hook": "Aamulla<br>ranteeseen.<br><b>Illalla yhä<br>ranteessa.</b>",
+  "l": "Kultainen setti",
+  "h": "Älä koskaan<br><b>ota pois</b>",
+  "s": [
+   "Vedenkestävä",
+   "Kestää hikeä ja lämpöä"
+  ]
+ },
+ "M531-C2": {
+  "l": "Musta setti",
+  "h1": "Kovassa<br>testissä",
+  "q": "Kestääkö se<br>salin, altaan<br>ja suihkun?",
+  "a": "Kaiken.<br>Se kestää vettä,<br>hikeä ja lämpöä.",
+  "h2": "Aina<br>ranteessa"
+ },
+ "M388-C2": {
+  "a": "Mustat rannekorut,",
+  "b": "joita ei tarvitse ottaa pois",
+  "c": "Vedenkestävät",
+  "d": "Säädettävä koko"
+ }
+}

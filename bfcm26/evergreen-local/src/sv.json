@@ -1,0 +1,51 @@
+{
+ "W415-C2": {
+  "f": [
+   "Svart",
+   "Silver",
+   "Guld"
+  ],
+  "l": "Ett set, tre armband",
+  "h": "Välj din <b>färg.</b>",
+  "p": "Svart, silver eller guld. Samma tre armband.",
+  "b": "Hitta din färg"
+ },
+ "W431-C2": {
+  "l": "För varje dag",
+  "h": "Vardagsguld<br><b>som får sitta kvar</b>",
+  "p": "Ett blankt, platt armband och två smala kedjor. De tål vatten, så du kan ha dem på dig jämt.",
+  "b": "Se guldsetet →"
+ },
+ "M470-C1": {
+  "s": "Ta av",
+  "h": "Behåll på",
+  "p": "Dusch, gym, sömn. 3x Minimal armbandsstack tål vatten.",
+  "b": "Se armbanden",
+  "t": [
+   "Rostfritt stål 316L",
+   "Justerbar S/M/L"
+  ]
+ },
+ "W500-C1": {
+  "hook": "På i morse.<br><b>Kvar i kväll.</b>",
+  "l": "Guldsetet",
+  "h": "Ta aldrig<br><b>av dem</b>",
+  "s": [
+   "Tål vatten",
+   "Tål svett och värme"
+  ]
+ },
+ "M531-C2": {
+  "l": "Det svarta setet",
+  "h1": "Satta på<br>prov",
+  "q": "Klarar de<br>gym, pool<br>och dusch?",
+  "a": "Alltihop.<br>De tål vatten,<br>svett och värme.",
+  "h2": "Alltid<br>på"
+ },
+ "M388-C2": {
+  "a": "Svarta armband",
+  "b": "du aldrig behöver ta av",
+  "c": "Tål vatten",
+  "d": "Justerbar storlek"
+ }
+}

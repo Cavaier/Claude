@@ -19,5 +19,8 @@ for(const i of[0,1])await shot('w'+(3+i),`<div class="t" style="right:60px;top:1
 await shot('m1',big(m.l,m.h1,'right',60,'#fff',420,400));
 for(const[i,k]of[[2,'q'],[3,'a']])await shot('m'+i,`<div class="t" style="right:60px;top:450px;text-align:right;color:#fff;font-size:36px;font-weight:400;letter-spacing:.04em;line-height:1.35">${m[k]}</div>`);
 await shot('m4',big(m.l,m.h2,'right',60,'#fff',420,400));
+const n=C['M388-C2'],two=(a,b)=>`<div class="t" style="left:60px;top:1160px;color:#fff;letter-spacing:.04em"><div style="font-size:46px;font-weight:400">${a}</div><div style="font-size:32px;font-weight:400;margin-top:10px">${b}</div></div>`;
+const hid=x=>`<span style="opacity:0">${x}</span>`;
+await shot('k1',two(n.a,hid(n.b)));await shot('k2',two(hid(n.a),n.b));await shot('k3',two(n.c,hid(n.d)));await shot('k4',two(hid(n.c),n.d));
 await shot('logo-low',logo('white',200,1480,1));await shot('logo-top',logo('white',200,300,1));
 await b.close()})();

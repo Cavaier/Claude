@@ -1,0 +1,51 @@
+{
+ "W415-C2": {
+  "f": [
+   "Zwart",
+   "Zilver",
+   "Goud"
+  ],
+  "l": "Eén set, drie armbanden",
+  "h": "Kies jouw <b>kleur.</b>",
+  "p": "Zwart, zilver of goud. Dezelfde drie armbanden.",
+  "b": "Vind jouw kleur"
+ },
+ "W431-C2": {
+  "l": "Voor elke dag",
+  "h": "Elke dag goud,<br><b>dag en nacht om</b>",
+  "p": "Een gladde, platte armband en twee fijne kettinkjes. Waterdicht, dus je kunt ze altijd omhouden.",
+  "b": "Bekijk de gouden set →"
+ },
+ "M470-C1": {
+  "s": "Afdoen",
+  "h": "Omhouden",
+  "p": "Douchen, sporten, slapen. Drie armbanden, volledig waterdicht.",
+  "b": "Bekijk de set",
+  "t": [
+   "316L roestvrij staal",
+   "Verstelbaar S/M/L"
+  ]
+ },
+ "W500-C1": {
+  "hook": "’s Ochtends om.<br><b>’s Avonds<br>nog steeds.</b>",
+  "l": "De gouden set",
+  "h": "Doe ze<br><b>nooit af</b>",
+  "s": [
+   "Waterdicht",
+   "Bestand tegen zweet en hitte"
+  ]
+ },
+ "M531-C2": {
+  "l": "De zwarte set",
+  "h1": "Op de proef<br>gesteld",
+  "q": "Kan hij tegen<br>sporten, zwemmen<br>en douchen?",
+  "a": "Tegen alles.<br>Water, zweet<br>en hitte.",
+  "h2": "Altijd<br>om"
+ },
+ "M388-C2": {
+  "a": "Zwarte armbanden",
+  "b": "die je nooit hoeft af te doen",
+  "c": "Waterdicht",
+  "d": "Verstelbare maat"
+ }
+}

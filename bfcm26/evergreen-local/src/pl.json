@@ -1,0 +1,52 @@
+{
+ "W415-C2": {
+  "f": [
+   "Czarny",
+   "Srebrny",
+   "Złoty"
+  ],
+  "l": "Jeden zestaw, trzy bransoletki",
+  "h": "Wybierz swój <b>kolor.</b>",
+  "p": "Czarny, srebrny lub złoty. Te same trzy bransoletki.",
+  "b": "Znajdź swój kolor"
+ },
+ "W431-C2": {
+  "l": "Do noszenia zawsze",
+  "h": "Złoty blask<br><b>na co dzień</b>",
+  "p": "Gładka, płaska bransoletka i dwa delikatne łańcuszki. Wodoodporne, więc nie musisz ich zdejmować.",
+  "b": "Zobacz złoty zestaw →"
+ },
+ "M470-C1": {
+  "s": "Zdejmij",
+  "h": "Nie zdejmuj",
+  "p": "Prysznic, siłownia, sen. 3x Minimalistyczne bransoletki są wodoodporne.",
+  "b": "Zobacz zestaw",
+  "t": [
+   "Stal nierdzewna 316L",
+   "Regulowany rozmiar"
+  ],
+  "hs": 100
+ },
+ "W500-C1": {
+  "hook": "Rano na<br>nadgarstku.<br><b>Wieczorem<br>wciąż tam.</b>",
+  "l": "Złoty zestaw",
+  "h": "Nigdy ich<br><b>nie zdejmuj</b>",
+  "s": [
+   "Wodoodporne",
+   "Odporne na pot i ciepło"
+  ]
+ },
+ "M531-C2": {
+  "l": "Czarny zestaw",
+  "h1": "Wystawiony<br>na próbę",
+  "q": "Czy przetrwa<br>siłownię, basen<br>i prysznic?",
+  "a": "Wszystko.<br>Odporny na wodę,<br>pot i ciepło.",
+  "h2": "Zawsze<br>na ręce"
+ },
+ "M388-C2": {
+  "a": "Czarne bransoletki,",
+  "b": "których nie musisz zdejmować",
+  "c": "Wodoodporne",
+  "d": "Regulowany rozmiar"
+ }
+}

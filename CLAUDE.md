@@ -45,6 +45,7 @@ Before making any new batch, always ask Eli which method to use, with one short 
 - Frame Method, stills from video, video text and RAW session rules: read `bfcm26/docs/frame-method.md` before that kind of work.
 
 ## Workflow
+- **ClickUp is no longer used (Eli, Dec 28, 2026):** never create, read or update ClickUp tasks. Batches, naming and approvals happen in Frame.io only. This overrides every ClickUp step elsewhere in this file and in `bfcm26/docs/`.
 1. **Commands:** Eli comments on an ad (C key) and sends it to Claude. A comment is the approval, so never ask again. Commands are redo, video, 720p/1080p, reject, mp4, "push to clickup and frame", or free text.
 2. **Queue:** every comment goes onto ACTIVITY & QUEUE right away (QUEUED → RUNNING → DONE, with times).
    - Commands on the same ad merge, and the latest wins.
@@ -63,6 +64,7 @@ Before making any new batch, always ask Eli which method to use, with one short 
   - Text sits on the photo, never in a box over the product.
 - **New batch tasks in ClickUp (Eli):** create the batch task as a subtask of the current parent (e.g. BF26), named only `M Batch` or `W Batch` with no number, and set right away **Editor = Eli** (field `f718a78d`, option `4a2dc5cb`) and **📸 Ad Type** (field `0d443f6d`: IMAGE `5ac86b91`, VIDEO `8683b62f`, IMAGE & VIDEO `69ad1397`, CAROUSEL `6c4a57d6`); without those two the automation does not fire (Eli). The ClickUp automation assigns the next batch number (numeric order of the whole ClickUp) and creates its Frame.io folders about 5 minutes later. Read the number back from ClickUp before naming the canvas boards, then fill the fields and C1–C3 rows.
 - **Naming:**
+  - **New short names (Eli, Dec 28, 2026), for every new batch:** batch `M550` / `W505`, ads `M550C1`, `M550C2`… (no "Batch", spaces or dashes). Local versions add the country: `M550C1-SE`. This replaces the older `M Batch ### - C#` form below and elsewhere; old batches keep their names. A batch is one ad set and can go past C3. Last used numbers: M550, W505.
   - Men: `M Batch ### - C#`. Women: `W Batch ### - C#`.
   - Black Friday men started at 467 and women at 415. Evergreen men start at 445.
   - Video batches take the next free number.

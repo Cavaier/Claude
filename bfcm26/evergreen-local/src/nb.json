@@ -1,0 +1,51 @@
+{
+ "W415-C2": {
+  "f": [
+   "Svart",
+   "Sølv",
+   "Gull"
+  ],
+  "l": "Ett sett, tre armbånd",
+  "h": "Velg din <b>farge.</b>",
+  "p": "Svart, sølv eller gull. De samme tre armbåndene.",
+  "b": "Finn din farge"
+ },
+ "W431-C2": {
+  "l": "For hver dag",
+  "h": "Hverdagsgull<br><b>som får sitte på</b>",
+  "p": "Et blankt, flatt armbånd og to smale kjeder. De er vanntette, så du kan ha dem på hele tiden.",
+  "b": "Se gullsettet →"
+ },
+ "M470-C1": {
+  "s": "Ta av",
+  "h": "Behold på",
+  "p": "Dusj, trening, søvn. 3x Minimal stack-sett er vanntett.",
+  "b": "Se settet",
+  "t": [
+   "316L rustfritt stål",
+   "Justerbar S/M/L"
+  ]
+ },
+ "W500-C1": {
+  "hook": "På i morges.<br><b>Fortsatt på<br>i kveld.</b>",
+  "l": "Gullsettet",
+  "h": "Ta dem<br><b>aldri av</b>",
+  "s": [
+   "Vanntett",
+   "Tåler svette og varme"
+  ]
+ },
+ "M531-C2": {
+  "l": "Det svarte settet",
+  "h1": "Satt på<br>prøve",
+  "q": "Tåler de<br>trening, basseng<br>og dusj?",
+  "a": "Alt sammen.<br>De tåler vann,<br>svette og varme.",
+  "h2": "Alltid<br>på"
+ },
+ "M388-C2": {
+  "a": "Svarte armbånd",
+  "b": "du aldri trenger å ta av",
+  "c": "Vanntette",
+  "d": "Justerbar størrelse"
+ }
+}
