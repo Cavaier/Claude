@@ -34,3 +34,4 @@
   - Set `dsa_beneficiary` and `dsa_payor` to Cavaier AB (Norway does not keep them).
 - **Shop always off (Eli, Dec 28):** Meta switches the Shop destination on by itself. Put `"destination_spec": {"destination_type": "WEBSITE_AND_SHOP_OPT_OUT"}` in every creative and read it back. An existing ad needs a full new creative: sending `creative_id` plus `destination_spec` returns success but changes nothing.
 - **Finland paused (Eli, Dec 28):** campaign `52625963155227` was paused before its start because `act_241111826` runs on Los Angeles time. Eli creates a new account (SEK, Europe/Stockholm); rebuild the 12 FI ads there paused and get Eli's go before switching on. Don't switch the old one on again without asking. The Axel user cannot create ad accounts.
+- **Budget change (Eli, Dec 29):** Norway raised from 1,000 to 3,000 kr/day after 2 orders from W505C3-NO on day one. The other live campaigns stay at 1,000 kr/day.
