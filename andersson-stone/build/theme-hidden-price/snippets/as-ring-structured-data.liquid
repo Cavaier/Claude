@@ -1,0 +1,47 @@
+{%- comment -%}
+  Product data for search engines on ring pages. Shopify's own data only knows the setting price; here each
+  variant's price becomes the "from" price shoppers see: setting + the cheapest lab-grown diamond for its shape.
+  The diamond prices (cents, per currency and shape) come from the shop metafield andersson.ring_diamond_from,
+  refreshed daily. If anything is missing or looks different, Shopify's data is printed unchanged.
+  Accepts: product
+{%- endcomment -%}
+{%- liquid
+  assign asd_from = shop.metafields.andersson.ring_diamond_from.value[cart.currency.iso_code]
+  assign asd_shape_i = -1
+  for o in product.options
+    assign on = o | downcase
+    if on == 'shape'
+      assign asd_shape_i = forloop.index0
+    endif
+  endfor
+-%}
+{%- capture asd_raw -%}{{ product | structured_data }}{%- endcapture -%}
+{%- if asd_from == blank or asd_shape_i < 0 -%}
+  {{- asd_raw -}}
+{%- else -%}
+  {%- assign asd_parts = asd_raw | split: '#offer"' -%}
+  {{- asd_parts[0] -}}
+  {%- for part in asd_parts offset: 1 -%}
+    {%- liquid
+      assign v = product.variants[forloop.index0]
+      assign prev = asd_parts[forloop.index0]
+      assign prev_id = prev | split: 'variant=' | last
+      assign v_id = v.id | append: ''
+      assign out = part
+      if prev_id == v_id
+        assign shape = v.options[asd_shape_i] | downcase
+        assign add = asd_from[shape]
+        if add
+          assign old = part | split: '"price":"' | slice: 1, 1 | first | split: '"' | first
+          assign total = v.price | plus: add
+          assign whole = total | divided_by: 100
+          assign cents = total | modulo: 100 | prepend: '00' | slice: -2, 2
+          assign find = '"price":"' | append: old | append: '"'
+          assign put = '"price":"' | append: whole | append: '.' | append: cents | append: '"'
+          assign out = part | replace_first: find, put
+        endif
+      endif
+    -%}
+    {{- '#offer"' -}}{{- out -}}
+  {%- endfor -%}
+{%- endif -%}

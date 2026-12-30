@@ -137,6 +137,14 @@ Read this first when continuing Andersson Stone work in a new session or channel
   - The Google price would equal the page "From" price: setting price + `round(cheapest lab diamond × Shopify.currency.rate × diamond-app factor × 100)`.
   - A full run takes about 35 minutes.
 
+## Hidden "from" price on ring pages (built 30 Dec on a theme copy, NOT live)
+- **Why:** the ads and the search-engine data (JSON-LD, `og:price`) show the setting price, while shoppers see "From" (setting + cheapest lab diamond), 9-28% more. Google compares ads with the JSON-LD and automatic price updates are on, so feed prices must not be raised before the JSON-LD is live.
+- **Theme copy** `216363368779` "Ring hidden price (Claude) - test", duplicated from live `208720036171` on 30 Dec. Three files differ: new `snippets/as-ring-structured-data.liquid`, one line in `sections/main-product.liquid`, the `og:price` part of `snippets/meta-tags.liquid`. Live is edited by others too: apply these three changes to live instead of publishing an old copy.
+- **Data:** shop metafield `andersson.ring_diamond_from` (json, cents per currency and shape). Written by `build/price-sync/diamond_mins.js` + `set_diamond_from.py`. **No daily schedule yet**: it must run daily once this is live, and `sync.py` with it.
+- **QC 30 Dec** (`build/theme-hidden-price/qc.js`): 51 rings, 2,989 variants, SE and DE all correct; all other product data identical to live; earrings unchanged; hidden = visible on 11 pages opened in a browser.
+- **After go-live (each needs the owner's OK):** a few rings first in the feed (price + title + description, which now says "setting only"), wait for Google to accept, then the rest.
+- **Google Ads 20-30 Dec:** 507 clicks, 2,964 kr, 3 add to carts, 0 sales. Bids and budgets unchanged.
+
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |
 |---|---|---|
