@@ -9,5 +9,5 @@ git add -A bfcm26 CLAUDE.md
 git diff --cached --quiet && { echo "sync: nothing to commit"; exit 0; }
 git commit -qm "$1
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01LtGMNmy7hV4kZNsS3Vsb6Q" && (git push -q origin $B || (git pull -q --rebase origin $B && git push -q origin $B)) && echo "sync: $(git log --oneline -1)"
