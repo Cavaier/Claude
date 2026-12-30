@@ -35,13 +35,18 @@ def http(tok, method, url, body=None):
     raise RuntimeError("retries exhausted " + url)
 
 def mc_products(tok):
-    out, page = [], None
+    """Every product, one at a time and only the fields used here (there are about 75,000, so keep memory low)."""
+    page = None
     while True:
         q = {"pageSize": 1000}
         if page: q["pageToken"] = page
         r = http(tok, "GET", f"https://merchantapi.googleapis.com/products/v1/accounts/{MC}/products?" + urllib.parse.urlencode(q))
-        out += r.get("products", []); page = r.get("nextPageToken")
-        if not page: return out
+        for p in r.get("products", []):
+            a = p["productAttributes"]
+            yield {"name": p["name"], "offerId": p["offerId"], "feedLabel": p.get("feedLabel", ""), "contentLanguage": p.get("contentLanguage"),
+                   "productAttributes": {k: a.get(k) for k in ("title", "description", "price")}}
+        page = r.get("nextPageToken")
+        if not page: return
 
 
 def from_cents(setting_cents, dia_min, m):   # still used by the older QC scripts
@@ -79,6 +84,7 @@ def main():
         if b is not None and d is not None: up["title"], up["description"] = titles.title(lang, b, metal, shape), d; n["title"] += 1
         elif not (a.get("title") or "").startswith(titles.title(lang, "x", metal, shape).split(" – ")[0]): n["no_title_match"] += 1
         if up: plan.append((p["name"].split("/products/")[1], up))
+    if len(only) == len(MARKET_OF) and n["rings"] < 50000: raise SystemExit(f"only {n['rings']} ring ads found - nothing sent")
     plan.sort(key=lambda x: ("~SEK_" not in x[0], "~EUR_" not in x[0] or "~de~" not in x[0]))
     if limit: plan = plan[:limit]
     print(json.dumps({"to_update": len(plan), **n}), flush=True)

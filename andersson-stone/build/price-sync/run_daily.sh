@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Daily ring price update (approved by the owner 30 Dec 2026; see HANDOFF.md). Needs GOOGLE_ADS_* and ANDERSSON_* env vars.
+# Ring price update, run every 3 hours on Railway by job.sh (approved by the owner 30 Dec 2026; see HANDOFF.md). Needs GOOGLE_ADS_* and ANDERSSON_* env vars.
 # Hidden page price (shop metafield) and Google ad prices come from the same readings. Exit 0 = all fine.
 # Usage: run_daily.sh <workdir>
 set -euo pipefail
