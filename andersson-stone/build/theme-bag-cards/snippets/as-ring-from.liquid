@@ -1,0 +1,27 @@
+{%- comment -%}
+  Cents to add to a ring setting so it becomes the "from" price its product page shows: the cheapest lab-grown
+  diamond for the variant's shape (shop metafield andersson.ring_diamond_from, refreshed every few hours).
+  Prints 0 for products that aren't ring settings and when no diamond price is known. Accepts: product
+{%- endcomment -%}
+{%- liquid
+  assign arf_add = 0
+  assign arf_type = product.type | downcase
+  if arf_type == 'setting'
+    assign arf_from = shop.metafields.andersson.ring_diamond_from.value[cart.currency.iso_code]
+    assign arf_v = product.selected_or_first_available_variant
+    if arf_from and arf_v
+      for o in product.options_with_values
+        assign arf_i = forloop.index0
+        capture arf_name
+          render 'as-opt-en', v: o.name
+        endcapture
+        assign arf_name = arf_name | strip | downcase
+        if arf_name == 'shape' or o.name == 'Shape'
+          assign arf_shape = arf_v.options[arf_i] | downcase
+          assign arf_add = arf_from[arf_shape] | default: 0
+        endif
+      endfor
+    endif
+  endif
+  echo arf_add
+-%}

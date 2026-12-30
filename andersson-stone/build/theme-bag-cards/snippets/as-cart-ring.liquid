@@ -1,0 +1,117 @@
+{%- comment -%}
+  A finished ring in the bag, in the visitor's language. The bag line is a one-off product with an English name;
+  the ring it was built from is found through the line's hidden properties (_detail_page_url, _as_item).
+  Prints nothing for other products, or when the ring can't be found: the caller then shows the line as usual.
+  Accepts: item, part ("title", "url", "details" or "details_short": values only, for the narrow bag drawer)
+{%- endcomment -%}
+{%- liquid
+  assign acr_vid = item.properties['_as_item'] | append: ''
+  assign acr_page = item.properties['_detail_page_url'] | append: ''
+  assign acr_v = nil
+  if acr_vid != '' and acr_page contains '/products/'
+    assign acr_handle = acr_page | split: '/products/' | last | split: '?' | first | split: '/' | first
+    assign acr_p = all_products[acr_handle]
+    for v in acr_p.variants
+      assign acr_id = v.id | append: ''
+      if acr_id == acr_vid
+        assign acr_v = v
+        break
+      endif
+    endfor
+  endif
+  if acr_v
+    case part
+      when 'title'
+        echo acr_p.title | escape
+      when 'url'
+        echo acr_p.url | append: '?variant=' | append: acr_vid
+    endcase
+  endif
+-%}
+{%- if acr_v and part contains 'details' -%}
+  {%- liquid
+    assign acr_metal = ''
+    assign acr_shape = ''
+    for o in acr_v.options
+      assign acr_o = o | downcase
+      if acr_o contains 'gold' or acr_o contains 'platinum' or acr_o contains 'guld' or forloop.index0 == 0
+        assign acr_metal = o
+      else
+        assign acr_shape = o
+      endif
+    endfor
+    assign acr_low = acr_metal | downcase
+    capture acr_metal_t
+      if acr_low contains 'platinum'
+        assign acr_num = acr_low | split: ' ' | first | plus: 0
+        if acr_num > 0
+          echo acr_num | append: ' '
+        endif
+        echo 'as.metal.platinum' | t
+      else
+        render 'as-metal-name', value: acr_metal
+      endif
+    endcapture
+    capture acr_shape_t
+      render 'as-shape-name', shape: acr_shape
+    endcapture
+
+    assign acr_dia = item.properties['_Diamond'] | append: ''
+    if acr_dia == ''
+      for pr in item.properties
+        assign acr_pv = pr.last | append: ''
+        if acr_pv contains ' Diamond' and acr_pv contains 'ct '
+          assign acr_dia = acr_pv
+        endif
+      endfor
+    endif
+    assign acr_dia_t = ''
+    if acr_dia contains 'ct '
+      assign acr_ct = acr_dia | split: 'ct ' | first | strip
+      capture acr_ct_t
+        render 'as-num', n: acr_ct
+      endcapture
+      if acr_dia contains 'Lab'
+        assign acr_kind = 'as.ring.detail_lab' | t
+      else
+        assign acr_kind = 'as.ring.detail_nat' | t
+      endif
+      assign acr_dia_t = acr_kind | append: ', ' | append: acr_ct_t | append: ' ct ' | append: acr_shape_t
+    endif
+
+    assign acr_size = item.properties['_Ring Size'] | append: '' | split: '.' | first
+    assign acr_size_t = ''
+    if acr_size != ''
+      assign acr_quarters = acr_size | times: 4.0 | divided_by: 3.14159265 | round
+      assign acr_mm = acr_quarters | divided_by: 4.0
+      assign acr_mm_int = acr_quarters | modulo: 4
+      if acr_mm_int == 0
+        assign acr_mm = acr_quarters | divided_by: 4
+      endif
+      capture acr_mm_t
+        render 'as-num', n: acr_mm
+      endcapture
+      assign acr_size_t = 'EU ' | append: acr_size | append: ' · Ø ' | append: acr_mm_t | append: ' mm'
+    endif
+    assign acr_hide = ''
+    if part == 'details_short'
+      assign acr_hide = 'visually-hidden'
+    endif
+  -%}
+  <div class="product-option">
+    <dt class="{{ acr_hide }}">{% render 'as-option-name', name: 'Metal' %}:</dt>
+    <dd>{{ acr_metal_t | strip }}</dd>
+  </div>
+  {%- if acr_dia_t != '' -%}
+    <div class="product-option">
+      <dt class="{{ acr_hide }}">{{ 'as.ring.centre_diamond' | t }}:</dt>
+      <dd>{{ acr_dia_t }}</dd>
+    </div>
+  {%- endif -%}
+  {%- if acr_size_t != '' -%}
+    <div class="product-option">
+      <dt>{{ 'as.ring.ring_size' | t }}:</dt>
+      <dd>{{ acr_size_t }}</dd>
+    </div>
+  {%- endif -%}
+{%- endif -%}
