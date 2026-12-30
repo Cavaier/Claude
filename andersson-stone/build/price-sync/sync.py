@@ -1,10 +1,9 @@
-"""Ring price sync: make every ring's Google price equal the ring page's "From" price
-(setting price in that market + cheapest in-stock lab diamond for the shape, converted
-exactly like assets/as-ring.js does). Only changed prices are written, into the
-supplemental data source, so titles and other fixes stay untouched.
+"""Ring ads: price = the ring page's "From" price (setting + cheapest lab diamond for the shape), the same
+numbers the ring pages' search-engine data uses. Writes to the supplemental source only what changed.
+Ads still on the 18 Dec "setting only" titles also get the new title and description (titles.py).
 
-Usage: python3 sync.py <collect.json> <workdir> [--dry-run]
-"""
+Usage: python3 sync.py <diamond_mins.json> <settings.json> <workdir> [--dry-run] [--only=SEK,EUR] [--limit=N] [--tolerance=0.003]
+Prices within the tolerance of the current one are left alone (exchange rates move a little every day)."""
 import json, sys, os, time, threading, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -44,59 +43,62 @@ def mc_products(tok):
         out += r.get("products", []); page = r.get("nextPageToken")
         if not page: return out
 
-def from_cents(setting_cents, dia_min, m):
-    """Same arithmetic as Ring.prototype.renderPrice: sp + Math.round(mLab * factor * 100)."""
-    if not dia_min: return setting_cents                      # no diamond found -> page shows the setting price
-    factor = m["rate"] * m["proxyFactor"]
-    return setting_cents + int(round(dia_min * factor * 100 + 1e-9))
+
+def from_cents(setting_cents, dia_min, m):   # still used by the older QC scripts
+    if not dia_min: return setting_cents
+    return setting_cents + int(round(dia_min * m["rate"] * m["proxyFactor"] * 100 + 1e-9))
+
+def cached(path):
+    """Products from an earlier dump (one JSON per line: name, offerId, feedLabel, contentLanguage, title, description, price)."""
+    for l in open(path):
+        p = json.loads(l); p["productAttributes"] = {k: p.get(k) for k in ("title", "description", "price")}; yield p
 
 def main():
-    cj, work = sys.argv[1], sys.argv[2]; dry = "--dry-run" in sys.argv
-    C = json.load(open(cj))
-    # --- safety checks on the collected data
-    assert set(C["markets"]) == set(MARKET_OF.values()), "markets missing"
-    assert sum(1 for v in C["mins"].values() if v) >= 8, "too few diamond minimums - diamond app may be down"
-    for c, m in C["markets"].items():
-        assert len(m["variants"]) >= 2500, f"{c}: only {len(m['variants'])} variants read"
-    tok = Tok()
-    prods = mc_products(tok)
-    plan, skipped = [], {"not_ring": 0, "no_market_price": 0}
+    import titles
+    pos = [a for a in sys.argv[1:] if not a.startswith("--")]
+    opt = dict((a[2:].split("=") + [True])[:2] for a in sys.argv[1:] if a.startswith("--"))
+    D, ST, work = json.load(open(pos[0]))["value"], json.load(open(pos[1])), pos[2]
+    only = opt["only"].split(",") if "only" in opt else list(MARKET_OF)
+    tol, limit = float(opt.get("tolerance", 0)), int(opt.get("limit", 0))
+    for c in MARKET_OF:
+        assert len(D.get(c, {})) == 10, f"{c}: a diamond price is missing"
+        assert len(ST.get(c, {})) >= 2500, f"{c}: only {len(ST.get(c, {}))} setting prices"
+    tok = Tok(); prods = cached(opt["cache"]) if "cache" in opt else mc_products(tok); plan = []; n = {"rings": 0, "price": 0, "title": 0, "no_title_match": 0}
     for p in prods:
-        fl = p.get("feedLabel", ""); cur = fl.split("_")[0]
-        if cur not in MARKET_OF or "_" not in fl: continue
-        vid = p["offerId"].rsplit("_", 1)[-1]
-        m = C["markets"][MARKET_OF[cur]]
-        v = m["variants"].get(vid)
-        if v is None:
-            skipped["not_ring"] += 1; continue
-        shape = v["options"][1] if len(v["options"]) > 1 else None
-        want = from_cents(v["price"], (C["mins"].get(shape) or {}).get("price"), m)
-        if not (v["price"] <= want <= v["price"] * 2): raise SystemExit(f"implausible price {p['name']} {want}")
-        have = p["productAttributes"].get("price", {})
-        want_micros = str(want * 10000)
-        if have.get("amountMicros") != want_micros or have.get("currencyCode") != m["currency"]:
-            plan.append((p["name"].split("/products/")[1], {"amountMicros": want_micros, "currencyCode": m["currency"]},
-                         have.get("amountMicros")))
-    rings = sum(1 for p in prods if p["offerId"].rsplit("_", 1)[-1] in C["markets"]["DE"]["variants"] and "_" in p.get("feedLabel", ""))
-    summary = {"at": time.strftime("%Y-%m-%d %H:%M:%S"), "ring_items": rings, "to_update": len(plan), "skipped": skipped, "dry_run": dry}
-    json.dump({"summary": summary, "plan": plan}, open(os.path.join(work, "sync_plan.json"), "w"))
-    print(json.dumps(summary), flush=True)
-    if dry or not plan: return
-    ok, errs, l = [0], [], threading.Lock()
+        cur = p.get("feedLabel", "").split("_")[0]
+        if "_" not in p.get("feedLabel", "") or cur not in only: continue
+        v = ST[cur].get(p["offerId"].rsplit("_", 1)[-1])
+        if v is None: continue
+        n["rings"] += 1; price, metal, shape, _ = v; a = p["productAttributes"]; lang = p["contentLanguage"]
+        want = price + D[cur][shape.lower()]
+        if not price < want <= price * 2: raise SystemExit(f"implausible price {p['name']} {price} {want}")
+        have = int((a.get("price") or {}).get("amountMicros") or 0); up = {}
+        if (a.get("price") or {}).get("currencyCode") != cur or abs(have - want * 10000) > max(tol * want * 10000, 0):
+            up["price"] = {"amountMicros": str(want * 10000), "currencyCode": cur}; n["price"] += 1
+        b = titles.base(lang, a.get("title") or "", metal, shape); d = titles.description(lang, a.get("description") or "")
+        if b is not None and d is not None: up["title"], up["description"] = titles.title(lang, b, metal, shape), d; n["title"] += 1
+        elif not (a.get("title") or "").startswith(titles.title(lang, "x", metal, shape).split(" – ")[0]): n["no_title_match"] += 1
+        if up: plan.append((p["name"].split("/products/")[1], up))
+    plan.sort(key=lambda x: ("~SEK_" not in x[0], "~EUR_" not in x[0] or "~de~" not in x[0]))
+    if limit: plan = plan[:limit]
+    print(json.dumps({"to_update": len(plan), **n}), flush=True)
+    json.dump(plan, open(os.path.join(work, "sync_plan.json"), "w"), ensure_ascii=False)
+    if "dry-run" in opt or not plan: return
+    ok, errs, l, t0 = [0], [], threading.Lock(), time.time()
     def one(item):
-        pid, price, _ = item
+        pid, up = item
         url = (f"https://merchantapi.googleapis.com/products/v1/accounts/{MC}/productInputs/{urllib.parse.quote(pid, safe='~')}?"
-               + urllib.parse.urlencode({"updateMask": "productAttributes.price", "dataSource": SUPP}))
+               + urllib.parse.urlencode({"updateMask": ",".join("productAttributes." + k for k in up), "dataSource": SUPP}))
         try:
-            http(tok, "PATCH", url, {"productAttributes": {"price": price}})
-            with l: ok[0] += 1
+            http(tok, "PATCH", url, {"productAttributes": up})
+            with l:
+                ok[0] += 1
+                if ok[0] % 2000 == 0: print(ok[0], round(time.time() - t0), "s", flush=True)
         except Exception as e:
             with l: errs.append((pid, str(e)[:200]))
     with ThreadPoolExecutor(10) as ex: list(ex.map(one, plan))
-    summary.update(updated=ok[0], errors=len(errs))
-    json.dump({"summary": summary, "errors": errs[:50]}, open(os.path.join(work, "sync_result.json"), "w"))
-    print(json.dumps(summary), flush=True)
-    if errs: print("first errors:", errs[:3]); sys.exit(2)
+    print(json.dumps({"updated": ok[0], "errors": len(errs), "first": errs[:3], "seconds": round(time.time() - t0)}), flush=True)
+    if errs: sys.exit(2)
 
 if __name__ == "__main__":
     main()

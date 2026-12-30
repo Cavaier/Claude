@@ -1,0 +1,18 @@
+  {%- liquid
+    assign og_price = product.price
+    assign og_type_product = product.type | downcase
+    if og_type_product == 'setting'
+      assign og_from = shop.metafields.andersson.ring_diamond_from.value[cart.currency.iso_code]
+      assign og_variant = product.selected_or_first_available_variant
+      for o in product.options
+        assign on = o | downcase
+        if on == 'shape'
+          assign og_shape = og_variant.options[forloop.index0] | downcase
+          if og_from[og_shape]
+            assign og_price = og_variant.price | plus: og_from[og_shape]
+          endif
+        endif
+      endfor
+    endif
+  -%}
+  <meta property="og:price:amount" content="{{ og_price | money_without_currency | strip_html }}">

@@ -94,7 +94,7 @@ Read this first when continuing Andersson Stone work in a new session or channel
 - **Autofeed** (website crawl, data source `10801508425`) switched off. It only created duplicate free listings without prices.
 - **Return policies** were recreated (with the owner's OK) as 30 days after delivery, NEW items only, label download-and-print, free return shipping: SE `9656192821` and the 93-country policy `9657692058`. They replace the old `8393131736` / `8397598565`, which had an empty return window.
 
-## Ring prices: website "From" price, no Google sync (decided 20 Dec, option B)
+## Ring prices: website "From" price, no Google sync (decided 20 Dec, option B) – SUPERSEDED 30 Dec, see below
 - **Owner's decision ("do B for now"):** no daily price sync. Google shows each ring's **setting price**, as the Shopify app sends it. The ring page shows the live "From" price (setting + cheapest lab diamond), read straight from the diamond selector in the visitor's own currency.
   - Revisit once sales come in. The sync code below still works if the owner wants Google to show "From" prices later.
 - **Undone 20 Dec:**
@@ -137,13 +137,15 @@ Read this first when continuing Andersson Stone work in a new session or channel
   - The Google price would equal the page "From" price: setting price + `round(cheapest lab diamond × Shopify.currency.rate × diamond-app factor × 100)`.
   - A full run takes about 35 minutes.
 
-## Hidden "from" price on ring pages (built 30 Dec on a theme copy, NOT live)
-- **Why:** the ads and the search-engine data (JSON-LD, `og:price`) show the setting price, while shoppers see "From" (setting + cheapest lab diamond), 9-28% more. Google compares ads with the JSON-LD and automatic price updates are on, so feed prices must not be raised before the JSON-LD is live.
-- **Theme copy** `216363368779` "Ring hidden price (Claude) - test", duplicated from live `208720036171` on 30 Dec. Three files differ: new `snippets/as-ring-structured-data.liquid`, one line in `sections/main-product.liquid`, the `og:price` part of `snippets/meta-tags.liquid`. Live is edited by others too: apply these three changes to live instead of publishing an old copy.
-- **Data:** shop metafield `andersson.ring_diamond_from` (json, cents per currency and shape). Written by `build/price-sync/diamond_mins.js` + `set_diamond_from.py`. **No daily schedule yet**: it must run daily once this is live, and `sync.py` with it.
-- **QC 30 Dec** (`build/theme-hidden-price/qc.js`): 51 rings, 2,989 variants, SE and DE all correct; all other product data identical to live; earrings unchanged; hidden = visible on 11 pages opened in a browser.
-- **After go-live (each needs the owner's OK):** a few rings first in the feed (price + title + description, which now says "setting only"), wait for Google to accept, then the rest.
-- **Google Ads 20-30 Dec:** 507 clicks, 2,964 kr, 3 add to carts, 0 sales. Bids and budgets unchanged.
+## Ring ads and pages use the full "from" price (LIVE since 30 Dec 2026, owner approved)
+Replaces the 20 Dec "option B" (setting price in the ads).
+- **Price everywhere** = setting price + cheapest lab diamond for the shape. Page, hidden search-engine data and Google feed come from the same readings.
+- **Theme** (live `208720036171`): new `snippets/as-ring-structured-data.liquid`, one line in `sections/main-product.liquid`, the `og:price` part of `snippets/meta-tags.liquid`. Applied with `build/theme-hidden-price/apply.py`, which edits the theme's current files. If the live theme is replaced, run it on the new theme too, or the hidden price falls back to the setting price and Google will see a mismatch. Theme copy used for testing: `216363368779`.
+- **Diamond prices:** shop metafield `andersson.ring_diamond_from` (json, cents per currency and shape).
+- **Google feed:** supplemental source `10805778141`, all 22 country/language feeds, 65,758 ring items: price, title ("Förlovningsring med oval labbodlad diamant, 14K gult guld – ...") and description (`build/price-sync/titles.py`). Labels and product types unchanged, so the bids are too.
+- **Daily update:** `build/price-sync/run_daily.sh <workdir>`; the last line must be `DAILY UPDATE OK`. Price moves under 0.3% are not rewritten in the feed.
+- **To undo:** put back `{{ product | structured_data }}` in the theme and clear the feed prices (`clear_prices.py` clears prices only, and needs the old `collect.js` output; titles would need the old wording from `build/feed/`).
+- **Google Ads 20-30 Dec, before the change:** 507 clicks, 2,964 kr, 3 add to carts, 0 sales. Bids and budgets unchanged.
 
 ## Margins (buy-in, SEK, median per variant)
 | Category | Margin excl. VAT | Break-even ROAS |

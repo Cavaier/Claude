@@ -1,34 +1,24 @@
-import sys,json
-sys.path.insert(0,'/home/user/Claude/andersson-stone/build/price-sync')
+"""Apply the hidden from-price change to a theme, editing the theme's current files in place.
+Usage: python3 apply.py <theme id> <backup dir>   (saves the old files first; refuses if the expected code isn't there)"""
+import sys, os, json
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, "..", "price-sync"))
 from sh import gql
-T='gid://shopify/OnlineStoreTheme/216363368779';B='/home/user/Claude/andersson-stone/build/theme-hidden-price/'
-t=gql('query($i:ID!){theme(id:$i){role processing files(filenames:["sections/main-product.liquid","snippets/meta-tags.liquid"]){nodes{filename body{... on OnlineStoreThemeFileBodyText{content}}}}}}',{'i':T})['data']['theme'];print(t['role'],t['processing'],len(t['files']['nodes']))
-assert t['role']=='UNPUBLISHED' and not t['processing']
-L=json.load(open('/tmp/claude-0/s/216622483979/scratchpad/live.json'))
-a='<script type="application/ld+json">\n      {{ product | structured_data }}\n    </script>'
-m=L['sections/main-product.liquid'];assert m.count(a)==1
-m=m.replace(a,'<script type="application/ld+json">\n      {% if as_is_ring %}{% render \'as-ring-structured-data\', product: product %}{% else %}{{ product | structured_data }}{% endif %}\n    </script>')
-g=L['snippets/meta-tags.liquid'];b='  <meta property="og:price:amount" content="{{ product.price | money_without_currency | strip_html }}">';assert g.count(b)==1
-g=g.replace(b,'''  {%- liquid
-    assign og_price = product.price
-    assign og_type_product = product.type | downcase
-    if og_type_product == 'setting'
-      assign og_from = shop.metafields.andersson.ring_diamond_from.value[cart.currency.iso_code]
-      assign og_variant = product.selected_or_first_available_variant
-      for o in product.options
-        assign on = o | downcase
-        if on == 'shape'
-          assign og_shape = og_variant.options[forloop.index0] | downcase
-          if og_from[og_shape]
-            assign og_price = og_variant.price | plus: og_from[og_shape]
-          endif
-        endif
-      endfor
-    endif
-  -%}
-  <meta property="og:price:amount" content="{{ og_price | money_without_currency | strip_html }}">''')
-s=open(B+'snippets/as-ring-structured-data.liquid').read()
-files={'snippets/as-ring-structured-data.liquid':s,'sections/main-product.liquid':m,'snippets/meta-tags.liquid':g}
-for n in t['files']['nodes']:
-    if '--force' not in sys.argv: assert n['body']['content']==L[n['filename']],n['filename']
-print(gql('mutation($t:ID!,$f:[OnlineStoreThemeFilesUpsertFileInput!]!){themeFilesUpsert(themeId:$t,files:$f){upsertedThemeFiles{filename} userErrors{filename message}}}',{'t':T,'f':[{'filename':k,'body':{'type':'TEXT','value':v}} for k,v in files.items()]})['data'])
+T = "gid://shopify/OnlineStoreTheme/" + sys.argv[1]; BK = sys.argv[2]; os.makedirs(BK, exist_ok=True)
+N = ["sections/main-product.liquid", "snippets/meta-tags.liquid"]
+def read(names):
+    r = gql('query($i:ID!,$n:[String!]){theme(id:$i){name role files(filenames:$n){nodes{filename body{... on OnlineStoreThemeFileBodyText{content}}}}}}', {"i": T, "n": names})["data"]["theme"]
+    print(r["name"], r["role"]); return {f["filename"]: f["body"]["content"] for f in r["files"]["nodes"]}
+F = read(N)
+for k, v in F.items(): open(os.path.join(BK, k.replace("/", "__")), "w").write(v)
+a = '<script type="application/ld+json">\n      {{ product | structured_data }}\n    </script>'
+b = '  <meta property="og:price:amount" content="{{ product.price | money_without_currency | strip_html }}">'
+m, g = F[N[0]], F[N[1]]
+assert m.count(a) == 1 and g.count(b) == 1 and "as_is_ring" in m, "theme code differs - nothing changed"
+m = m.replace(a, '<script type="application/ld+json">\n      {% if as_is_ring %}{% render \'as-ring-structured-data\', product: product %}{% else %}{{ product | structured_data }}{% endif %}\n    </script>')
+g = g.replace(b, open(os.path.join(H, "og-price.liquid")).read().rstrip("\n"))
+new = {"snippets/as-ring-structured-data.liquid": open(os.path.join(H, "snippets/as-ring-structured-data.liquid")).read(), N[0]: m, N[1]: g}
+for k in new:   # the new snippet first, then the files that use it
+    r = gql('mutation($t:ID!,$f:[OnlineStoreThemeFilesUpsertFileInput!]!){themeFilesUpsert(themeId:$t,files:$f){upsertedThemeFiles{filename} userErrors{filename message}}}',
+            {"t": T, "f": [{"filename": k, "body": {"type": "TEXT", "value": new[k]}}]})
+    print(json.dumps(r.get("data") or r)); assert not r["data"]["themeFilesUpsert"]["userErrors"]
+back = read(list(new)); print("read back identical:", all(back[k] == new[k] for k in new))
