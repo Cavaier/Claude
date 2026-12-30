@@ -1,0 +1,17 @@
+const {chromium}=require('playwright'),fs=require('fs');const R='/home/user/Claude/bfcm26/brand/';
+const C=JSON.parse(fs.readFileSync('cards.json')).filter(c=>!process.argv[2]||process.argv[2].split(',').includes(c.f.slice(0,2)));
+const lg=k=>'data:image/svg+xml;base64,'+fs.readFileSync(R+`cavaier-logo-${k}.svg`).toString('base64');const LG={W:lg('white'),w:lg('white'),d:lg('black')};
+const H='<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet"><style>*{margin:0}body{width:1080px;height:1920px;position:relative;background:transparent;font-family:Figtree}#t{position:absolute;text-transform:uppercase;letter-spacing:.04em;line-height:1.16;white-space:nowrap}#t img{display:block;width:200px;margin-top:44px}</style><div id="t"></div>';
+(async()=>{fs.mkdirSync('card',{recursive:true});const b=await chromium.launch();let rep=[];
+const work=async(q)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});await p.setContent(H);await p.waitForLoadState('networkidle');
+ for(let c;c=q.pop();){const [al,x,y,mw,col]=c.z;
+  const r=await p.evaluate(async([c,al,x,y,mw,col,lg])=>{const t=document.getElementById('t');t.innerHTML=`<div id=h style="display:inline-block">${c.t}</div>`+(c.logo?`<img src="${lg}" ${al=='r'?'style="margin-left:auto"':''}>`:'');
+   t.style.cssText=`top:${y}px;${al=='r'?'right':'left'}:${x}px;text-align:${al=='r'?'right':'left'};color:${col!='d'?'#fff':'#141414'};font-weight:${col=='W'?500:col=='w'?400:300}`;
+   t.querySelectorAll('b').forEach(e=>e.style.fontWeight=col=='W'?600:col=='w'?500:400);
+   await document.fonts.load('300 40px Figtree');await document.fonts.load('400 40px Figtree');await document.fonts.load('500 40px Figtree');await document.fonts.ready;
+   let s=c.logo?50:58;const h=document.getElementById('h');do{h.style.fontSize=s+'px';if(h.getBoundingClientRect().width<=mw)break;s--}while(s>24);
+   await Promise.all([...t.querySelectorAll('img')].map(i=>i.decode()));let q=t.getBoundingClientRect();if(q.bottom>1536){t.style.top=(y-(q.bottom-1536))+'px';q=t.getBoundingClientRect()}return [s,Math.round(q.left),Math.round(q.top),Math.round(q.right),Math.round(q.bottom)]},[c,al,x,y,mw,col,LG[col]]);
+  rep.push([c.f,...r]);await p.screenshot({path:`card/${c.f}.png`,omitBackground:true})}};
+const q=[...C];await Promise.all([work(q),work(q),work(q)]);await b.close();
+fs.writeFileSync('cards_rep.json',JSON.stringify(rep));
+console.log(rep.length,'small:',rep.filter(r=>r[1]<38).map(r=>r[0]+':'+r[1]).join(' '),'| low:',rep.filter(r=>r[5]>1536||r[3]<270).map(r=>r[0]+':'+r[5]).join(' '))})();
