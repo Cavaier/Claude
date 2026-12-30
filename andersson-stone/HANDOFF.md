@@ -148,8 +148,8 @@ Replaces the 20 Dec "option B" (setting price in the ads).
 - **To undo:** put back `{{ product | structured_data }}` in the theme and clear the feed prices (`clear_prices.py` clears prices only, and needs the old `collect.js` output; titles would need the old wording from `build/feed/`).
 - **Google Ads 20-30 Dec, before the change:** 507 clicks, 2,964 kr, 3 add to carts, 0 sales. Bids and budgets unchanged.
 
-## Bag text and card prices for rings (built 30-31 Dec on a theme copy, NOT live)
-- **Theme copy** `216422056267` "Bag text and card prices (Claude) - test", from live on 30 Dec. Apply to live with `build/theme-bag-cards/apply.py <theme> <backup dir>` (edits the current files in place).
+## Bag text and card prices for rings (LIVE since 30 Dec)
+- **Applied to live** `208720036171` on 30 Dec; test copy: `216422056267` "Bag text and card prices (Claude) - test", from live on 30 Dec. Apply to live with `build/theme-bag-cards/apply.py <theme> <backup dir>` (edits the current files in place).
 - **Bag, bag popup, cart page:** rings show the ring's own name, metal, diamond and size in the visitor's language instead of "Completed Ring (Europe Size ..)" (`snippets/as-cart-ring.liquid`, finds the ring through `_detail_page_url` + `_as_item`).
 - **Checkout and order:** the visible ring details are translated in `as-ring.js`; English originals are kept as hidden properties `_Setting` (handle), `_Variant`, `_Diamond`. The line title "Completed Ring ..." and the two items under it come from the diamond app and stay English until the shop's own diamond service is live.
 - **Cards:** `snippets/price.liquid` adds the cheapest lab diamond (`snippets/as-ring-from.liquid`, metafield `andersson.ring_diamond_from`) for the variant the ring page opens with; whole units where the currency shows no decimals. Sorting and the price filter in collections still use the setting price (Shopify).
