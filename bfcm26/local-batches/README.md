@@ -1,6 +1,6 @@
 # Localized evergreen batches W506–W508 and M551–M553 (Dec 30, 2026)
 
-18 Frame Method videos (9 s, 1080×1920, real 3.3–4x slow motion), cut only from Women Session 13 and Men Session 3. Evergreen, no offer. Status: waiting for Eli's approval on Frame.io; nothing is in the ad accounts yet.
+18 Frame Method videos (9 s, 1080×1920, real 3.3–4x slow motion), cut only from Women Session 13 and Men Session 3. Evergreen, no offer. Uploaded to Frame.io Dec 31 (108 files). Status: waiting for Eli's approval on Frame.io; nothing is in the ad accounts yet.
 
 | Batch | Product | C1 | C2 | C3 |
 |---|---|---|---|---|
