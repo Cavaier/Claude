@@ -10,7 +10,7 @@ for v in ANDERSSON_CLIENT_ID ANDERSSON_CLIENT_SECRET GOOGLE_ADS_CLIENT_ID GOOGLE
 done
 for try in 1 2; do
   echo "Try $try, $(date -u +%FT%TZ)"
-  if timeout 1500 bash run_daily.sh "/tmp/work$try"; then exit 0; fi
+  if timeout 3000 bash run_daily.sh "/tmp/work$try"; then exit 0; fi
   echo "Try $try failed"; [ "$try" = 1 ] && sleep 90
 done
 echo "RING PRICE UPDATE FAILED"; exit 1
