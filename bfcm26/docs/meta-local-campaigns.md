@@ -49,3 +49,20 @@ New ad sets inside the same campaigns, same settings as W505/M550 (incremental a
 | BE | 120252702007500103 | 120252702007690103 |
 
 - Specs: `python3 bfcm26/local-batches/src/tof/specs.py bfcm26/local-batches/src/tof/W506-M551.json`, one `asyncadrequestsets` call per country. Videos uploaded once work in every account; covers are copied with `adimages` `copy_from`.
+
+## Added Dec 31, 2026: W507, W508, M552, M553 (TOF films, live)
+
+60 ads in the same campaigns, same settings. Not in FI, EU or US.
+
+| Country | W507 | W508 | M552 | M553 |
+|---|---|---|---|---|
+| SE | 120257588800700242 | 120257588800960242 | 120257588801090242 | 120257588801330242 |
+| NO | 120252588725680593 | 120252588725920593 | 120252588726170593 | 120252588726380593 |
+| PL | 120255549580350184 | 120255549580530184 | 120255549580750184 | 120255549580940184 |
+| NL | 120252702110680103 | 120252702110930103 | 120252702111170103 | 120252702111490103 |
+| BE | 120252702111780103 | 120252702112050103 | 120252702112320103 | 120252702112560103 |
+
+- Specs: `specs.py W507-M553.json` (same folder).
+- W506C2, W506C3 and M551C3 got new sound the same day (music lasts to the end). A live ad is changed with `POST <ad id>` and a full new `creative`; it keeps its id and stays switched on, and goes through review again.
+- **Music offsets:** `w-s13-tof` starts at 0 s, `m-s3-silver` at 3 s; later starts go silent before the film ends.
+- Many calls to one account in a row hit a rate limit (code 17): do the other countries first, then retry.
