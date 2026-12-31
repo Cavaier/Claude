@@ -4,6 +4,7 @@ Eli (Cavaier) makes Meta static and video ads on a canvas and drives the work wi
 
 ## Where things live
 - **Canvas:** "Cavaier Static Ads Lab", https://claude.ai/artifact/PWhEp18Jbd4yd9WMA2kZto (Design canvas). Files: `project/canvas.json` plus one `project/*.dc.html` per artboard. Keep the `<script src="./support.js"></script>` line. Assets are uploaded to the artifact and referenced as `/_blob/<id>`. Re-read `canvas.json` before editing, because Eli edits it too.
+- **Local ads canvas (from Dec 31, 2026):** "Cavaier Local Ads", https://claude.ai/artifact/18CTUsLSWHhNh7fANqw85L, backup in `bfcm26/canvas-local/`. The Static Ads Lab canvas is full (1 GB of assets), so new local batches go here. **Order (Eli): canvas for approval first, then Frame.io, then ads.**
 - **Repo:** `Cavaier/Claude`, branch `claude/focused-davinci-41clp5`. `bfcm26/canvas/` holds the canvas backup, `bfcm26/tools/` the scripts, `bfcm26/video/` the Seedance inputs, prompts, drafts, finals, ads and `tasks.json`, and `bfcm26/frame/<Batch>/{EN,no text}/` the files that went to Frame.io. Back up the canvas and push after every change.
 - **Language:** everything is in English: canvas, replies, ClickUp, deliverables.
 
@@ -43,6 +44,13 @@ Before making any new batch, always ask Eli which method to use, with one short 
   - Backup and push.
   - Delivery via "push to clickup and frame".
 - Frame Method, stills from video, video text and RAW session rules: read `bfcm26/docs/frame-method.md` before that kind of work.
+
+## Local-store and brand films (Eli, Dec 31, 2026)
+- **All TOF:** one calm slow-motion take (or 2–3 scenes), logo only at 200 px. No benefits, claims, questions or product lines ("cheesy MOF BOF angles").
+- **Font:** the website uses **Avenir Next**, not Figtree. Any text on a film must be Avenir Next, light. The font file is not in the repo: ask Eli for it, or stay logo only.
+- **Music:** only `w-s13-tof` (women) and `m-s3-silver` (men). Never beat-driven tracks (w414-*, m462-*, m463-*, m465-*, m480-*).
+- **Colour:** match Vacier's video ads: skin a deep warm brown, metal the brightest thing in frame, whites neutral-cool, no blown walls. Grade: `bfcm26/local-batches/src/tof/vac.py` (women, gamma 1.85) and `vacm.py` (men, 1.5–1.7).
+- **Scenes:** jewelry must shine; never dull or dark gold (C0158, C0159, C0160, C0396). No foam, waves over the metal, or fists by the sea.
 
 ## Workflow
 - **ClickUp is no longer used (Eli, Dec 28, 2026):** never create, read or update ClickUp tasks. Batches, naming and approvals happen in Frame.io only. This overrides every ClickUp step elsewhere in this file and in `bfcm26/docs/`.

@@ -1,3 +1,5 @@
+> **v1 (benefit copy, Figtree, beat music) was rejected by Eli on Dec 31, 2026.** The redo is TOF, logo only: films in `tof/`, scripts in `src/tof/`. W506 = W_gold, W_black, W_gold2. M551 = M_black, M_silver (C0076), M_sea (C0025). Waiting for approval on the canvas; W507, W508, M552, M553 follow in the same style.
+
 # Localized evergreen batches W506–W508 and M551–M553 (Dec 30, 2026)
 
 18 Frame Method videos (9 s, 1080×1920, real 3.3–4x slow motion), cut only from Women Session 13 and Men Session 3. Evergreen, no offer. Uploaded to Frame.io Dec 31 (108 files). Status: waiting for Eli's approval on Frame.io; nothing is in the ad accounts yet.

@@ -1,0 +1,3 @@
+const {chromium}=require('playwright'),fs=require('fs');const R='/home/user/Claude/bfcm26/brand/cavaier-logo-';
+const P={W_gold:['white',540,1480],W_black:['black',250,300],W_gold2:['white',540,1480],M_silver:['white',760,1480],M_black:['white',700,1480],M_sea:['white',540,300]};
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});for(const [k,[c,x,y]] of Object.entries(P)){await p.setContent(`<body style="margin:0;background:transparent"><img style="position:absolute;width:200px;left:${x-100}px;top:${y}px" src="data:image/svg+xml;base64,${fs.readFileSync(R+c+'.svg').toString('base64')}">`);await p.waitForTimeout(80);await p.screenshot({path:`lut/${k}.png`,omitBackground:true})}await b.close()})();

@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-31T00:15:00Z"
+ },
+ "title": "Cavaier Local Ads (SE NO PL NL BE)",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W506C1 · Gold stack, macro",
+   "is_interactive": true
+  },
+  "W506C2.dc.html": {
+   "x": 1160,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W506C2 · Black stack, linen",
+   "is_interactive": true
+  },
+  "W506C3.dc.html": {
+   "x": 2320,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W506C3 · Gold stack, shoulder",
+   "is_interactive": true
+  },
+  "M551C1.dc.html": {
+   "x": 0,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M551C1 · Black stack, macro",
+   "is_interactive": true
+  },
+  "M551C2.dc.html": {
+   "x": 1160,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M551C2 · Silver stack, black tee",
+   "is_interactive": true
+  },
+  "M551C3.dc.html": {
+   "x": 2320,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M551C3 · Black stack, sea behind",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "W506C2.dc.html",
+  "W506C3.dc.html",
+  "M551C1.dc.html",
+  "M551C2.dc.html",
+  "M551C3.dc.html"
+ ],
+ "notes": {
+  "w": {
+   "x": 0,
+   "y": -300,
+   "text": "WOMEN · W506",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "m": {
+   "x": 0,
+   "y": 2180,
+   "text": "MEN · M551",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "info": {
+   "x": -760,
+   "y": 0,
+   "w": 600,
+   "text": "FOR APPROVAL · 31 Dec\n\nNew direction for the local stores, all top of funnel.\n\n• One calm take in slow motion, 8.8 s\n• Logo only: no text, so no font and nothing to translate\n• Colour matched against Vacier's own video ads\n• Only the two music tracks you already approved\n\nTap the speaker on a video for sound. Comment on an ad to change it.\n\nWhen these are approved: W507, W508, M552 and M553 in the same style, then Frame.io."
+  }
+ },
+ "designSystems": []
+}
