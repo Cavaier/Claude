@@ -57,6 +57,102 @@
    "h": 1920,
    "title": "M551C3 · Black stack, sea behind",
    "is_interactive": true
+  },
+  "W507C1.dc.html": {
+   "x": 3880,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W507C1 · Gold stack, hand on knee",
+   "is_interactive": true
+  },
+  "W507C2.dc.html": {
+   "x": 5040,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W507C2 · Black stack, chin on hand",
+   "is_interactive": true
+  },
+  "W507C3.dc.html": {
+   "x": 6200,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W507C3 · Gold stack, sunlight",
+   "is_interactive": true
+  },
+  "W508C1.dc.html": {
+   "x": 7760,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W508C1 · Gold stack, soft light",
+   "is_interactive": true
+  },
+  "W508C2.dc.html": {
+   "x": 8920,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W508C2 · Black stack, linen",
+   "is_interactive": true
+  },
+  "W508C3.dc.html": {
+   "x": 10080,
+   "y": 0,
+   "w": 1080,
+   "h": 1920,
+   "title": "W508C3 · Black stack, skin",
+   "is_interactive": true
+  },
+  "M552C1.dc.html": {
+   "x": 3880,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M552C1 · Black stack, macro",
+   "is_interactive": true
+  },
+  "M552C2.dc.html": {
+   "x": 5040,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M552C2 · Silver stack, macro",
+   "is_interactive": true
+  },
+  "M552C3.dc.html": {
+   "x": 6200,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M552C3 · Black stack, portrait",
+   "is_interactive": true
+  },
+  "M553C1.dc.html": {
+   "x": 7760,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M553C1 · Black stack, close-up",
+   "is_interactive": true
+  },
+  "M553C2.dc.html": {
+   "x": 8920,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M553C2 · Silver stack, crossed arms",
+   "is_interactive": true
+  },
+  "M553C3.dc.html": {
+   "x": 10080,
+   "y": 2480,
+   "w": 1080,
+   "h": 1920,
+   "title": "M553C3 · Black stack, crossed arms",
+   "is_interactive": true
   }
  },
  "order": [
@@ -65,20 +161,32 @@
   "W506C3.dc.html",
   "M551C1.dc.html",
   "M551C2.dc.html",
-  "M551C3.dc.html"
+  "M551C3.dc.html",
+  "W507C1.dc.html",
+  "W507C2.dc.html",
+  "W507C3.dc.html",
+  "W508C1.dc.html",
+  "W508C2.dc.html",
+  "W508C3.dc.html",
+  "M552C1.dc.html",
+  "M552C2.dc.html",
+  "M552C3.dc.html",
+  "M553C1.dc.html",
+  "M553C2.dc.html",
+  "M553C3.dc.html"
  ],
  "notes": {
   "w": {
    "x": 0,
    "y": -300,
-   "text": "WOMEN · W506",
+   "text": "WOMEN · W506 · LIVE",
    "kind": "title1",
    "maxW": 3400
   },
   "m": {
    "x": 0,
    "y": 2180,
-   "text": "MEN · M551",
+   "text": "MEN · M551 · LIVE",
    "kind": "title1",
    "maxW": 3400
   },
@@ -86,7 +194,35 @@
    "x": -760,
    "y": 0,
    "w": 600,
-   "text": "FOR APPROVAL · 31 Dec\n\nNew direction for the local stores, all top of funnel.\n\n• One calm take in slow motion, 8.8 s\n• Logo only: no text, so no font and nothing to translate\n• Colour matched against Vacier's own video ads\n• Only the two music tracks you already approved\n\nTap the speaker on a video for sound. Comment on an ad to change it.\n\nWhen these are approved: W507, W508, M552 and M553 in the same style, then Frame.io."
+   "text": "LOCAL STORES · 31 Dec\n\nLIVE in SE, NO, PL, NL and BE: W506 and M551.\n\nFOR APPROVAL: W507, W508, M552 and M553. Same look as the approved ones.\n\n• One calm take in slow motion, 8.8 s\n• Logo only\n• Every scene is new\n• The same two music tracks\n\nTap the speaker on a video for sound. Comment on an ad to change it."
+  },
+  "w507": {
+   "x": 3880,
+   "y": -300,
+   "text": "WOMEN · W507 · FOR APPROVAL",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "w508": {
+   "x": 7760,
+   "y": -300,
+   "text": "WOMEN · W508 · FOR APPROVAL",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "m552": {
+   "x": 3880,
+   "y": 2180,
+   "text": "MEN · M552 · FOR APPROVAL",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "m553": {
+   "x": 7760,
+   "y": 2180,
+   "text": "MEN · M553 · FOR APPROVAL",
+   "kind": "title1",
+   "maxW": 3400
   }
  },
  "designSystems": []

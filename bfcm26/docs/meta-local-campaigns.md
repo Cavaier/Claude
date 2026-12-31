@@ -35,3 +35,17 @@
 - **Shop always off (Eli, Dec 28):** Meta switches the Shop destination on by itself. Put `"destination_spec": {"destination_type": "WEBSITE_AND_SHOP_OPT_OUT"}` in every creative and read it back. An existing ad needs a full new creative: sending `creative_id` plus `destination_spec` returns success but changes nothing.
 - **Finland paused (Eli, Dec 28):** campaign `52625963155227` was paused before its start because `act_241111826` runs on Los Angeles time. Eli creates a new account (SEK, Europe/Stockholm); rebuild the 12 FI ads there paused and get Eli's go before switching on. Don't switch the old one on again without asking. The Axel user cannot create ad accounts.
 - **Budget change (Eli, Dec 29):** Norway raised from 1,000 to 3,000 kr/day after 2 orders from W505C3-NO on day one. The other live campaigns stay at 1,000 kr/day.
+
+## Added Dec 31, 2026: W506 + M551 (TOF films, live)
+
+New ad sets inside the same campaigns, same settings as W505/M550 (incremental attribution, Shop off). 30 ads, all active. Not in FI, EU or US.
+
+| Country | W506 | M551 |
+|---|---|---|
+| SE | 120257588674970242 | 120257588675210242 |
+| NO | 120252588474080593 | 120252588474300593 |
+| PL | 120255549445400184 | 120255549445600184 |
+| NL | 120252702007020103 | 120252702007260103 |
+| BE | 120252702007500103 | 120252702007690103 |
+
+- Specs: `python3 bfcm26/local-batches/src/tof/specs.py bfcm26/local-batches/src/tof/W506-M551.json`, one `asyncadrequestsets` call per country. Videos uploaded once work in every account; covers are copied with `adimages` `copy_from`.

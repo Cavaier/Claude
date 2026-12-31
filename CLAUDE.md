@@ -50,6 +50,7 @@ Before making any new batch, always ask Eli which method to use, with one short 
 - **Font:** the website uses **Avenir Next**, not Figtree. Any text on a film must be Avenir Next, light. The font file is not in the repo: ask Eli for it, or stay logo only.
 - **Music:** only `w-s13-tof` (women) and `m-s3-silver` (men). Never beat-driven tracks (w414-*, m462-*, m463-*, m465-*, m480-*).
 - **Colour:** match Vacier's video ads: skin a deep warm brown, metal the brightest thing in frame, whites neutral-cool, no blown walls. Grade: `bfcm26/local-batches/src/tof/vac.py` (women, gamma 1.85) and `vacm.py` (men, 1.5–1.7).
+- **Rejected files (Eli, Dec 31, 2026):** delete them from Frame.io. Never make "Rejected" or other extra folders there.
 - **Scenes:** jewelry must shine; never dull or dark gold (C0158, C0159, C0160, C0396). No foam, waves over the metal, or fists by the sea.
 
 ## Workflow

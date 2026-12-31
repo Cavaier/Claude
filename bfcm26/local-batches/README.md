@@ -1,4 +1,10 @@
-> **v1 (benefit copy, Figtree, beat music) was rejected by Eli on Dec 31, 2026.** The redo is TOF, logo only: films in `tof/`, scripts in `src/tof/`. W506 = W_gold, W_black, W_gold2. M551 = M_black, M_silver (C0076), M_sea (C0025). Waiting for approval on the canvas; W507, W508, M552, M553 follow in the same style.
+> **v1 (benefit copy, Figtree, beat music) was rejected by Eli on Dec 31, 2026** and deleted from Frame.io. The redo is TOF, logo only: films in `tof/`, scripts in `src/tof/`.
+> - W506 (W_gold, W_black, W_gold2) and M551 (M_black, M_silver, M_sea): approved, on Frame.io, live in SE, NO, PL, NL, BE.
+> - W507, W508, M552, M553: on the Cavaier Local Ads canvas, waiting for approval. Take, grade and music start per film: `src/tof/r.txt` + `map.txt`.
+> - Music: start `w-s13-tof` at 0 s and `m-s3-silver` at 3 s. Later starts go silent before the film ends.
+> - `vacw.py` is the men's grade with warmer skin, for the cool-lit silver clips.
+
+The table below describes the rejected v1.
 
 # Localized evergreen batches W506–W508 and M551–M553 (Dec 30, 2026)
 
