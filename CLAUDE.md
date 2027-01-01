@@ -124,6 +124,9 @@ Before making any new batch, always ask Eli which method to use, with one short 
 ## Video, voice-over, delivery
 - Seedance + ElevenLabs rules: `bfcm26/docs/video-voice.md`. ClickUp + Frame.io delivery: `bfcm26/docs/delivery.md`. Read the relevant one before that job.
 
+## Trybe creator videos
+- Read `bfcm26/docs/trybe.md` before using any. US ad account only for now, `trybe=<id>` in the link and at the end of the ad name, never an ad account that is not connected in Trybe.
+
 ## Meta country campaigns
 - SE, FI, NO, PL and NLB ad accounts: standard attribution, 7-day click + 1-day engaged view (Eli, Jan 1, 2027; never incremental), same campaign names on rebuilds, and links on the country's own domain. Read `bfcm26/docs/meta-local-campaigns.md` before creating anything there.
 
