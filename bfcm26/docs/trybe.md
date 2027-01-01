@@ -11,6 +11,6 @@
 Terms read Jan 1, 2027: https://jointrybe.com/brand/terms-of-service and https://jointrybe.com/creator/terms-of-service
 
 ## State (Jan 1, 2027)
-- US, both PAUSED in campaign `120256955109120496`, own ad set `US | Eli | TCPA | TRYBE Alannah` `120256956682780496`: C2 ad `120256956684240496`, C3 ad `120256956685100496`. Women's 3x stack page, Shop off, codes in link and name. C1 (Christmas line) held back.
+- US: the two paused ads and their ad set were DELETED on Jan 1, 2027 at Eli's request. **Upload nothing to any ad account, not even paused, until Eli says the canvas is ready.**
 - EU: Eli decided (Jan 1, 2027) to upload the videos like normal ads WITHOUT connecting Cavaier - EU in Trybe, after being told what terms 4.8.2 say. Don't ask again. Keep the trybe code in the link and ad name so the creator can still be credited.
 - Translations: WAIT until Eli says so. Eli says approval from Alannah is already in place, so don't message Alannah.
