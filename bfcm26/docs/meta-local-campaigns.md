@@ -1,6 +1,6 @@
 # Meta country campaigns (Eli, Dec 28)
 
-- **Attribution: always Incremental** on every new ad set in Cavaier SE, FI, NO, PL and NLB (`is_incremental_attribution_enabled: true`). Read it back after creating. If Meta refuses it, tell Eli; never fall back to standard attribution silently. EU and US are not covered by this rule.
+- **Attribution: standard, 7-day click + 1-day engaged view, no 1-day view (Eli, Jan 1, 2027; replaces the older "always Incremental" rule).** On every ad set in Cavaier SE, FI, NO, PL and NLB: `attribution_spec: [{CLICK_THROUGH, 7}, {ENGAGED_VIDEO_VIEW, 1}]` and `is_incremental_attribution_enabled: false`. Read it back after creating. EU and US are not covered by this rule.
 - **Links always use the country's own domain**, never cavaier.com:
 
 | Campaign name | Ad account | Pixel | Country | Domain |
@@ -66,3 +66,18 @@ New ad sets inside the same campaigns, same settings as W505/M550 (incremental a
 - W506C2, W506C3 and M551C3 got new sound the same day (music lasts to the end). A live ad is changed with `POST <ad id>` and a full new `creative`; it keeps its id and stays switched on, and goes through review again.
 - **Music offsets:** `w-s13-tof` starts at 0 s, `m-s3-silver` at 3 s; later starts go silent before the film ends.
 - Many calls to one account in a row hit a rate limit (code 17): do the other countries first, then retry.
+
+## CURRENT campaigns: rebuilt Jan 1, 2027, start 2 Jan 2027 00:00 Swedish time
+
+Eli asked for a rebuild with standard attribution and **exactly the same campaign names** (never add a suffix). The campaigns in the sections above were switched off first (campaign level, Jan 1 about 14:30) and stay off as history. Use these ids from now on:
+
+| Country | Campaign | Budget/day | W505 | M550 | W506 | M551 | W507 | W508 | M552 | M553 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| SE | 120257601234870242 | 1,000 | 120257601235670242 | 120257601250180242 | 120257601250840242 | 120257601251400242 | 120257601252060242 | 120257601252440242 | 120257601253160242 | 120257601253620242 |
+| NO | 120252605052820593 | 3,000 | 120252605064640593 | 120252605064820593 | 120252605065000593 | 120252605065440593 | 120252605065640593 | 120252605065810593 | 120252605066050593 | 120252605066260593 |
+| PL | 120255566374380184 | 1,000 | 120255566408710184 | 120255566408950184 | 120255566409190184 | 120255566409430184 | 120255566409640184 | 120255566409900184 | 120255566410160184 | 120255566410390184 |
+| NL | 120252725554450103 | 1,000 | 120252725605350103 | 120252725612160103 | 120252725614140103 | 120252725615370103 | 120252725616460103 | 120252725617320103 | 120252725619440103 | 120252725624310103 |
+| BE | 120252725554670103 | 1,000 | 120252725626250103 | 120252725627020103 | 120252725627500103 | 120252725628780103 | 120252725629440103 | 120252725630850103 | 120252725632000103 | 120252725632800103 |
+
+- 30 ads per country (150), same names. Each ad reuses the old ad's creative with `creative: {creative_id}` in `asyncadrequestsets`, so likes, comments, links, Shop opt-out and UTM tags carry over.
+- W508C3-NL was already off in the old campaign (not by Claude), so it is off here too.
