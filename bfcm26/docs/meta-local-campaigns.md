@@ -86,14 +86,16 @@ Eli asked for a rebuild with standard attribution and **exactly the same campaig
 - **Cost cap, all new campaigns (Eli, Jan 1, 2027):** 500 kr in the SEK accounts (`bid_amount` 50000), $50 in the US account (`bid_amount` 5000).
 - EU account `act_2839236759622727` and US account `act_2019225751883422` (USD, New York time) share pixel `834945237778661`. Old EU ad sets target SE, NO, PL, NL and BE too, so a new EU campaign would overlap the country campaigns unless those are excluded (ask Eli).
 
-## EU and US campaigns (created Jan 1, 2027, PAUSED, no ad sets yet)
+## EU and US campaigns (created Jan 1, 2027, PAUSED)
 
 | Campaign | Account | Id | Budget/day | Cost cap | Ad set start zone |
 |---|---|---|---|---|---|
-| 🇪🇺 TCPA \| Adv+ \| Europe | `act_2839236759622727` | `120251071684100617` | 5,000 kr | 500 kr | Stockholm |
-| 🇺🇸 TCPA \| Adv+ \| US | `act_2019225751883422` | `120256955029020496` | $500 | $50 | New York |
+| 🇪🇺 TCPA \| Adv+ \| Europe | `act_2839236759622727` | `120251071749940617` | 5,000 kr | 500 kr | Stockholm |
+| 🇺🇸 TCPA \| Adv+ \| US | `act_2019225751883422` | `120256955109120496` | $500 | $50 | New York |
 
 - **All 30 weekly batches go to every country: EU, US, SE, NO, PL, NL, BE (Eli, Jan 1, 2027).** Finland is inactive: ignore it.
 - EU ad sets, confirmed by Eli: the countries of ⚫ BF26 \| CBO (`120250500819030617`) minus SE, NO, PL, NL and BE: MO, IE, IT, JE, JP, IM, GG, MX, NZ, CA, SG, KR, ES, CH, AE, GB, IL, FI, DK, GR, AU, CL, PE, AT, KW, HK, HR, PT, LU, BG, CZ, SI, CO, IS, SK, LT, HU, CY, RO, QA, FR, BH, DE, MT, OM, EE, LV.
 - Same ad set template as the country campaigns (website destination, 7-day click + 1-day engaged view), pixel `834945237778661`.
 - **Check `destination_spec` on every ad, not one per account.** On Jan 1 W505C1-SE and all 12 PL ads in W505/M550 had no Shop opt-out (Meta had dropped it on the originals too, and reusing `creative_id` copied the gap). Fixed with new creatives on the rebuilt ads.
+- **Never create a campaign without an ad set.** Website is an ad set setting, so an empty campaign shows "website and in-app" in Ads Manager. The first empty EU and US shells were deleted for this. The new ones hold one paused ad set each, ready for M555: EU `120251071759900617`, US `120256955114520496`.
+- EU ad sets also need `regional_regulated_categories: ["SINGAPORE_UNIVERSAL","AUSTRALIA_UNIVERSAL"]` and `regional_regulation_identities` with id `848030894585650` for `singapore_universal_beneficiary`, `singapore_universal_payer`, `universal_beneficiary` and `universal_payer` (copied from ⚫ BF26 | CBO).
