@@ -85,3 +85,14 @@ Eli asked for a rebuild with standard attribution and **exactly the same campaig
 - Before building many ad sets, make one and compare every field with the original ad set.
 - **Cost cap, all new campaigns (Eli, Jan 1, 2027):** 500 kr in the SEK accounts (`bid_amount` 50000), $50 in the US account (`bid_amount` 5000).
 - EU account `act_2839236759622727` and US account `act_2019225751883422` (USD, New York time) share pixel `834945237778661`. Old EU ad sets target SE, NO, PL, NL and BE too, so a new EU campaign would overlap the country campaigns unless those are excluded (ask Eli).
+
+## EU and US campaigns (created Jan 1, 2027, PAUSED, no ad sets yet)
+
+| Campaign | Account | Id | Budget/day | Cost cap | Ad set start zone |
+|---|---|---|---|---|---|
+| 🇪🇺 TCPA \| Adv+ \| Europe | `act_2839236759622727` | `120251071684100617` | 5,000 kr | 500 kr | Stockholm |
+| 🇺🇸 TCPA \| Adv+ \| US | `act_2019225751883422` | `120256955029020496` | $500 | $50 | New York |
+
+- **All 30 weekly batches go to every country: EU, US, SE, NO, PL, NL, BE (Eli, Jan 1, 2027).** Finland is inactive: ignore it.
+- EU ad sets: same countries as the old EU campaigns, minus SE, NO, PL, NL and BE, so they don't bid against the country campaigns (my default, told to Eli).
+- Same ad set template as the country campaigns (website destination, 7-day click + 1-day engaged view), pixel `834945237778661`.
