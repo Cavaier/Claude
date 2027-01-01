@@ -48,6 +48,7 @@ for b in sys.argv[1:]:
         if r in B: put(f'{b}-Ref{i+1}',f'{b} · IM8 ref C{i+1}',x0-500,y0+800*i,420,747,T%(r,420,747,f'<img src="{u(r)}" alt="IM8 reference {i+1}" style="width: 420px; height: 747px; object-fit: contain; display: block">',420,747))
     md=open(d+'copy.md').read();md=re.split(r'\n\**(?:Photos|Reference photos)|\n## (?:Photos|IM8)',md)[0]
     md=re.sub(r'^#+ ','',md,flags=re.M).replace('**','').strip()
+    md=re.sub(r'^(\|.*|One take each.*)$','',md,flags=re.M).strip();md=re.sub(r'\n{3,}','\n\n',md)
     cv['notes'][b.lower()+'copy']=dict(x=x0+3480,y=y0,w=600,text=f"{b} · {p['funnel']} · COPY\n\n"+md)
     n['text']=re.sub(r'IN PROGRESS$','FOR APPROVAL',re.sub(r'( · (TOF|MOF|BOF))? · (IN PROGRESS|FOR APPROVAL)$',f" · {p['funnel']} · IN PROGRESS",n['text']))
 I=cv['notes']['info'];done=[k[:-4].upper() for k in cv['notes'] if k.endswith('copy')]
