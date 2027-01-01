@@ -94,5 +94,5 @@ Eli asked for a rebuild with standard attribution and **exactly the same campaig
 | 🇺🇸 TCPA \| Adv+ \| US | `act_2019225751883422` | `120256955029020496` | $500 | $50 | New York |
 
 - **All 30 weekly batches go to every country: EU, US, SE, NO, PL, NL, BE (Eli, Jan 1, 2027).** Finland is inactive: ignore it.
-- EU ad sets: same countries as the old EU campaigns, minus SE, NO, PL, NL and BE, so they don't bid against the country campaigns (my default, told to Eli).
+- EU ad sets, confirmed by Eli: the countries of ⚫ BF26 \| CBO (`120250500819030617`) minus SE, NO, PL, NL and BE: MO, IE, IT, JE, JP, IM, GG, MX, NZ, CA, SG, KR, ES, CH, AE, GB, IL, FI, DK, GR, AU, CL, PE, AT, KW, HK, HR, PT, LU, BG, CZ, SI, CO, IS, SK, LT, HU, CY, RO, QA, FR, BH, DE, MT, OM, EE, LV.
 - Same ad set template as the country campaigns (website destination, 7-day click + 1-day engaged view), pixel `834945237778661`.
