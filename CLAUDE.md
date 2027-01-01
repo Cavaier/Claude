@@ -47,6 +47,7 @@ Before making any new batch, always ask Eli which method to use, with one short 
 
 ## 2027 weekly plan (Eli, Jan 1, 2027)
 - **30 batches every week**, for EU, US, SE, NO, PL and NLB. Extreme diversity: almost no batch may look like another that week. Mix Frame.io footage, AI generations, graphics, IM8 imitations and more, always on brand.
+- **No 3D-rendered rings (Eli, Jan 1, 2027):** the M554 signet and minimal ring renders were rejected ("the rings are bad"). Week 1 has no ring batches.
 - **Funnel split (Eli):** most TOF, a little MOF, fewest BOF. Week 1: 20 / 7 / 3 batches (`bfcm26/week1/plan.json`). TOF = mood, product or brand only, no benefits, claims or lists.
 - AI-generated images and video are allowed as part of this mix (overrides "No generated images unless Eli asks" for these batches).
 - All new campaigns, EU and US included: 7-day click + 1-day engaged view, cost cap 500 kr / $50.

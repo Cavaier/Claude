@@ -7,14 +7,14 @@ Evergreen, no offer. 15 men, 15 women. Funnel (Eli): mostly TOF, some MOF, fewes
 | M555 | MOF | IM8 | 3x stack, silver | Three different IM8 layouts: offer-free headline + tick list / labelled callouts / photo top, text panel bottom |
 | M556 | BOF | Graphics | Full men's finish range | Type-led posters: one giant word / finish chart black-silver-gold / size guide S M L as a technical drawing |
 | M557 | TOF | Frame film | 2x duo, silver | One calm take per ad, logo only. Dark shirt and grey coast footage, no scene used before |
-| M558 | TOF | AI film | Signet ring | 3D ring in slow rotation: dark stone / brushed steel / shallow water |
+| M558 | TOF | AI film | 2x duo, black | Three AI films, each a different world, logo only (replaces the 3D signet rings Eli rejected) |
 | M559 | TOF | AI image | 3x stack, black | Architecture world: raw concrete, hard shadow, one wrist |
 | M560 | MOF | IM8 | 2x duo, silver | Us vs ordinary bracelet table / one-question headline / stat headline |
 | M561 | TOF | Real photo | 2x duo, silver | Full-bleed macro photo, logo and three words at most |
 | M562 | TOF | Frame film | 3x stack, gold | Hands at work: sleeves, watch off, keys. Two or three scenes |
 | M563 | MOF | Graphics | 3x stack, exploded | Product laid out as an exploded drawing / grid of parts / specification sheet |
 | M564 | MOF | Reviews | 3x stack, black | Real Trustpilot quotes, one quote per ad, three layouts |
-| M565 | TOF | AI image | Minimal ring + cuff | Still life: folded black wool, glass, slate. No people |
+| M565 | TOF | AI image | Minimal cuff | Still life: folded black wool, glass, slate. No people |
 | M566 | BOF | IM8 | 3x stack, gold | What's in the set line-up / three steps to wear it / round badge over photo |
 | M567 | TOF | AI film | 3x stack, silver | The three pieces fall and settle in slow motion, studio white |
 | M568 | TOF | Carousel | Men's range | Build your stack: one piece per card, last card shows all three |
