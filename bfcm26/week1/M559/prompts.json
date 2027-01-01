@@ -1,0 +1,147 @@
+{
+ "refs": {
+  "ref.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/12616-511.png (men's 3x Minimal Stack Set, black, live listing image)",
+  "refcrop.jpg": "crop of the same photo",
+  "refmacro.jpg": "tighter crop of the same photo, chain detail",
+  "C*-n.png": "an earlier take, used as the edit base"
+ },
+ "generations": 10,
+ "finish": "concrete lightened, skin slightly calmed, official black logo SVG 200 px; no other retouching",
+ "takes": [
+  {
+   "ad": "M559C3",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "ref.jpg",
+    "refcrop.jpg"
+   ],
+   "prompt": "Strict bird's-eye view, camera looking straight down on a smooth pale concrete floor slab. Hard sun falls through a round opening in a concrete roof and makes ONE large perfect circle of bright light with a crisp edge on the floor, the concrete outside the circle is an even soft light grey shade. A man's bare forearm comes in diagonally from the bottom left corner, closed relaxed fist, back of the hand upwards, the wrist with the bracelets exactly in the middle of the circle of light. The arm throws a short hard shadow on the slab. Wrist about a third of the picture width, pin-sharp so each chain link can be counted. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C2",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "ref.jpg",
+    "refcrop.jpg"
+   ],
+   "prompt": "Camera level with the top of a massive pale raw concrete ledge, seen straight from the side. A man's bare forearm lies horizontally on top of the ledge, entering from the right edge, the relaxed hand resting over the corner of the ledge with fingers loosely draped down the front face. Back of the wrist turned to the camera so that the whole face of the bracelets is seen. Above and behind, filling the top half of the picture, a plain pale concrete wall out of focus with a sharp-stepped shadow of a staircase cast across it in hard low sun. The front face of the ledge fills the bottom third with small air holes and a fine casting seam. The wrist sits a little below the centre of the picture, sharp, about half the picture width. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C1",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "ref.jpg",
+    "refcrop.jpg"
+   ],
+   "prompt": "Brutalist architecture. A pale raw board-formed concrete wall in hard midday sun, cut by ONE single knife-sharp diagonal shadow edge running from upper left to lower right; the shadow side is a mid light grey. A man's bare forearm hangs straight down, vertical, entering from the top right edge of the frame, relaxed hand with fingers pointing down, back of the hand towards the camera, a hand's width in front of the wall, casting its own crisp shadow on the concrete. The wrist with the bracelets is in full sun, just below the centre of the frame, large enough to see every link (the wrist is about a third of the picture width). Upper left is empty concrete. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C2",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "C2-1.png",
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Image 1 is the photo to keep: same framing, forearm, hand, concrete ledge, staircase shadow and light. Change ONLY the two thin chains. They must be two different chains, each keeping its own link type along its full length on both sides of the crossing. Also the staircase shadow on the back wall is a lighter, pale grey. Images 2 and 3 are the real product, match them exactly. The BOX CHAIN is a row of single open cube links with visible gaps. The SQUARE CHAIN is a solid polished black steel chain with a square cross-section, flat sides and crisp edges, made of one tight row of small slanted parallel metal links like a fine herringbone (see image 3, the chain at the lower left). It is metal, not a braided cord, rope, mesh or textile, one single strand, never doubled, no bead or knot at its end. The two chains cross once in a shallow X. Nothing else changes. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C1",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "C1-1.png",
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Image 1 is the photo to keep: same framing, forearm, hand, concrete wall, light and shadows. Change ONLY the two thin chains. Images 2 and 3 are the real product, match them exactly. The BOX CHAIN is a row of single open cube links with visible gaps. The SQUARE CHAIN is a solid polished black steel chain with a square cross-section, flat sides and crisp edges, made of one tight row of small slanted parallel metal links like a fine herringbone (see image 3, the chain at the lower left). It is metal, not a braided cord, rope, mesh or textile, one single strand, never doubled, no bead or knot at its end. The two chains cross once in a shallow X. Nothing else changes. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C3",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "C3-1.png",
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Image 1 is the photo to keep: same framing, arm, fist, circle of light and shadows. Change ONLY the thin SQUARE CHAIN, and make the concrete outside the circle a lighter, pale grey. Images 2 and 3 are the real product, match them exactly. The BOX CHAIN is a row of single open cube links with visible gaps. The SQUARE CHAIN is a solid polished black steel chain with a square cross-section, flat sides and crisp edges, made of one tight row of small slanted parallel metal links like a fine herringbone (see image 3, the chain at the lower left). It is metal, not a braided cord, rope, mesh or textile, one single strand, never doubled, no bead or knot at its end. The two chains cross once in a shallow X. Nothing else changes. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": true
+  },
+  {
+   "ad": "M559C1",
+   "take": 3,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "C1-2.png",
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Image 1 is the photo to keep: same framing, forearm, hand, concrete wall, light and shadows. Change ONLY the two thin chains. Images 2 and 3 are the real product, match them exactly. The BOX CHAIN is a row of single open cube links with visible gaps. The SQUARE CHAIN is a solid polished black steel chain with a square cross-section, flat sides and crisp edges, made of one tight row of small slanted parallel metal links like a fine herringbone (see image 3, the chain at the lower left). It is metal, not a braided cord, rope, mesh or textile, one single strand, never doubled, no bead or knot at its end. The two chains do NOT cross: they lie as two separate, parallel lines side by side around the wrist, with a few millimetres of bare skin between cuff, box chain (middle) and square chain (furthest from the hand). Nothing else changes. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C2",
+   "take": 3,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "C2-2.png",
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Image 1 is the photo to keep: same framing, forearm, hand, concrete ledge, staircase shadow and light. Change ONLY the two thin chains. They must be two different chains, each keeping its own link type along its full length from edge to edge. Also the staircase shadow on the back wall is a lighter, pale grey. Images 2 and 3 are the real product, match them exactly. The BOX CHAIN is a row of single open cube links with visible gaps. The SQUARE CHAIN is a solid polished black steel chain with a square cross-section, flat sides and crisp edges, made of one tight row of small slanted parallel metal links like a fine herringbone (see image 3, the chain at the lower left). It is metal, not a braided cord, rope, mesh or textile, one single strand, never doubled, no bead or knot at its end. The two chains do NOT cross: they lie as two separate, parallel lines side by side around the wrist, with a few millimetres of bare skin between cuff, box chain (middle) and square chain (furthest from the hand). Nothing else changes. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, smooth, tightly woven black SQUARE CHAIN, about 2 mm. The two thin chains sit beside the cuff on the forearm side and cross each other once in a shallow X. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M559C2",
+   "take": 4,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Camera level with the top of a massive pale raw concrete ledge, seen straight from the side. A man's bare forearm lies horizontally on top of the ledge, entering from the right edge, the relaxed hand resting over the corner of the ledge with fingers loosely draped down the front face. Back of the wrist turned to the camera so that the whole face of the bracelets is seen. Above and behind, filling the top half of the picture, a plain pale concrete wall out of focus with the pale grey, crisp stepped shadow of a staircase cast across it in hard low sun. The front face of the ledge fills the bottom third with small air holes and a fine casting seam. The wrist sits a little below the centre of the picture, sharp, so close that the wrist is nearly half the picture height tall, every link countable. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, solid, square-section black steel SQUARE CHAIN made of one tight row of small slanted metal links (see image 2, the chain at the lower left), metal and never a cord or rope, about 2 mm. Unlike in the references the chains do NOT cross and do not touch: cuff nearest the hand, then a strip of bare skin, then the box chain, then a strip of bare skin, then the square chain, three separate parallel bands. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": true
+  },
+  {
+   "ad": "M559C1",
+   "take": 4,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "ref.jpg",
+    "refmacro.jpg"
+   ],
+   "prompt": "Brutalist architecture. A pale raw board-formed concrete wall in hard midday sun, cut by ONE single knife-sharp diagonal shadow edge running from upper left to lower right; the shadow side is a mid light grey. A man's bare forearm hangs straight down, vertical, entering from the top right edge of the frame, relaxed hand with fingers pointing down, back of the hand towards the camera, a hand's width in front of the wall, casting its own crisp shadow on the concrete. The wrist with the bracelets is in full sun, at the centre of the frame, large enough to see every link (the wrist is close to half of the picture width, every link countable). Upper left is empty concrete. The bracelets are the exact ones from the reference photos (image 1 whole wrist, image 2 detail): EXACTLY THREE separate black pieces on one wrist and nothing else: 1) one flat, rigid, highly polished black steel cuff bangle with a plain flat face about 6 mm wide and square edges, no engraving, sitting nearest the hand; 2) one thin black BOX CHAIN of small open cube links, about 2.5 mm; 3) one thinner, solid, square-section black steel SQUARE CHAIN made of one tight row of small slanted metal links (see image 2, the chain at the lower left), with flat sides and a fine even surface, slimmer than the box chain, never a cord, rope or curb chain, about 2 mm. Unlike in the references the chains do NOT cross and do not touch: cuff nearest the hand, then a strip of bare skin, then the box chain, then a strip of bare skin, then the square chain, three separate parallel bands. Keep the same thickness, proportions and link shapes as the references. No fourth bracelet, no watch, no ring, no tag, no clasp visible. A real photograph, shot on a medium format camera with a 100 mm macro lens, natural low-saturation colour, cool neutral white balance, matte soft contrast in the skin, true natural male skin with pores, fine lines and individual arm hairs, anatomically correct hand. The concrete is pale light grey and sunlit, so the picture as a whole stays light grey, never dark. Minimal, quiet, expensive, lots of empty space. No text, no logo, no face, no CGI look, no props. Vertical 9:16.",
+   "used": true
+  }
+ ]
+}
