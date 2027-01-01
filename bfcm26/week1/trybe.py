@@ -4,12 +4,9 @@ H=os.path.dirname(os.path.abspath(__file__));C=H+'/../canvas-local'
 src=open(H+'/board.py').read();T=src.split("T='''",1)[1].split("'''",1)[0]
 B=json.load(open(H+'/blobs.json'));cv=json.load(open(C+'/canvas.json'));gone=json.load(open(H+'/deleted.json'))
 X=10900
-R=[('trybe1',-300,'TRYBE · ALANNAH BEST · US ONLY · PENDING IN TRYBE',
+R=[('trybe1',-300,'TRYBE · ALANNAH BEST · EU + US · ENGLISH',
  [('8a5f3133','Alannah · simplest answer'),('9a2c2850','Alannah · classy stack'),('003101f1','Alannah · not one, not two')],
- 'TRYBE · ALANNAH BEST\n\n3x Minimal Stack, black. English, talking to camera, English captions burned in.\nStatus in Trybe: pending review. Each video must be approved in Trybe before it can launch.\n\nCodes (link and end of ad name):\nC1: trybe=8a5f3133\nC2: trybe=9a2c2850\nC3: trybe=003101f1\n\nC1 says "this upcoming Christmas season": out of date until next Christmas.'),
- ('trybe2',2300,'TRYBE · APPROVED, NEVER RUN · US ONLY',
- [('7359e0c8','Mary · effortless and cool'),('e72e3cc6','Rylie · never take off'),('f96b2958','Rylie · 5 s, no voice')],
- 'TRYBE · MARY MCAVOY + RYLIE WATSON\n\n3x Minimal Stack, black. Approved in Trybe, never used as an ad.\n\nCodes (link and end of ad name):\nC1: trybe=7359e0c8\nC2: trybe=e72e3cc6\nC3: trybe=f96b2958\n\nC2 says "hypoallergenic", which is not on our list of true claims.')]
+ 'TRYBE · ALANNAH BEST\n\n3x Minimal Stack, black. English, talking to camera, English captions burned in.\nFor Cavaier - US and Cavaier - EU, in English. The EU ad account must be connected in Trybe first.\n\nCodes (link and end of ad name):\nC1: trybe=8a5f3133\nC2: trybe=9a2c2850\nC3: trybe=003101f1\n\nC1 says "this upcoming Christmas season": out of date until next Christmas.')]
 out=[]
 for k,y,h,ads,txt in R:
     cv['notes'][k]=dict(kind='title1',maxW=3400,w=240,x=X,y=y,text=h)

@@ -1,6 +1,7 @@
 # Trybe creator videos (read before using any)
 - **Where:** canvas "Cavaier Local Ads", column right of WOMEN (x 10900), built by `bfcm26/week1/trybe.py`. Boards are `TRYBE-<trybe_id>`. Video copies are not in the repo: `get_submission` gives a fresh download link (20 min).
-- **US account only for now (Eli, Jan 1, 2027).** Trybe has one Meta account connected: Cavaier - US. Brand terms 4.8.2: creator content may run ONLY through ad accounts connected in Trybe; anything else is a material breach. So connect SE, NO, PL and NLB in Trybe before any localized version runs there.
+- **Which ads (Eli, Jan 1, 2027):** only Alannah Best's 3 videos (8a5f3133, 9a2c2850, 003101f1), approved in Trybe Jan 1. The English originals go to Cavaier - EU and Cavaier - US; localized versions later for SE, NO, PL, NL, BE. Mary's and Rylie's videos were rejected for the canvas.
+- **Connected accounts only:** on Meta, Trybe has just Cavaier - US connected. Brand terms 4.8.2: creator content may run ONLY through ad accounts connected in Trybe; anything else is a material breach. Connect Cavaier - EU first, then SE, NO, PL and NLB before localized versions.
 - **Code on every ad, in every country:** the link carries `trybe=<trybe_id>` and the ad name ends with `trybe=<trybe_id>`. One submission per ad. Trybe's own launcher adds it by itself. Without it the creator is not paid.
 - **Approve first:** a pending video has no ad licence (terms 5.2). Approving or launching needs Eli's yes.
 - **US link:** `https://us.cavaier.com/products/<handle>?trybe=<trybe_id>`, US campaign `120256955109120496`.
