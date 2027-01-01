@@ -1,0 +1,94 @@
+{
+ "refs": {
+  "black_a.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/minimalcuffligg3.0.jpg",
+  "black_b.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/cuff10.114-2.jpg",
+  "silver_a.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/minimalcuffligg-silver-FINAL_49bb8f0d-b302-48a9-aa36-d5b3053bf234.jpg (crop)",
+  "gold_a.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/fsdUntitled-11_ba7461eb-84a8-4ba5-8964-f5ec6bc40956.png",
+  "gold_b.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/fewfewUntitled-11_39a748a0-f4f4-4305-839a-b4d3f8243ef2.png"
+ },
+ "generations": 6,
+ "finish": "official black logo SVG 130 px; C3 goldlift.py 1.0. preset.py film not applied: it turned the whites yellow.",
+ "takes": [
+  {
+   "ad": "M565C1",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "black_a.jpg",
+    "black_b.jpg"
+   ],
+   "prompt": "Still life in a world of white paper. Large sheets of heavy, uncoated white cotton paper are folded and curved into a calm architectural landscape: one tall curling sheet stands like a wave behind, one sharp fold runs across the front. Soft daylight from the left gives pale grey gradients in the folds, visible paper fibre and one deckled edge. The cuff stands upright on its edge, leaning against the curved sheet, slightly below the middle of the picture, about half the picture width, pin-sharp, the only dark thing in a white picture, with one soft long shadow. The product is ONE single open cuff bracelet, the exact one in the reference photos: a flat, rigid band of highly polished deep black steel, about 4 mm wide and 1.5 mm thick, plain flat face, crisp square edges, an oval about 60 mm across with one gap between two blunt straight ends. It is slim, never a thick or wide bangle. The gap is turned away from the camera, so we see the plain unbroken curve of the band in front; no engraving, lettering or marks visible anywhere. Keep the width, thickness and oval shape of the reference. Exactly one cuff. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text, no logo, no people, no hands, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M565C2",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "silver_a.jpg",
+    "black_b.jpg"
+   ],
+   "prompt": "Still life in a quiet winter-tree world. One single bare, pale, silvery weathered branch with fine bark comes in from the right edge and crosses the picture almost horizontally a little below the middle, tapering to the left with two small side twigs. The silver cuff hangs from the branch, which passes through the middle of its oval, so the cuff rests with its inner top on the wood and hangs freely under it, seen three-quarter so that the oval is open and readable, about 45 percent of the picture width, pin-sharp. Far behind, a completely plain, soft, very light grey-blue sky like thin cloud, out of focus. The metal shows clean bright reflections with a few darker lines so it stands out from the pale background. Image 1 shows the silver finish, image 2 the same cuff model from another angle (use its shape only, the metal must be silver). The product is ONE single open cuff bracelet, the exact one in the reference photos: a flat, rigid band of highly polished bright silver stainless steel, about 4 mm wide and 1.5 mm thick, plain flat face, crisp square edges, an oval about 60 mm across with one gap between two blunt straight ends. It is slim, never a thick or wide bangle. The gap is turned away from the camera, so we see the plain unbroken curve of the band in front; no engraving, lettering or marks visible anywhere. Keep the width, thickness and oval shape of the reference. Exactly one cuff. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text, no logo, no people, no hands, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M565C3",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "gold_a.jpg",
+    "gold_b.jpg"
+   ],
+   "prompt": "Still life in a world of freshly pressed shirts. A neat low stack of three folded men's cotton oxford shirts, pale sky blue, white, and pale blue with a hairline stripe, seen close from a raised three-quarter angle, filling the lower two thirds of the picture; the top one shows its crisp collar and one small mother-of-pearl button. Early window light from the right draws a soft slanted patch of sun over the cotton; the weave is visible thread by thread. The cuff lies flat on the chest of the top shirt, slightly below the middle of the picture, about half the picture width, pin-sharp, with a tiny warm reflection on the cotton. Above the stack a plain white wall. The product is ONE single open cuff bracelet, the exact one in the reference photos: a flat, rigid band of highly polished light 14k gold, a bright pale warm yellow, never orange or brassy, about 4 mm wide and 1.5 mm thick, plain flat face, crisp square edges, an oval about 60 mm across with one gap between two blunt straight ends. It is slim, never a thick or wide bangle. The gap is turned away from the camera, so we see the plain unbroken curve of the band in front; no engraving, lettering or marks visible anywhere. Keep the width, thickness and oval shape of the reference. Exactly one cuff. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text, no logo, no people, no hands, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M565C1",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "M565C1-1.png",
+    "black_a.jpg",
+    "black_b.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, composition, camera and light exactly, and keep it a real photograph. Change only this: the black cuff must stand completely in front of the paper, every part of it visible and nothing of it going behind, through or into a sheet. It stands on its edge on the flat paper floor and only its back touches the curved sheet, the natural contact shadow shows that it leans there. Three-quarter view so the full oval opening can be seen, the gap between the two blunt ends at the far side. Same slim, flat, highly polished plain black band as in images 2 and 3, square edges, no engraving visible. Exactly one cuff. No text, no logo.",
+   "used": true
+  },
+  {
+   "ad": "M565C2",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "M565C2-1.png",
+    "silver_a.jpg",
+    "black_b.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, composition, camera and light exactly, and keep it a real photograph. Change only this: 1) the silver cuff hangs at rest straight down from the branch by its own weight, its plane upright, turned three-quarter to the camera; the branch passes through its opening and the inside of the top of the cuff sits on the bark. The open gap is at the lower far side, so the cuff clearly reads as an open cuff with two blunt straight ends. Same slim, flat, highly polished plain silver band as in images 2 and 3, no engraving visible. 2) the background becomes one plain, seamless, soft warm off-white and pale grey studio wall with a faint blurred shadow of the twigs, no sky, no blue, no trees. Exactly one cuff. No text, no logo.",
+   "used": true
+  },
+  {
+   "ad": "M565C3",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "M565C3-1.png",
+    "gold_a.jpg",
+    "gold_b.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, composition, camera and light exactly, and keep it a real photograph. Change only this: 1) the gold cuff is turned around so that its gap points away from the camera and the plain unbroken curve of the band is in front; both ends lie at the back. Same size and place. 2) The metal is mirror-polished light 14k gold like in images 2 and 3: a bright, pale warm yellow with crisp clean white highlights and a few darker reflections, never matte, brownish or orange. Slim flat band with square edges, no engraving visible, exactly one cuff. 3) The cotton shirts become a little paler and less saturated blue. No text, no logo.",
+   "used": true
+  }
+ ]
+}

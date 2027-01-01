@@ -1,0 +1,138 @@
+{
+ "refs": {
+  "stack_a.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/12616-41.png (women's 3x stack, silver)",
+  "stack_b.jpg": "crop of stack_a",
+  "macro.jpg": "tighter crop, both chains",
+  "bs.jpg": "bfcm26/ideation/style/box-and-square-chain.jpg",
+  "c3m.jpg": "crop of W515C3 take 2, chain detail"
+ },
+ "generations": 9,
+ "finish": "official black logo SVG 130 px; C1 skin saturation -15%; C2 is take 2 with the square chain from take 4 masked in. preset.py film not applied: it turns whites and silver yellow.",
+ "takes": [
+  {
+   "ad": "W515C1",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "stack_a.jpg",
+    "stack_b.jpg"
+   ],
+   "prompt": "An ice-pale world of frosted glass and mist. A young woman's slender bare forearm rises vertically from the bottom edge, relaxed hand with softly curved fingers, close in front of a large sheet of frosted glass. Cold white mist drifts low around the forearm and the glass glows pale ice blue and white, with one soft vertical line where the glass pane ends. The wrist is slightly below the middle of the picture, pin-sharp, about a quarter of the picture width; the outer side of the wrist faces the camera and shows the whole face of the jewelry. Smooth natural female skin with pores and fine hairs, neutral even tone, short natural nails, anatomically correct hand, no face. The pieces sit close together around the wrist, cuff nearest the hand, the two thin chains below it crossing each other once in a shallow X. The jewelry is exactly the silver set in the reference photos (image 1 whole, image 2 detail): EXACTLY THREE separate silver steel pieces and nothing else: 1) one flat, rigid, highly polished plain cuff bangle about 4 mm wide with square edges, no engraving; 2) one thin BOX CHAIN of small open cube links, about 2.5 mm, with the little dark gaps between the cubes; 3) one thinner, smooth, tightly woven SQUARE CHAIN, about 2 mm, with fine dense slanted plates as in image 2. It is not a curb chain and not a rope. Same thickness, proportions and link shapes as the references: slim and delicate. No fourth piece, no ring, no tag, no clasp visible. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text, no logo, no face, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "W515C2",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "stack_a.jpg",
+    "stack_b.jpg"
+   ],
+   "prompt": "An ice-pale still life. One tall upright solid column of sandblasted frosted glass, round, about the thickness of a wrist, stands in the middle of the picture and runs out of the bottom edge; its flat polished top rim glows like ice a little above the middle of the picture. Low white mist flows around it and a pale ice blue to white empty background lies behind. The three pieces are worn around the column like around a wrist, one under the other in slightly tilted rings with small gaps of frosted glass between them: the cuff on top, then the box chain, then the square chain. They sit snugly on the glass, pin-sharp, soft contact shadows on the frost, the column about 40 percent of the picture width. Backs and closures are hidden behind the column. The jewelry is exactly the silver set in the reference photos (image 1 whole, image 2 detail): EXACTLY THREE separate silver steel pieces and nothing else: 1) one flat, rigid, highly polished plain cuff bangle about 4 mm wide with square edges, no engraving; 2) one thin BOX CHAIN of small open cube links, about 2.5 mm, with the little dark gaps between the cubes; 3) one thinner, smooth, tightly woven SQUARE CHAIN, about 2 mm, with fine dense slanted plates as in image 2. It is not a curb chain and not a rope. Same thickness, proportions and link shapes as the references: slim and delicate. No fourth piece, no ring, no tag, no clasp visible. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text, no logo, no people, no hands, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "W515C3",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "stack_a.jpg",
+    "stack_b.jpg"
+   ],
+   "prompt": "An ice-pale abstract macro of chrome. A huge, perfectly polished chrome sphere fills the lower two thirds of the picture, cropped by both side edges, its mirror surface reflecting only a soft white studio with a pale ice blue horizon and thin veils of mist; a fine bloom of cold breath frosts part of it. The three pieces lie across the curve of the sphere from the upper left to the lower right in three gentle, nearly parallel arcs, a finger's width apart, each running out of sight over the edge of the sphere at both ends: the polished cuff first, then the box chain, then the square chain, with crisp darker mirror reflections right beneath them. Pin-sharp in the middle, every link countable, softly out of focus towards the edges. Above the sphere only empty white mist. The jewelry is exactly the silver set in the reference photos (image 1 whole, image 2 detail): EXACTLY THREE separate silver steel pieces and nothing else: 1) one flat, rigid, highly polished plain cuff bangle about 4 mm wide with square edges, no engraving; 2) one thin BOX CHAIN of small open cube links, about 2.5 mm, with the little dark gaps between the cubes; 3) one thinner, smooth, tightly woven SQUARE CHAIN, about 2 mm, with fine dense slanted plates as in image 2. It is not a curb chain and not a rope. Same thickness, proportions and link shapes as the references: slim and delicate. No fourth piece, no ring, no tag, no clasp visible. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text, no logo, no people, no hands, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "W515C1",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "W515C1-1.png",
+    "stack_b.jpg",
+    "macro.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, composition, camera and light exactly, and keep it a real photograph. Change only this: 1) the background glass and mist become lighter and paler, almost white with only a breath of ice blue. 2) the skin is natural, even and neutral, a little less orange. 3) The square chain must match the last image (real product macro, the left strand running beside the box chain): a slim, rounded-square, tightly woven cord about 2 mm thick, built of very fine, densely packed small slanted ovals, about twice as many per centimetre as the box chain has cubes, no open loops, no flat ribbon, no wide plates, no curb or braid look, slightly thinner than the box chain. The cuff becomes slightly slimmer, about 4 mm. The cuff and box chain stay. Exactly three pieces: cuff, box chain, square chain. No text, no logo.",
+   "used": false
+  },
+  {
+   "ad": "W515C2",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "W515C2-1.png",
+    "stack_b.jpg",
+    "macro.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, composition, camera and light exactly, and keep it a real photograph. Change only this: 1) The square chain must match the last image (real product macro, the left strand running beside the box chain): a slim, rounded-square, tightly woven cord about 2 mm thick, built of very fine, densely packed small slanted ovals, about twice as many per centimetre as the box chain has cubes, no open loops, no flat ribbon, no wide plates, no curb or braid look, slightly thinner than the box chain. 2) the background becomes lighter and paler, almost white with a breath of ice blue. The cuff and box chain stay as they are. Exactly three pieces: cuff, box chain, square chain. No text, no logo.",
+   "used": true
+  },
+  {
+   "ad": "W515C3",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "W515C3-1.png",
+    "stack_b.jpg",
+    "macro.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, composition, camera and light exactly, and keep it a real photograph. Change only this: 1) the chrome sphere becomes much lighter: it mirrors a bright white studio, so its surface is nearly white and pale ice blue with only a few thin soft grey lines, never dark grey. The frosting on the left stays, as a fine, clean, white bloom without dark specks. 2) The square chain must match the last image (real product macro, the left strand running beside the box chain): a slim, rounded-square, tightly woven cord about 2 mm thick, built of very fine, densely packed small slanted ovals, about twice as many per centimetre as the box chain has cubes, no open loops, no flat ribbon, no wide plates, no curb or braid look, slightly thinner than the box chain. 3) the box chain is one single slim row of square cubes with small dark gaps as in the last image, not a double row. The cuff stays. Exactly three pieces: cuff, box chain, square chain. No text, no logo.",
+   "used": true
+  },
+  {
+   "ad": "W515C1",
+   "take": 3,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "W515C1-2.png",
+    "stack_b.jpg",
+    "macro.jpg",
+    "bs.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, light and palette and keep it a real photograph. Change only this: 1) the camera comes closer, so the wrist is about 38 percent of the picture width and the jewelry is bigger and can be studied link by link; the wrist sits slightly below the middle, the hand with relaxed fingers stays fully in the picture, the top fifth stays empty pale glass and mist. 2) Image 3 is a macro of the real square chain (left strand) beside the real box chain (right strand), image 2 shows them on a wrist, image 4 shows the same two chain models in gold, for link shape only. The square chain is a slim solid-looking cord with a square cross-section, about 2 mm, of very fine, tightly packed, smooth slanted rounded plates in two neighbouring rows that meet along a soft ridge; it bends softly, has no open loops and is never a curb, rope or braid, and never one row of wide flat plates. The cuff and the box chain keep their shape. Exactly three pieces: cuff, box chain, square chain. No ring, text or logo.",
+   "used": true
+  },
+  {
+   "ad": "W515C2",
+   "take": 3,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "W515C2-2.png",
+    "stack_b.jpg",
+    "macro.jpg",
+    "bs.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the scene, light and palette and keep it a real photograph. Change only this: Image 3 is a macro of the real square chain (left strand) beside the real box chain (right strand), image 2 shows them on a wrist, image 4 shows the same two chain models in gold, for link shape only. The square chain is a slim solid-looking cord with a square cross-section, about 2 mm, of very fine, tightly packed, smooth slanted rounded plates in two neighbouring rows that meet along a soft ridge; it bends softly, has no open loops and is never a curb, rope or braid, and never one row of wide flat plates. Only the lowest chain on the column changes; the cuff, the box chain, the column and the mist stay as they are. Exactly three pieces. No text or logo.",
+   "used": false
+  },
+  {
+   "ad": "W515C2",
+   "take": 4,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "W515C2-2.png",
+    "c3m.jpg",
+    "macro.jpg"
+   ],
+   "prompt": "Edit image 1. Keep everything exactly as it is, and keep it a real photograph. Only the lowest, third chain on the column changes: it becomes the slim right-hand chain of image 2 and the left strand of image 3, a solid cord about 2 mm thick with a square cross-section and real depth, built of fine, densely packed, slightly rounded slanted links with thin dark lines between them, clearly finer than the box chain above. No flat ribbon, no wide plates, no petals, no curb. The cuff, the box chain, the column, the mist and the background stay unchanged. Exactly three pieces. No text or logo.",
+   "used": true
+  }
+ ]
+}
