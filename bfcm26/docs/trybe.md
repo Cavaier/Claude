@@ -9,3 +9,8 @@
 - **Dubbing tools (researched, not tested):** HeyGen video translation, Precision mode, for voice + lips. ElevenLabs Dubbing has sv, no, pl, nl but no lip sync.
 - Johnathan Parkerson's videos show as launchable but `get_submission` answers not found.
 Terms read Jan 1, 2027: https://jointrybe.com/brand/terms-of-service and https://jointrybe.com/creator/terms-of-service
+
+## State (Jan 1, 2027)
+- US, both PAUSED in campaign `120256955109120496`, own ad set `US | Eli | TCPA | TRYBE Alannah` `120256956682780496`: C2 ad `120256956684240496`, C3 ad `120256956685100496`. Women's 3x stack page, Shop off, codes in link and name. C1 (Christmas line) held back.
+- EU: uploaded like normal together with the canvas batches, once Cavaier - EU (Meta) is connected in Trybe.
+- Translations: WAIT until Eli says so. Eli says approval from Alannah is already in place, so don't message Alannah.

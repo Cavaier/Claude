@@ -229,5 +229,101 @@
   "product": "Duo necklace, gold or black",
   "idea": "One calm take per film, logo only",
   "funnel": "TOF"
+ },
+ {
+  "batch": "M573",
+  "type": "Frame film",
+  "product": "2x duo, silver or black",
+  "idea": "One unbroken slow-motion take per film, in the spirit of M562C3: hard sun and shade moving over a forearm, near-black clean background, silver shining. Three clearly different takes",
+  "funnel": "TOF",
+  "slot": "M558"
+ },
+ {
+  "batch": "M574",
+  "type": "Graphics",
+  "product": "Men's 3x stack and cuff, black",
+  "idea": "Huge real product cut-outs cropped by the edges on one flat pale colour, tiny logo, one spaced word. Spirit of W514C2, but other colours, crops and pieces",
+  "funnel": "TOF",
+  "slot": "M559"
+ },
+ {
+  "batch": "M575",
+  "type": "Real photo",
+  "product": "3x stack, silver",
+  "idea": "Real studio macro, in the spirit of M566C3: very close, sharp metal, pale background, a few quiet words at most",
+  "funnel": "TOF",
+  "slot": "M565"
+ },
+ {
+  "batch": "M576",
+  "type": "IM8",
+  "product": "2x duo, black",
+  "idea": "Three IM8 layouts not used yet this week",
+  "funnel": "MOF",
+  "slot": "M567"
+ },
+ {
+  "batch": "M577",
+  "type": "Frame film",
+  "product": "3x stack, gold or silver",
+  "idea": "One unbroken slow-motion take per film in soft daylight: cloth, pocket, sleeve, walking. Bright, not silhouette",
+  "funnel": "TOF",
+  "slot": "M569"
+ },
+ {
+  "batch": "M578",
+  "type": "IM8",
+  "product": "3x stack, silver",
+  "idea": "Three IM8 layouts that help decide: what you get, size, finish. Not used yet this week",
+  "funnel": "BOF",
+  "slot": "M570"
+ },
+ {
+  "batch": "M579",
+  "type": "Graphics",
+  "product": "2x duo, gold",
+  "idea": "Type and white space: poster-like, one or two words large and light, one small real product cut-out",
+  "funnel": "TOF",
+  "slot": "M571"
+ },
+ {
+  "batch": "W524",
+  "type": "Graphics",
+  "product": "Women's 3x stack, gold",
+  "idea": "Huge real gold cut-outs cropped by the edges on flat pale colours, tiny logo, one spaced word. Spirit of W514C2, other colours and crops",
+  "funnel": "TOF",
+  "slot": "W509"
+ },
+ {
+  "batch": "W525",
+  "type": "Frame film",
+  "product": "2x duo, silver or black",
+  "idea": "One unbroken slow-motion take per film: hard sun, shade, skin, metal shining. Women's answer to M562C3",
+  "funnel": "TOF",
+  "slot": "W515"
+ },
+ {
+  "batch": "W526",
+  "type": "IM8",
+  "product": "2x duo, silver",
+  "idea": "Three IM8 layouts not used yet this week",
+  "funnel": "MOF",
+  "slot": "W516"
+ },
+ {
+  "batch": "W527",
+  "type": "Frame film",
+  "product": "3x stack, gold",
+  "idea": "One unbroken slow-motion take per film: fabric, hair, hands, window light. Three different takes",
+  "funnel": "TOF",
+  "slot": "W520"
+ },
+ {
+  "batch": "W528",
+  "type": "Real photo",
+  "product": "3x stack, black",
+  "idea": "Real close macro photos, pale and airy, logo and at most three words. Three different crops and layouts",
+  "funnel": "TOF",
+  "slot": "W522"
  }
 ]

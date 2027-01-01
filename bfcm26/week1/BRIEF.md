@@ -46,3 +46,13 @@ Eli wants extreme diversity: almost no ad this week may look like another. Look 
 - **Size:** one size. Never say S/M/L, adjustable or extension chain for it. Allowed facts: waterproof, sweat and heat resistant, recycled 316L stainless steel, black, silver or gold, jewelry case included, free shipping, Trustpilot 4.5 with 3,000+ reviews.
 - **Don't** add bracelets or rings. Necks and chests are fine, but no face above the nose tip, and no oiled, flexing or sexualised torso.
 - The three listing photos are one shot in three finishes, so use them in at most one ad per batch.
+
+## Round 2: replacements for what Eli deleted (Jan 1, 2027)
+Plan entries with a `slot` in `plan.json` (M573 to M579, W524 to W528), plus single ads M556C4, M564C4, M568C4, M568C5, W511C4 and W511C5 in their existing batches.
+- **Real material only.** No generated images or video at all. Eli deleted nearly every AI batch. Check that a photo is a real camera file (DSC..., shoot names) or a Shopify listing photo: Figma fills named "Gemini...", "AI_image_generation...", "slightly_change_pose...", "Change_hand_pose..." are AI.
+- **Loved, aim for this level:** W514C2, M562C3, M566C3. Study them first.
+- **Colour grading is what Eli rejects most.** Skin even, warm and natural: never muddy, greenish, pink, orange, chalky or blotchy, nails included. Neutral clean blacks and whites. Metal is the brightest, sharpest thing in frame.
+- **Films:** one unbroken slow-motion take each, 5 to 9 s, no second scene. Logo 200 px, never over skin edges, lips or the product. Music: only `w-s13-tof` (women) or `m-s3-silver` (men), different start points.
+- **Never reuse** a clip, photo, layout or IM8 reference named in any week 1 `copy.md`, deleted batches included, and never look like a deleted ad.
+- If real material is too weak for an ad, say so and leave it out. Two strong ads beat three with a filler.
+- Scratch footage already downloaded: `/tmp/claude-0/s/484374071794/scratchpad/ff` (men) and `fw` (women), cut-outs in `cut/`. Read them, but write only in your own new folder there. RAW sources, LUTs and how to fetch: `bfcm26/docs/frame-method.md`.
