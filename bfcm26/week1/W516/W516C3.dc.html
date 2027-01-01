@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>W516C3 Instant photo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1920px; position: relative; overflow: hidden; background: #EAE7E2; font-family: Figtree, sans-serif; color: #141414">
+<img src="@@W516C3-surface.jpg" alt="" style="position: absolute; display: block; top: 0; left: 0; width: 1080px; height: 1920px; object-fit: cover">
+<div style="position: absolute; top: 420px; left: 160px; width: 760px; height: 922px; background: linear-gradient(160deg, #FCFBF8 0%, #F6F4EF 100%); border-radius: 5px; transform: rotate(-3deg); box-shadow: 0 1px 2px rgba(60,48,36,0.25), 10px 16px 26px rgba(60,48,36,0.22), 26px 44px 70px rgba(60,48,36,0.16)">
+<img src="@@W516C3-instant.jpg" alt="Instant photo of the gold 2x Duo against blue sky" style="position: absolute; top: 44px; left: 40px; width: 680px; height: 680px; object-fit: cover; display: block; border-radius: 2px; box-shadow: inset 0 0 3px rgba(0,0,0,0.4)">
+</div>
+<img src="@@cavaier-logo-black.svg" alt="Cavaier" style="position: absolute; display: block; width: 120px; top: 1484px; left: 480px">
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1920}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
