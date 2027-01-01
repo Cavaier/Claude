@@ -31,6 +31,7 @@ class Component extends DCLogic {
 '''
 out=[]
 def put(name,title,x,y,w,h,html):
+    if name in (json.load(open(H+'/deleted.json')) if os.path.exists(H+'/deleted.json') else []): return   # Eli deleted it
     f=('Main' if name=='M555C1' else name)+'.dc.html';open(C+'/'+f,'w').write(html);cv['boards'][f]=dict(x=x,y=y,w=w,h=h,title=title,is_interactive=True)
     if f not in cv['order']:cv['order'].append(f)
     out.append(f)
@@ -55,6 +56,7 @@ for b in sys.argv[1:]:
 I=cv['notes']['info'];done=[k[:-4].upper() for k in cv['notes'] if k.endswith('copy')]
 allb=sorted(P)
 gone=json.load(open(H+'/deleted.json')) if os.path.exists(H+'/deleted.json') else []
+gone=['M555C1' if g=='Main' else g for g in gone]
 dead=[b for b in allb if all(f'{b}C{i}' in gone for i in (1,2,3))]
 for b in dead: cv['notes'][b.lower()]['text']=re.sub(r'(FOR APPROVAL|IN PROGRESS)$','DELETED',cv['notes'][b.lower()]['text'])
 done=[b for b in done if b not in dead]

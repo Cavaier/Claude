@@ -30,3 +30,5 @@ Real Frame.io footage, 120 fps, every real frame played at 25 fps (4.8x slow). N
 | W517C3 | Fingertips lifting off the clasp, black cloth | Women Session 6 C0479 | 8.30–10.14 s |
 
 Music: w-s13-tof from 0 s. Logo: official white SVG, 200 px. Grade: `vac.py` at gamma 1.0–1.12, with neutral blacks.
+
+W517C3 regraded Jan 1, 2027 (Eli): warm tanned skin, deep clean black cloth, dust removed from the cloth. `grade-C3.py` 1.55 .75 1.04 .27, `build-C3.sh`.
