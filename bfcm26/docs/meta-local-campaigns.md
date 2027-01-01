@@ -96,3 +96,4 @@ Eli asked for a rebuild with standard attribution and **exactly the same campaig
 - **All 30 weekly batches go to every country: EU, US, SE, NO, PL, NL, BE (Eli, Jan 1, 2027).** Finland is inactive: ignore it.
 - EU ad sets, confirmed by Eli: the countries of ⚫ BF26 \| CBO (`120250500819030617`) minus SE, NO, PL, NL and BE: MO, IE, IT, JE, JP, IM, GG, MX, NZ, CA, SG, KR, ES, CH, AE, GB, IL, FI, DK, GR, AU, CL, PE, AT, KW, HK, HR, PT, LU, BG, CZ, SI, CO, IS, SK, LT, HU, CY, RO, QA, FR, BH, DE, MT, OM, EE, LV.
 - Same ad set template as the country campaigns (website destination, 7-day click + 1-day engaged view), pixel `834945237778661`.
+- **Check `destination_spec` on every ad, not one per account.** On Jan 1 W505C1-SE and all 12 PL ads in W505/M550 had no Shop opt-out (Meta had dropped it on the originals too, and reusing `creative_id` copied the gap). Fixed with new creatives on the rebuilt ads.
