@@ -1,0 +1,130 @@
+{
+ "image_model": "gpt-image-2.5-sunburst, 1152x2048, high",
+ "video_model": "dreamina-seedance-2-5-260628",
+ "settings": "5 s, draft true, 480p, upscaled to 1080x1920 locally",
+ "music": "bfcm26/video-ad/music/m-s3-silver.mp3 from 3 s",
+ "references": "Shopify packshots, men's silver: Minimal Cuff, Cube Bracelet (box chain), Rope Bracelet (square chain), plus a crop of both chains",
+ "ads": {
+  "M567C1": {
+   "image_generations": 2,
+   "seedance_drafts": 2,
+   "images": [
+    {
+     "prompt": "White studio world. A deep, perfectly smooth bed of very fine white mineral powder, like sifted plaster, fills the lower part and fades into a seamless white background. The three pieces float horizontally in the air just 2 centimetres ABOVE the powder, falling flat, caught at high shutter speed, each throwing a soft separate shadow on the powder beneath it: the cuff in front, the two chain loops behind it to the left and right, none of them touching or overlapping each other. Camera at a low three-quarter angle. Soft large window light from the left, luminous, white on white, the metal is the brightest and crispest thing in the picture. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are bright polished silver steel, clean neutral chrome reflections, never grey and dull. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm. ",
+     "refs": [
+      "cuff_s.jpg",
+      "box_s.jpg",
+      "sq_s.jpg",
+      "det_s.jpg"
+     ],
+     "take": 1
+    },
+    {
+     "prompt": "Edit reference image 1. Same camera, same framing, same light, same white powder surface, same three pieces of jewelry, same left-right positions, same size and same orientation. Only one change: the three pieces have now come down and REST ON TOP of the powder. The powder is firm, smooth and packed, so every piece lies on it completely visible all the way round, nothing buried or covered, each with a thin dark contact shadow directly beneath it. Level out the powder where the chains lie so that the full loop of each chain shows every link in front and at the back. The cuff lies in front at about 66% of the picture height, the box chain behind left, the square chain behind right at about 52%, no overlap, and all three complete with at least 5% margin to the picture edges. The chains stay as thin as in image 1 and keep their exact links: box chain (reference 3), square chain (reference 4). The bar tags stay blank. No text, no added objects.",
+     "refs": [
+      "M567C1-1.png",
+      "cuff_s.jpg",
+      "box_s.jpg",
+      "sq_s.jpg"
+     ],
+     "take": 2
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270101222118-c154h",
+     "prompt": "Extreme slow motion, 1000 fps feel. The three pieces sink straight down very slowly, perfectly level, by only about two centimetres, without turning or tilting, and their shadows come closer beneath them. They touch down on the soft white powder one after the other, the cuff last, sink in by a millimetre and come to rest. A tiny soft breath of white powder lifts low around each one and settles again. For the last second everything lies completely still on the powder. Camera locked, with an almost invisible slow push in. There are exactly three pieces from the first to the last frame: one rigid open silver cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "M567C1-1.png",
+     "draft": 1,
+     "used": false
+    },
+    {
+     "task_id": "cgt-20270101222454-y0imy",
+     "prompt": "Extreme slow motion, 1000 fps feel, camera locked. The three pieces float just above the firm white powder and sink straight down very slowly and evenly, perfectly level, without turning or tilting, their soft shadows closing in beneath them. They touch down gently, the two chains first, the cuff last, and come to rest ON TOP of the firm powder, fully visible, never buried. Only a faint low breath of fine white dust drifts along the surface and disappears. For the last second everything lies completely still. There are exactly three pieces from the first to the last frame: one rigid open silver cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "M567C1-1.png",
+     "end": "M567C1-2.png",
+     "draft": 2,
+     "used": true
+    }
+   ],
+   "finish": "Draft 2 (first + last frame). The landing dust cloud hid the chains, so those frames were cut and replaced with a local motion blend from just above the powder to the settled frame. Fine link detail of the start or end image added back on the jewelry in the 1080x1920 upscale."
+  },
+  "M567C2": {
+   "image_generations": 2,
+   "seedance_drafts": 2,
+   "images": [
+    {
+     "prompt": "White studio world. A large sheet of thin white stretch jersey is pulled tight like a trampoline and fills the whole lower two thirds of the frame, matte with a visible fine knit, lit by low raking side light from the right. The three pieces have just landed on it and press small soft dents into the cloth with fine tension folds radiating from them. View from above at a steep 65 degree angle. The cuff lies flat in the lower middle, the box chain as a loose closed loop upper left, the square chain as a loose closed loop upper right, clear cloth between all three, no overlap. Pale clean white with delicate light grey shadows in the folds. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are bright polished silver steel, clean neutral chrome reflections, never grey and dull. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm. ",
+     "refs": [
+      "cuff_s.jpg",
+      "box_s.jpg",
+      "sq_s.jpg",
+      "det_s.jpg"
+     ],
+     "take": 1
+    },
+    {
+     "prompt": "White studio world. A large sheet of thin white stretch jersey is pulled tight like a trampoline and fills the whole frame, matte with a visible fine knit, lit by low raking side light from the right. The three pieces have just landed on it and press small soft dents into the cloth with fine tension folds radiating from them. Strict top-down view, camera looking straight down. They lie in one loose diagonal line from upper right to lower left, one after the other like stepping stones, each turned to a different angle: first the square chain loop, in the middle the cuff with its gap pointing to the upper left, last the box chain loop. Clear cloth between them, no overlap. Each about 42% of the picture width. Pale clean white with delicate light grey shadows in the folds. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are bright polished silver steel, clean neutral chrome reflections, never grey and dull. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm.  IMPORTANT composition rule: the arrangement must never resemble a face, so never two loops side by side above or below one curve.",
+     "refs": [
+      "cuff_s.jpg",
+      "box_s.jpg",
+      "sq_s.jpg",
+      "det_s.jpg"
+     ],
+     "take": 2
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270101222330-alope",
+     "prompt": "Extreme slow motion, straight down view, camera locked. The three pieces have just landed on the tight white stretch cloth. The cloth gives under them and springs softly: it sinks a little and rises again in one calm wave that fades out, and the three pieces ride gently down and up with it and settle. The fine tension folds around each piece lengthen and then relax, soft grey shadows breathe across the white cloth. The pieces keep their place and their angle, they do not slide, turn or fly up. At the end everything is completely calm. There are exactly three pieces from the first to the last frame: one rigid open silver cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "M567C2-s.png",
+     "draft": 1,
+     "used": false
+    },
+    {
+     "task_id": "cgt-20270101223243-1btyo",
+     "prompt": "Extreme slow motion, straight down view, camera locked. The three pieces hang in the air just above the white stretch cloth and sink down onto it very slowly and evenly, each keeping its place and its angle. They touch the cloth softly one after the other, first the cuff, then the square chain, last the box chain. Around each piece fine tension folds grow out into the tight white cloth and one soft wave runs outward and fades. Then everything lies completely calm. The short extender chains and the grey steel bar tags stay in the same position beside their chain and stay clearly visible, they never flip or cross the chain. There are exactly three pieces from the first to the last frame: one rigid open silver cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "M567C2-air.png",
+     "end": "M567C2-s.png",
+     "draft": 2,
+     "used": true
+    }
+   ],
+   "finish": "Draft 2 (first + last frame). First frame is an airborne frame of draft 1 with the two tags toned to steel grey. 3.5% crop, exposure evened at the end. Fine link detail of the start or end image added back on the jewelry in the 1080x1920 upscale."
+  },
+  "M567C3": {
+   "image_generations": 1,
+   "seedance_drafts": 2,
+   "images": [
+    {
+     "prompt": "White studio world. A glossy white glass table with a perfect soft mirror reflection, seamless pure white background, horizon invisible. The cuff STANDS upright on its thin edge like a hoop, open gap towards the upper right, tilted a little, about to rock and settle, its face turned three-quarters to the camera, with a clean mirror reflection beneath it. In front of it, flat on the glass, lie the two closed chain loops side by side, low and wide seen from a low camera, one on the left and one on the right, not touching each other or the cuff. Crisp studio light with long black flag reflections that give the silver strong contrast. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are bright polished silver steel, clean neutral chrome reflections, never grey and dull. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm. ",
+     "refs": [
+      "cuff_s.jpg",
+      "box_s.jpg",
+      "sq_s.jpg",
+      "det_s.jpg"
+     ],
+     "take": 1
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270101222121-7xcd1",
+     "prompt": "Extreme slow motion. The upright cuff rocks gently on its edge on the glossy white glass, like a coin that is coming to rest: it rolls a few degrees to the left, a few degrees back to the right, each time less, and comes to a calm standstill, still upright. It stays in its place, never falls, never spins round. Its mirror reflection moves exactly with it and long soft reflections glide along the polished band. The two chain bracelets in front lie completely still. Camera locked with a very slow push in. There are exactly three pieces from the first to the last frame: one rigid open silver cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "M567C3-1.png",
+     "draft": 1,
+     "used": false
+    },
+    {
+     "task_id": "cgt-20270101222329-q8wh7",
+     "prompt": "Extreme slow motion, camera completely locked, no zoom. The upright cuff rocks gently on its edge on the glossy white glass, like a coin that is coming to rest: it rolls a few degrees to the left, a few degrees back to the right, each time less, and comes to a calm standstill, still upright. It stays in its place, never falls, never spins round. Its mirror reflection moves exactly with it and long soft reflections glide along the polished band. The two chain bracelets in front lie completely still. There are exactly three pieces from the first to the last frame: one rigid open silver cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "M567C3-s.png",
+     "draft": 2,
+     "used": true
+    }
+   ],
+   "finish": "Draft 2, first 17 frames cut (fast spin), slowed 1.17x. Edge artefacts from padding the start frame painted out locally. Fine link detail of the start or end image added back on the jewelry in the 1080x1920 upscale."
+  }
+ }
+}

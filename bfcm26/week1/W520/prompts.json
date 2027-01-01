@@ -1,0 +1,117 @@
+{
+ "image_model": "gpt-image-2.5-sunburst, 1152x2048, high",
+ "video_model": "dreamina-seedance-2-5-260628",
+ "settings": "5 s, draft true, 480p, upscaled to 1080x1920 locally",
+ "music": "bfcm26/video-ad/music/w-s13-tof.mp3 from 3 s",
+ "references": "Shopify packshots, women's black: Minimal Cuff, Cube Bracelet (box chain), Rope Bracelet (square chain), plus a crop of both chains",
+ "ads": {
+  "W520C1": {
+   "image_generations": 2,
+   "seedance_drafts": 1,
+   "images": [
+    {
+     "prompt": "Ink-dark, perfectly still water at blue hour reaching to a soft pale cold glow at a low blurred horizon that lies at 30% from the top. Camera just above the water. The cuff stands upright and is half emerged from the water like a slender open arch, its two ends below the surface, and its flawless mirror reflection below completes it into an oval. One fine circular ripple spreads from it. In front of it, resting flat and weightless on the surface of the water, lie the two closed chain loops, one left and one right, not touching, each with a thin bright meniscus of light around it. The pale glow draws long bright silver highlights on all the black metal so it stands clearly out from the dark water. No waves, no splash, no foam, no drops. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are deep glossy black polished steel with crisp bright white-silver highlights along every edge and link, clearly shining. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm. ",
+     "refs": [
+      "cuff_b.jpg",
+      "box_b.jpg",
+      "sq_b.jpg",
+      "det_b.jpg"
+     ],
+     "take": 1
+    },
+    {
+     "prompt": "Ink-dark, perfectly still water at blue hour reaching to a soft pale cold glow at a low blurred horizon that lies at 28% from the top. Camera just above the water. The cuff stands upright in the water, rising out of it as ONE single unbroken arch like a slender bridge: the closed curve is at the TOP, the gap and both ends are hidden under the surface. Its flawless mirror reflection below completes it into one full oval. One fine circular ripple spreads from it. The arch stands left of the centre. The square chain loop lies flat on the surface of the water right behind and to the right of it, the box chain loop lies flat on the water in the foreground, right of the centre, larger because it is closer. All three separated by clear water. Pale glow draws long bright silver highlights on all the black metal so it stands clearly out from the dark water. No waves, no splash, no foam, no drops. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are deep glossy black polished steel with crisp bright white-silver highlights along every edge and link, clearly shining. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm.  IMPORTANT composition rule: the arrangement must never resemble a face, so never two loops side by side above or below one curve.",
+     "refs": [
+      "cuff_b.jpg",
+      "box_b.jpg",
+      "sq_b.jpg",
+      "det_b.jpg"
+     ],
+     "take": 2
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270101222329-wy418",
+     "prompt": "Extreme slow motion, camera locked at the water line. The upright black cuff rises very slowly and perfectly vertically out of the dark still water by about one centimetre, its two lower ends always staying under the surface, and its mirror reflection grows with it. Fine, low, perfectly circular ripples spread slowly outward from it. The two chain bracelets float flat on the surface and ride up and down by a hair as the ripples pass beneath them, without drifting or bending. The cold glow of the horizon glides along the polished black metal as bright silver highlights. Water as smooth as ink, no splash, no foam, no drops, no waves. There are exactly three pieces from the first to the last frame: one rigid open black cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "W520C1-2.png",
+     "draft": 1,
+     "used": true
+    }
+   ],
+   "finish": "Draft 1, first 5 frames cut (colour shift). Fine link detail of the start or end image added back on the jewelry in the 1080x1920 upscale."
+  },
+  "W520C2": {
+   "image_generations": 2,
+   "seedance_drafts": 1,
+   "images": [
+    {
+     "prompt": "A single smooth, flat-topped, wet black basalt pebble, wide as a hand, lies as a tiny island in ink-black mirror-still water, the water line exactly at its edge. The three pieces lie on its flat top: the cuff in front, the box chain as a closed loop behind left, the square chain as a closed loop behind right, clearly separated from each other, no overlap, all completely on the stone. One huge soft white overhead light is mirrored as a broad pale silver gradient across the water behind and beside the stone, and gives each piece long bright crisp highlights. View from above at 45 degrees. The stone is matte and charcoal so the glossy black metal shines against it. No waves, no splash, no foam, no drops. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are deep glossy black polished steel with crisp bright white-silver highlights along every edge and link, clearly shining. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm. ",
+     "refs": [
+      "cuff_b.jpg",
+      "box_b.jpg",
+      "sq_b.jpg",
+      "det_b.jpg"
+     ],
+     "take": 1
+    },
+    {
+     "prompt": "A single smooth, flat-topped, wet black basalt stone lies as a tiny island in ink-black mirror-still water, the water line exactly at its edge. On its flat top the two chain loops lie loosely over each other, crossing like two offset ovals, on the right half of the stone, each link of both clearly readable; the cuff lies on the left half, turned so that its gap points to the lower left, not touching the chains. One huge soft white overhead light is mirrored as a broad pale silver gradient across the water beside the stone, and gives each piece long bright crisp highlights. View from above at 45 degrees. The stone is matte and charcoal so the glossy black metal shines against it. No waves, no splash, no foam, no drops. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are deep glossy black polished steel with crisp bright white-silver highlights along every edge and link, clearly shining. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm.  IMPORTANT composition rule: the arrangement must never resemble a face, so never two loops side by side above or below one curve.",
+     "refs": [
+      "cuff_b.jpg",
+      "box_b.jpg",
+      "sq_b.jpg",
+      "det_b.jpg"
+     ],
+     "take": 2
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270101222329-29fgm",
+     "prompt": "Extreme slow motion. The camera glides very slowly and evenly a little to the left at a constant distance, no zoom. The dark stone rises by a few millimetres out of the ink-black still water, a thin bright water line slides down around its edge, and one low smooth ripple travels outward through the pale reflection. Bright silver highlights glide along the cuff and the links of the chains because the camera moves. The cuff and both chain bracelets lie completely still on the stone. No splash, no foam, no drops, no waves, no water on the jewelry. There are exactly three pieces from the first to the last frame: one rigid open black cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "W520C2-2.png",
+     "draft": 1,
+     "used": true
+    }
+   ],
+   "finish": "Draft 1. Fine link detail of the start or end image added back on the jewelry in the 1080x1920 upscale."
+  },
+  "W520C3": {
+   "image_generations": 2,
+   "seedance_drafts": 1,
+   "images": [
+    {
+     "prompt": "Strict bird's-eye view straight down on ink-black, perfectly still water. One huge round white lamp high above is mirrored in it as ONE large luminous pale silver-white disc, like a full moon, with a diameter of 80% of the picture width, centred at 53% of the picture height; everything outside it is deep ink black. The three black pieces float flat on the surface INSIDE the bright disc, in crisp graphic contrast to it: the cuff seen from above as a slim open oval at the lower middle, the two closed chain loops above it, one left and one right, none of them touching. They are black with fine silver-white highlights on the edges and links. A very faint concentric ripple bends the edge of the disc. No foam, no splash, no drops. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are deep glossy black polished steel with crisp bright white-silver highlights along every edge and link, clearly shining. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm. ",
+     "refs": [
+      "cuff_b.jpg",
+      "box_b.jpg",
+      "sq_b.jpg",
+      "det_b.jpg"
+     ],
+     "take": 1
+    },
+    {
+     "prompt": "Strict bird's-eye view straight down on ink-black, perfectly still water. One huge round white lamp high above is mirrored in it as ONE large luminous pale silver-white disc, like a full moon, with a diameter of 86% of the picture width, centred at 53% of the picture height; everything outside it is deep ink black. The three black pieces float flat on the surface INSIDE the bright disc in crisp graphic contrast to it, as three circles in one diagonal row from upper left to lower right, each overlapping the next one by about a fifth, like a chain of rings in a modernist drawing: first the box chain loop, in the middle the cuff with its gap pointing to the upper right, last the square chain loop. Every piece is seen from directly above and almost perfectly round. They are black with fine silver-white highlights on the edges and links. A very faint concentric ripple bends the edge of the disc. No foam, no splash, no drops. PRODUCT, must match the reference photos exactly. EXACTLY THREE separate pieces, no more, no fewer: (1) ONE slim rigid open CUFF (reference 1): a flat polished band about 4 mm tall and 1.5 mm thick, oval, with ONE gap between two straight square-cut ends, outside face completely plain with no engraving; (2) ONE thin BOX CHAIN bracelet (reference 2, link detail top half of reference 4): a single row of tiny open cube links; (3) ONE thin SQUARE CHAIN bracelet (reference 3, link detail bottom half of reference 4): a smooth, dense, four-sided slinky of tight slanted plates with no holes, never a curb, rope, braid or herringbone chain. The two chains are VERY THIN: each is about 2.5 mm wide on a loop 65 mm across, so the loop is about 26 times wider than the chain is thick, just as in the references. Do not make them thicker. Each chain is CLOSED into one loop with one small lobster clasp, one short extender of small oval links and ONE small flat rectangular bar tag, lying with its plain polished BLANK back up: no letters anywhere. So two tags in total. All pieces are deep glossy black polished steel with crisp bright white-silver highlights along every edge and link, clearly shining. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, lots of empty space, true reflections, real texture, not CGI. No person, no hand, no text, no logo, no sparkle, no star, no lens flare, no other objects. Vertical 9:16. All jewelry, complete and uncropped, between 34% and 72% of the picture height and at least 8% away from the left and right edges; the top quarter is plain and calm.  IMPORTANT composition rule: the arrangement must never resemble a face, so never two loops side by side above or below one curve.",
+     "refs": [
+      "cuff_b.jpg",
+      "box_b.jpg",
+      "sq_b.jpg",
+      "det_b.jpg"
+     ],
+     "take": 2
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270101222329-lh02w",
+     "prompt": "Extreme slow motion, strict top-down view, camera locked, no zoom. One very low, smooth circular ripple spreads through the ink-black water and the edge of the big bright moon-like reflection bends and breathes slowly like liquid silver. The three black pieces float flat on the surface, hold their positions and overlap exactly as they are, and rock by only a hair as the ripple passes, so that fine white highlights travel along their edges and links. No splash, no foam, no drops, no sinking. There are exactly three pieces from the first to the last frame: one rigid open black cuff, one thin box chain bracelet and one thin square chain bracelet. Every piece keeps exactly its shape, its links, its clasp, its blank bar tag and its thickness; the chains keep their oval loop shape like stiff wire, they never bend, fold, melt, merge or open; the cuff never closes or bends. Nothing added, nothing removed, no lettering appears. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant light without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "W520C3-2.png",
+     "draft": 1,
+     "used": true
+    }
+   ],
+   "finish": "Draft 1. Fine link detail of the start or end image added back on the jewelry in the 1080x1920 upscale."
+  }
+ }
+}
