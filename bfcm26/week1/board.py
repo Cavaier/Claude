@@ -54,7 +54,13 @@ for b in sys.argv[1:]:
     n['text']=re.sub(r'IN PROGRESS$','FOR APPROVAL',re.sub(r'( · (TOF|MOF|BOF))? · (IN PROGRESS|FOR APPROVAL)$',f" · {p['funnel']} · IN PROGRESS",n['text']))
 I=cv['notes']['info'];done=[k[:-4].upper() for k in cv['notes'] if k.endswith('copy')]
 allb=sorted(P)
+gone=json.load(open(H+'/deleted.json')) if os.path.exists(H+'/deleted.json') else []
+dead=[b for b in allb if all(f'{b}C{i}' in gone for i in (1,2,3))]
+for b in dead: cv['notes'][b.lower()]['text']=re.sub(r'(FOR APPROVAL|IN PROGRESS)$','DELETED',cv['notes'][b.lower()]['text'])
+done=[b for b in done if b not in dead]
+if 'noteOrder' in cv: cv['noteOrder']+=[k for k in cv['notes'] if k not in cv['noteOrder']]
 I['text']=re.sub(r'(FOR APPROVAL: .*\n)?IN PROGRESS: .*',lambda m:'FOR APPROVAL: '+', '.join(sorted(done))+'\nIN PROGRESS: '+(', '.join(x for x in allb if x not in done) or 'none'),I['text'])
 if 'Funnel:' not in I['text']: I['text']=I['text'].replace('no offer.','no offer.\nFunnel: 20 TOF, 7 MOF, 3 BOF.',1)
+I['text']=re.sub(r'(\nDELETED: .*)?\n\nMEN\n','\nDELETED: '+(', '.join(dead) or 'none')+'\n\nMEN\n',I['text'],count=1)
 json.dump(cv,open(C+'/canvas.json','w'),ensure_ascii=False)
 print(json.dumps([{'as':'project/'+f,'path':os.path.realpath(C+'/'+f)} for f in ['canvas.json']+out]));print(I['text'][:330]);print([n['text'] for k,n in cv['notes'].items() if len(k)==4 and n['x']>0])

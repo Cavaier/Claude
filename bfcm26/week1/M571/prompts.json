@@ -1,0 +1,97 @@
+{
+ "refs": {
+  "duo.jpg": "bfcm26/week1/necklace-ref/duo-rope-necklace-black.jpg",
+  "pendant.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/ropeblacknecklace_ce673cc8-6d7a-4140-9b41-8a88a171e802.png (on white, cropped)",
+  "rope.jpg": "https://cdn.shopify.com/s/files/1/0112/3631/1106/files/ropenecklace2-3_2_-2.png (on white, cropped)"
+ },
+ "generations": 6,
+ "finish": "official black logo SVG 130 px; C1 cropped 3.5% to keep the mouth out; C2 light bilateral smoothing on the porcelain only, jewelry untouched. preset.py film not applied (yellows the whites).",
+ "takes": [
+  {
+   "ad": "M571C1",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "duo.jpg",
+    "pendant.jpg",
+    "rope.jpg"
+   ],
+   "prompt": "A man's neck and upper chest in quiet daylight, seen from slightly to his left in a three-quarter view, standing in front of a plain, very pale grey-white wall. The frame is cropped so that only the lower edge of his jaw with short stubble touches the upper part of the picture; no mouth, nose or eyes are visible. He wears a soft, fine-gauge knitted polo in pale mist grey with a soft knitted collar, its buttonless neck opening falling open in a V down to the breastbone. Both chains lie on his skin inside the opening: the short one curves just below the collarbones, the long one drops lower and its bar pendant rests on the breastbone, a little below the middle of the picture, pin-sharp. Natural, even, neutral light-tan male skin with pores, a few fine chest hairs and tiny marks, dry and matte, relaxed posture, never oiled or muscular. Soft window light from the left, the stitches of the knit visible. The jewelry is exactly the black necklace duo in the reference photos (image 1 the whole duo worn, image 2 the pendant and its bail, image 3 a macro of the rope chain): EXACTLY TWO separate necklaces and nothing else. Necklace one: a plain, shorter rope chain without any pendant. Necklace two: a longer rope chain with ONE slim vertical bar pendant hanging from a small folded bail. Both chains are the same model: a fine, round, solid-looking, supple cord only about 2 mm thick, made of tiny, tightly packed slanted links, no open links, no gaps, no thick rope, no leather, no beads. The bar pendant is about 4.5 mm wide and 20 mm long with softly rounded corners, smooth satin black steel, engraved from top to bottom, letters turned 90 degrees clockwise, with the single word CAVAIER: C, A, V, A, I, E, R. Everything is deep black polished steel with fine crisp highlights. The chains hang in smooth curves by their own weight, stay clearly apart from each other along the front and never fuse, branch or end in the air. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text besides the engraving, no logo, no other jewelry. Vertical 9:16.",
+   "used": true
+  },
+  {
+   "ad": "M571C2",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "duo.jpg",
+    "pendant.jpg",
+    "rope.jpg"
+   ],
+   "prompt": "Still life in the calm world of a ceramics studio. One tall hand-thrown bottle vase in raw, unglazed, chalk-white porcelain with a slender neck that widens in a soft shoulder into a full round belly, like a human neck and chest, with faint throwing rings and a fine speckle. It stands on a pale plaster table in front of an empty warm-white wall, slightly right of the middle, the belly cropped a little by the right edge of the picture. The two necklaces are worn around the neck of the vase: the short one rests in a shallow curve on the shoulder, the long one hangs lower over the front of the belly and ends in its bar pendant lying flat on the porcelain a little below the middle of the picture. The closures are hidden behind the vase. Soft morning side light from the left, thin soft shadows of the chains on the porcelain, pin-sharp chains and pendant. The jewelry is exactly the black necklace duo in the reference photos (image 1 the whole duo worn, image 2 the pendant and its bail, image 3 a macro of the rope chain): EXACTLY TWO separate necklaces and nothing else. Necklace one: a plain, shorter rope chain without any pendant. Necklace two: a longer rope chain with ONE slim vertical bar pendant hanging from a small folded bail. Both chains are the same model: a fine, round, solid-looking, supple cord only about 2 mm thick, made of tiny, tightly packed slanted links, no open links, no gaps, no thick rope, no leather, no beads. The bar pendant is about 4.5 mm wide and 20 mm long with softly rounded corners, smooth satin black steel, engraved from top to bottom, letters turned 90 degrees clockwise, with the single word CAVAIER: C, A, V, A, I, E, R. Everything is deep black polished steel with fine crisp highlights. The chains hang in smooth curves by their own weight, stay clearly apart from each other along the front and never fuse, branch or end in the air. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text besides the engraving, no logo, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M571C3",
+   "take": 1,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "duo.jpg",
+    "pendant.jpg",
+    "rope.jpg"
+   ],
+   "prompt": "Still life in a fresh, quiet washroom. A wall of small, square, hand-glazed ceramic tiles in very pale sage green, almost white, slightly uneven and glossy, with thin white grout lines, photographed straight on. One single round white porcelain wall knob, about 5 cm wide, sits in the upper middle of the picture, roughly a third from the top. Both necklaces are hung over this knob and hang straight down in front of the tiles by gravity as two long, narrow, closed loops, one inside the other: the short plain chain ends in a smooth narrow U, the longer one reaches a good way further down in a narrow loop that closes in a V at the bail of the bar pendant, which hangs exactly vertical with its engraved face to the camera, below the middle of the picture. Four separate strands can be counted below the knob. Clear morning light from the upper left, thin soft shadows of the chains on the tiles, one soft window reflection in the glaze. The jewelry is exactly the black necklace duo in the reference photos (image 1 the whole duo worn, image 2 the pendant and its bail, image 3 a macro of the rope chain): EXACTLY TWO separate necklaces and nothing else. Necklace one: a plain, shorter rope chain without any pendant. Necklace two: a longer rope chain with ONE slim vertical bar pendant hanging from a small folded bail. Both chains are the same model: a fine, round, solid-looking, supple cord only about 2 mm thick, made of tiny, tightly packed slanted links, no open links, no gaps, no thick rope, no leather, no beads. The bar pendant is about 4.5 mm wide and 20 mm long with softly rounded corners, smooth satin black steel, engraved from top to bottom, letters turned 90 degrees clockwise, with the single word CAVAIER: C, A, V, A, I, E, R. Everything is deep black polished steel with fine crisp highlights. The chains hang in smooth curves by their own weight, stay clearly apart from each other along the front and never fuse, branch or end in the air. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text besides the engraving, no logo, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M571C2",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "M571C2-1.png",
+    "duo.jpg",
+    "pendant.jpg",
+    "rope.jpg"
+   ],
+   "prompt": "Edit image 1: keep the raw porcelain bottle vase, the wall, the table light and the real photographic look, but correct the size. The vase is BIG, as large as a man's upper body, and the camera is closer to it: its neck is as thick as a man's neck and takes up about 38 percent of the picture width, its open rim lies about 15 percent from the top, and the round belly runs out of the right edge and the bottom edge of the picture, so the table is no longer visible; on the left a strip of empty wall stays. The two necklaces are therefore much finer in relation to the vase, just as they look on the man in image 2: they come from behind the base of the neck on both sides, the short plain one curves over the shoulder of the vase, the long one hangs clearly lower over the front of the belly, and the pendant lies flat on the porcelain at about 65 percent of the picture height. The pendant is only about 3.5 percent of the picture width and 8 percent of its height, the chains only about 1.2 percent of the picture width. The porcelain is chalk-white, neutral, less beige, with fine throwing rings and fewer speckles, and the whole picture is brighter and airier, with one soft patch of morning light on the wall. Image 2 shows the real duo worn, image 3 the real pendant and bail, image 4 a macro of the real chain. The jewelry is exactly the black necklace duo in the reference photos: EXACTLY TWO separate necklaces and nothing else. Necklace one: a plain, shorter rope chain without any pendant. Necklace two: a longer rope chain with ONE slim vertical bar pendant hanging from a small folded bail. Both chains are the same model: a fine, round, solid-looking, supple cord only about 2 mm thick, made of tiny, tightly packed slanted links, no open links, no gaps, no thick rope, no leather, no beads. The bar pendant is about 4.5 mm wide and 20 mm long with softly rounded corners, smooth satin black steel, engraved from top to bottom, letters turned 90 degrees clockwise, with the single word CAVAIER: C, A, V, A, I, E, R. Everything is deep black polished steel with fine crisp highlights. The chains hang in smooth curves by their own weight, stay clearly apart from each other along the front and never fuse, branch or end in the air. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text besides the engraving, no logo, no other jewelry. Vertical 9:16.",
+   "used": false
+  },
+  {
+   "ad": "M571C3",
+   "take": 2,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "M571C3-1.png",
+    "pendant.jpg",
+    "rope.jpg"
+   ],
+   "prompt": "Edit image 1: keep the sage green tile wall, the grout, the light, the two black necklaces and the real photographic look, but move the camera and correct the size. Real necklaces are long: when hung up they drop about 25 and 30 cm, so the point where they hang is far above the picture. There is NO knob, hook or rail in the picture. Exactly four thin straight vertical strands come in over the top edge of the picture, near the middle: the two outer strands belong to the longer necklace, the two inner strands to the shorter plain necklace. The shorter plain one closes in a smooth narrow U a little above the middle of the picture. The longer one continues down and closes in a soft V at the bail of the bar pendant, which hangs exactly vertical, its engraved face to the camera, its lower end at about 70 percent of the picture height. The outer loop is about 17 percent of the picture width, the inner loop about 9 percent, clear tile visible between all strands, no strand touches another. The pendant is about 4 percent of the picture width and 10 percent of its height, the chains about 1.5 percent of the picture width, never thicker. The tiles become slightly paler, an airy whitish sage, with the soft window reflection on the left and thin soft chain shadows to the right. Image 2 shows the real pendant and bail, image 3 a macro of the real chain. The jewelry is exactly the black necklace duo in the reference photos: EXACTLY TWO separate necklaces and nothing else. Necklace one: a plain, shorter rope chain without any pendant. Necklace two: a longer rope chain with ONE slim vertical bar pendant hanging from a small folded bail. Both chains are the same model: a fine, round, solid-looking, supple cord only about 2 mm thick, made of tiny, tightly packed slanted links, no open links, no gaps, no thick rope, no leather, no beads. The bar pendant is about 4.5 mm wide and 20 mm long with softly rounded corners, smooth satin black steel, engraved from top to bottom, letters turned 90 degrees clockwise, with the single word CAVAIER: C, A, V, A, I, E, R. Everything is deep black polished steel with fine crisp highlights. The chains hang in smooth curves by their own weight, stay clearly apart from each other along the front and never fuse, branch or end in the air. A real photograph on a medium format camera with a 100 mm macro lens, natural low-saturation colour, neutral to slightly cool white balance, soft matte contrast, the picture as a whole light and airy. Real surfaces with real texture and tiny imperfections, no CGI look. Minimal, quiet, expensive, lots of empty space. The upper quarter of the picture is calm and empty. No text besides the engraving, no logo, no other jewelry. Vertical 9:16.",
+   "used": true
+  },
+  {
+   "ad": "M571C2",
+   "take": 3,
+   "model": "gpt-image-2.5-sunburst",
+   "size": "1152x2048",
+   "quality": "high",
+   "references": [
+    "M571C2-2.png",
+    "duo.jpg",
+    "pendant.jpg",
+    "rope.jpg"
+   ],
+   "prompt": "Edit image 1. Keep the porcelain vase, the wall, the light, the camera and the composition exactly, and keep it a real photograph. Change only the jewelry, which is twice as large as it should be. Make both necklaces HALF as thick and the bar pendant HALF as big: the pendant including its bail is now only about 75 pixels tall per 1000 pixels of picture height and about 17 pixels wide, the chains only about 6 pixels thick. Compare with image 2, where the same duo is worn on a real neck: same delicate proportion between the neck, the thin chains and the small pendant. The short plain necklace still curves over the shoulder of the vase, the longer one still hangs in a deeper, longer curve over the belly and the small pendant lies at about 70 percent of the picture height. The longer chain and the shorter one stay clearly apart along the front and both disappear behind the neck of the vase. The chains are polished deep black steel with a fine row of small bright sparkling highlights along their length, as in image 2, never matte cord or leather; the pendant is smooth satin black steel, engraved from top to bottom with CAVAIER, letters C, A, V, A, I, E, R, as in image 3. Image 4 is a macro of the chain. Exactly two necklaces and one pendant. No other text, no logo.",
+   "used": true
+  }
+ ]
+}
