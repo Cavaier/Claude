@@ -33,4 +33,4 @@ Evergreen, no offer. 15 men, 15 women. Funnel (Eli): mostly TOF, some MOF, fewes
 | W520 | TOF | AI film | 3x stack, black | Ink-dark water surface, pieces rise out of it |
 | W521 | BOF | IM8 | 3x stack, silver | Ingredient-style material card / week calendar / big claim |
 | W522 | MOF | Carousel | Women's range | One outfit, five finishes and stacks |
-| W523 | TOF | Frame film | 3x stack, silver | Two or three scenes, white linen and sea air, no foam |
+| W523 | TOF | Frame film | 3x stack, black | Two scenes, white linen and daylight (no women's silver footage exists) |
