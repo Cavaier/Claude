@@ -34,3 +34,6 @@ Evergreen, no offer. 15 men, 15 women. Funnel (Eli): mostly TOF, some MOF, fewes
 | W521 | BOF | IM8 | 3x stack, silver | Ingredient-style material card / week calendar / big claim |
 | W522 | MOF | Carousel | Women's range | One outfit, five finishes and stacks |
 | W523 | TOF | Frame film | 3x stack, black | Two scenes, white linen and daylight (no women's silver footage exists) |
+| M570 | MOF | IM8 | Duo necklace, silver | Three IM8 layouts with real product photos |
+| M571 | TOF | AI image | Duo necklace, black | Still worlds and one worn shot, logo only |
+| M572 | TOF | Film | Duo necklace, gold or black | One calm take per film, logo only |

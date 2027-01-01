@@ -208,5 +208,26 @@
   "product": "3x stack, black",
   "idea": "Two scenes, white linen and daylight",
   "funnel": "TOF"
+ },
+ {
+  "batch": "M570",
+  "type": "IM8",
+  "product": "Duo necklace, silver",
+  "idea": "Three IM8 layouts with real product photos",
+  "funnel": "MOF"
+ },
+ {
+  "batch": "M571",
+  "type": "AI image",
+  "product": "Duo necklace, black",
+  "idea": "Still worlds and one worn shot, logo only",
+  "funnel": "TOF"
+ },
+ {
+  "batch": "M572",
+  "type": "Film",
+  "product": "Duo necklace, gold or black",
+  "idea": "One calm take per film, logo only",
+  "funnel": "TOF"
  }
 ]

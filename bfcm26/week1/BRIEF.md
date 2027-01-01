@@ -39,3 +39,10 @@ Eli wants extreme diversity: almost no ad this week may look like another. Look 
 - The machine has 4 cores shared by all helpers: at most 2 threads each, and keep single commands short.
 - Look at everything full size (films: start, middle, end) and fix it before finishing. Say honestly what is weak.
 - Report in at most 10 lines: files, pass or fail per ad, sources, anything weak or uncertain.
+
+## Necklace duo (M570 to M572)
+- **Product:** "Duo Rope Necklace", men's only, handle `duo-rope-necklace-for-him` (EU and US). Black, silver or gold.
+- **What it is:** exactly two fine rope chains (round, tightly twisted, about 2 mm, no visible open links), one shorter and plain, one longer with a slim vertical bar pendant engraved CAVAIER, read top to bottom. Look at `necklace-ref/` at full size, and at the single Rope Necklace and Rope Pendant Necklace listings for close-ups. Count both chains and the one pendant in every image.
+- **Size:** one size. Never say S/M/L, adjustable or extension chain for it. Allowed facts: waterproof, sweat and heat resistant, recycled 316L stainless steel, black, silver or gold, jewelry case included, free shipping, Trustpilot 4.5 with 3,000+ reviews.
+- **Don't** add bracelets or rings. Necks and chests are fine, but no face above the nose tip, and no oiled, flexing or sexualised torso.
+- The three listing photos are one shot in three finishes, so use them in at most one ad per batch.
