@@ -15,8 +15,8 @@ Landing page: `/products/3x-minimal-stack-set-for-her`
 - Headline: Black on White Linen
 - Description: 3x Minimal - Stack Set
 
-## W523C3 · weathered wood
-- Primary text: Warm wood, loose hair, a slow hour.
+## W523C3 · white cloth
+- Primary text: White cotton, bare skin, a slow hour.
 - Headline: A Slow Hour in Black
 - Description: 3x Minimal - Stack Set
 
@@ -27,11 +27,9 @@ Real Frame.io footage, Women / Session 13 / Video, 100 fps, every real frame pla
 
 | Ad | Scene | Clip | Source time |
 |---|---|---|---|
-| W523C1 | 1: jaw, linen collar, hand at the neck (4.4 s) | C0403 | 16.70–17.80 s |
-| W523C1 | 2: hand in the pocket of white linen trousers (4.4 s) | C0387 | 7.20–8.30 s |
+| W523C1 | One take: jaw, linen collar, hand at the neck (8.8 s) | C0403 | 16.70–18.90 s |
 | W523C2 | 1: wrist over a linen knee, the other arm settling (4.2 s) | C0399 | 9.85–10.90 s |
 | W523C2 | 2: folded arms, warm wall (4.4 s) | C0407 | 24.20–25.30 s |
-| W523C3 | 1: stack on weathered wood, loose hair (4.4 s) | C8780 | 19.20–20.30 s |
-| W523C3 | 2: lips beside the stack, white cloth (4.4 s) | C8786 | 13.50–14.60 s |
+| W523C3 | One take: lips beside the stack, white cloth (5.4 s) | C8786 | 13.20–14.56 s |
 
-Music: w-s13-tof from 0 s. Logo: official black SVG, 200 px, on linen or wood (in C1 only in scene 2).
+Music: w-s13-tof from 0 s. Logo: official black SVG, 200 px, on linen or cloth (in C1 on the pale wall).

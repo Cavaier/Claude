@@ -1,0 +1,109 @@
+{
+ "image_model": "gpt-image-2.5-sunburst, 1152x2048, high",
+ "video_model": "dreamina-seedance-2-5-260628",
+ "settings": "5 s, draft true, 480p, upscaled to 1080x1920 locally",
+ "music": "bfcm26/video-ad/music/m-s3-silver.mp3 from 3 s",
+ "finish_all": "Motion-compensated 5-frame average and retiming against the 4-frame texture pulse, Lanczos upscale, light sharpening and grain, no B-frames.",
+ "ads": {
+  "M572C1": {
+   "image_generations": 1,
+   "seedance_drafts": 1,
+   "images": [
+    {
+     "prompt": "Close portrait crop of a man's neck and upper chest, from just under the lower lip down to the breastbone; the mouth, nose and eyes are NOT in the picture. Lean, natural build, about 35, light stubble on the jaw and throat, natural even medium skin with real pores and a few fine hairs, neither orange nor pink, dry skin, not oiled. He wears a deep olive green heavy linen camp-collar overshirt, top three buttons open, collar lying softly. He stands still, turned slightly to the left, in front of a plain dusky grey-green plaster wall, far out of focus. Soft late daylight from a window on the left, one wide gentle band of light across the collarbone and both necklaces, the rest in soft open shade. Both necklaces lie on the skin, one clearly above the other with about 4 cm between their lowest points, fully visible in the open collar, nothing covered by the shirt at the front. The plain necklace lowest point at about 50% of the picture height, the pendant at about 64%. PRODUCT, must match the references exactly (reference 1: the two necklaces together and their true thin scale; reference 2: pendant and chain close up; reference 3: chain close up). EXACTLY TWO separate gold necklaces, no more, no fewer. Both are the same very fine ROUND chain, only about 2 mm thick, smooth like a cord, made of tiny tightly packed slanted links with no holes and no visible open links: never a cable chain, curb, box chain, twisted two-strand rope or flat herringbone. Necklace one is shorter and completely plain. Necklace two is longer and carries ONE slim solid vertical bar pendant, about 4 mm wide, 20 mm tall and 2.5 mm deep with softly rounded edges, hanging from one small plain bail. ONE pendant in total. The pendant shows its plain polished BACK: completely smooth, no engraving, no letters. Light 14k gold: bright, pale, warm yellow, never brassy, orange or dark. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, true reflections, real texture, not CGI. No text, no logo, no bracelet, no ring, no watch, no sparkle, no lens flare, no other objects. Vertical 9:16.",
+     "refs": [
+      "duo-rope-necklace-gold.jpg (crop)",
+      "ropegoldnecklaceside.png (on white)",
+      "ropenecklace2-3.png (on white)"
+     ],
+     "file": "C1-1.jpg"
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270102014540-gcmul",
+     "prompt": "Very slow motion, 120 fps feel, camera locked with an almost invisible slow push in. The man stands still and takes one slow calm breath: the chest and collarbone rise very slightly and sink again, and both necklaces move only with the skin, the pendant rocking by a millimetre or two. The soft band of window light drifts very slowly across the collarbone and a quiet highlight travels along the chains. The open linen collar moves faintly. He does not turn or tilt his head, does not speak or swallow; the mouth, nose and eyes never enter the picture, no hand appears. There are exactly two fine round gold necklaces from the first to the last frame, one plain and one with a single plain bar pendant. Both keep exactly their shape, their thickness, their fine slanted link texture and their distance to each other; they never melt, merge, cross, stretch or open. The pendant stays smooth and blank, no lettering appears. Nothing added, nothing removed. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant exposure without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "C1-1.jpg",
+     "draft": 1,
+     "used": true
+    }
+   ],
+   "finish": "Skin red saturation -16%."
+  },
+  "M572C2": {
+   "image_generations": 2,
+   "seedance_drafts": 2,
+   "images": [
+    {
+     "prompt": "Still life, no person. A smooth warm terracotta clay plaster wall, hand-trowelled, matte, very subtle texture, filling the whole picture. One single short round peg of pale bleached oak, 14 mm thick, sticks straight out of the wall in the upper part, at about 30% of the picture height, slightly right of the centre. Both necklaces hang from this one peg, side by side on it without touching: each is a closed loop hanging straight down under its own weight as a long narrow teardrop, the plain shorter one ending at about 54% of the picture height, the longer one ending at about 64% with its bar pendant hanging below. The two loops hang apart enough to be counted easily and do not cross or tangle. The necklaces hang 1 cm in front of the wall. Low warm-white sun from the left throws long soft clean shadows of the peg, the two loops and the pendant diagonally to the lower right on the clay. Lots of calm empty wall. Clasps hidden behind the peg. PRODUCT, must match the references exactly (reference 1: the two necklaces together and their true thin scale; reference 2: pendant and chain close up; reference 3: chain close up). EXACTLY TWO separate gold necklaces, no more, no fewer. Both are the same very fine ROUND chain, only about 2 mm thick, smooth like a cord, made of tiny tightly packed slanted links with no holes and no visible open links: never a cable chain, curb, box chain, twisted two-strand rope or flat herringbone. Necklace one is shorter and completely plain. Necklace two is longer and carries ONE slim solid vertical bar pendant, about 4 mm wide, 20 mm tall and 2.5 mm deep with softly rounded edges, hanging from one small plain bail. ONE pendant in total. The pendant shows its plain polished BACK: completely smooth, no engraving, no letters. Light 14k gold: bright, pale, warm yellow, never brassy, orange or dark. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, true reflections, real texture, not CGI. No text, no logo, no bracelet, no ring, no watch, no sparkle, no lens flare, no other objects. Vertical 9:16.",
+     "refs": [
+      "duo-rope-necklace-gold.jpg (crop)",
+      "ropegoldnecklaceside.png (on white)",
+      "ropenecklace2-3.png (on white)"
+     ],
+     "file": "s2-1.png (rejected: strands joined to the wrong loop)"
+    },
+    {
+     "prompt": "Edit reference image 1. Keep the same terracotta clay plaster wall, the same low sun from the left, the same long soft shadows, colours, mood and camera quality. Change only how the necklaces hang. Camera exactly straight on to the wall. There are now TWO identical small round pegs of pale bleached oak, 12 mm across, pointing straight at the camera so that only their round end faces show, at the same height at about 28% of the picture height, about 6 cm apart, centred in the picture. One necklace hangs on each peg: the plain shorter one on the left peg, the longer one with the bar pendant on the right peg. Each chain passes visibly OVER THE TOP of its own peg, close behind the round end face, and both its strands, one left and one right of that peg, hang straight down and join in one smooth narrow U at the bottom. So each peg carries exactly one closed loop, two strands per peg, four strands in all, none crossing, none ending in the air. The left loop ends at about 54% of the picture height, the right loop at about 62% with the pendant directly below it. Clasps hidden behind. (Reference 2: pendant and chain close up; reference 3: chain close up.) PRODUCT, must match the references exactly . EXACTLY TWO separate gold necklaces, no more, no fewer. Both are the same very fine ROUND chain, only about 2 mm thick, smooth like a cord, made of tiny tightly packed slanted links with no holes and no visible open links: never a cable chain, curb, box chain, twisted two-strand rope or flat herringbone. Necklace one is shorter and completely plain. Necklace two is longer and carries ONE slim solid vertical bar pendant, about 4 mm wide, 20 mm tall and 2.5 mm deep with softly rounded edges, hanging from one small plain bail. ONE pendant in total. The pendant shows its plain polished BACK: completely smooth, no engraving, no letters. Light 14k gold: bright, pale, warm yellow, never brassy, orange or dark. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, true reflections, real texture, not CGI. No text, no logo, no bracelet, no ring, no watch, no sparkle, no lens flare, no other objects. Vertical 9:16.",
+     "refs": [
+      "s2-1.png",
+      "ropegoldnecklaceside.png (on white)",
+      "ropenecklace2-3.png (on white)"
+     ],
+     "file": "C2-2.jpg"
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270102014651-f108e",
+     "prompt": "Very slow motion, 120 fps feel, camera completely locked. Both necklaces hang from their own wooden peg and sway together in an almost still breath of air, a tiny slow pendulum movement of about one centimetre from side to side, each loop hanging straight and keeping its narrow U shape; the pendant follows a moment later. Their soft long shadows sway with them on the clay wall. The low sunlight drifts very slowly over the plaster and a quiet highlight glides down the chains and over the pendant. The pegs and the wall do not move. The pendant never turns around. There are exactly two fine round gold necklaces from the first to the last frame, one plain and one with a single plain bar pendant. Both keep exactly their shape, their thickness, their fine slanted link texture and their distance to each other; they never melt, merge, cross, stretch or open. The pendant stays smooth and blank, no lettering appears. Nothing added, nothing removed. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant exposure without flicker, photorealistic, no sparkles, no flares, no text. Sound: only very quiet natural room tone, no music, no melody, no voice.",
+     "start": "C2-2.jpg",
+     "draft": 1,
+     "used": false,
+     "note": "shadows swung far more than the necklaces"
+    },
+    {
+     "task_id": "cgt-20270102014825-ay1pe",
+     "prompt": "Very slow motion, 120 fps feel, camera completely locked. The sun is fixed: the patches of light and shade on the clay wall stay exactly where they are, and the shadows of the pegs do not move at all. Both gold necklaces hang from their own wooden peg and swing gently together, clearly visible, like two slow pendulums: the bottom of each loop moves about one and a half centimetres to the left and then calmly back to the right, pivoting at the peg, each loop keeping its narrow U shape, the pendant following with the loop. Each necklace's shadow is attached to it and moves only by the same small distance in the same direction, never more, keeping its length, angle and softness. A quiet highlight glides along the chains and over the pendant as they swing. The pegs and the wall do not move. The pendant never turns around. There are exactly two fine round gold necklaces from the first to the last frame, one plain and one with a single plain bar pendant. Both keep exactly their shape, their thickness, their fine slanted link texture and their distance to each other; they never melt, merge, cross, stretch or open. The pendant stays smooth and blank, no lettering appears. Nothing added, nothing removed. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant exposure without flicker, photorealistic, no sparkles, no flares, no text. Sound: only very quiet natural room tone, no music, no melody, no voice.",
+     "start": "C2-2.jpg",
+     "draft": 2,
+     "used": true
+    }
+   ],
+   "finish": "First 78 frames slowed 1.6x with motion interpolation."
+  },
+  "M572C3": {
+   "image_generations": 1,
+   "seedance_drafts": 2,
+   "images": [
+    {
+     "prompt": "Still life, no person. Seen from above at a slight angle: a dry honed slab of pale sea-green marble with faint milky veins, like the edge of a quiet swimming pool on a clear day. Rippling light reflected from water off-screen falls across the stone as soft thin wavering white caustic lines. No water touches the stone or the metal. The two necklaces lie on the stone: the plain shorter one in a relaxed open oval loop, the longer one around it in a larger relaxed open loop, a gap of 1 to 2 cm between them all the way round, never crossing, touching or tangled, the bar pendant lying flat at the bottom of the outer loop pointing down towards the camera. Each necklace is closed at the top with one tiny plain clasp. Bright, fresh, light picture, the gold is the warmest thing in the frame. Both necklaces complete and uncropped with at least 9% margin left and right, between 32% and 72% of the picture height, the top quarter calm. PRODUCT, must match the references exactly (reference 1: the two necklaces together and their true thin scale; reference 2: pendant and chain close up; reference 3: chain close up). EXACTLY TWO separate gold necklaces, no more, no fewer. Both are the same very fine ROUND chain, only about 2 mm thick, smooth like a cord, made of tiny tightly packed slanted links with no holes and no visible open links: never a cable chain, curb, box chain, twisted two-strand rope or flat herringbone. Necklace one is shorter and completely plain. Necklace two is longer and carries ONE slim solid vertical bar pendant, about 4 mm wide, 20 mm tall and 2.5 mm deep with softly rounded edges, hanging from one small plain bail. ONE pendant in total. The pendant shows its plain polished BACK: completely smooth, no engraving, no letters. Light 14k gold: bright, pale, warm yellow, never brassy, orange or dark. A real photograph by a high-end jewelry campaign photographer, medium format camera, 100 mm macro lens, quiet, minimal, expensive, true reflections, real texture, not CGI. No text, no logo, no bracelet, no ring, no watch, no sparkle, no lens flare, no other objects. Vertical 9:16.",
+     "refs": [
+      "duo-rope-necklace-gold.jpg (crop)",
+      "ropegoldnecklaceside.png (on white)",
+      "ropenecklace2-3.png (on white)"
+     ],
+     "file": "C3-1.jpg"
+    }
+   ],
+   "videos": [
+    {
+     "task_id": "cgt-20270102014540-ylndq",
+     "prompt": "Very slow motion, camera almost locked with a very slow, even push in. Light reflected from quiet water off-screen moves over the dry green marble: the thin white ripples of light drift, bend and join slowly and continuously across the stone and glide over the gold, where small soft highlights travel along the chains and the pendant. Only the light moves. The two necklaces, their clasps and the pendant lie completely still on the stone. No water, drops or hands appear. There are exactly two fine round gold necklaces from the first to the last frame, one plain and one with a single plain bar pendant. Both keep exactly their shape, their thickness, their fine slanted link texture and their distance to each other; they never melt, merge, cross, stretch or open. The pendant stays smooth and blank, no lettering appears. Nothing added, nothing removed. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant exposure without flicker, photorealistic, no sparkles, no flares, no text.",
+     "start": "C3-1.jpg",
+     "draft": 1,
+     "used": false,
+     "note": "failed, no video: output audio filter"
+    },
+    {
+     "task_id": "cgt-20270102014651-7me8r",
+     "prompt": "Very slow motion, camera almost locked with a very slow, even push in. Light reflected from quiet water off-screen moves over the dry green marble: the thin white ripples of light drift, bend and join slowly and continuously across the stone and glide over the gold, where small soft highlights travel along the chains and the pendant. Only the light moves. The two necklaces, their clasps and the pendant lie completely still on the stone. No water, drops or hands appear. There are exactly two fine round gold necklaces from the first to the last frame, one plain and one with a single plain bar pendant. Both keep exactly their shape, their thickness, their fine slanted link texture and their distance to each other; they never melt, merge, cross, stretch or open. The pendant stays smooth and blank, no lettering appears. Nothing added, nothing removed. Smooth continuous slow motion from the first to the last frame, one shot, no cuts, constant exposure without flicker, photorealistic, no sparkles, no flares, no text. Sound: only very quiet natural room tone, no music, no melody, no voice.",
+     "start": "C3-1.jpg",
+     "draft": 2,
+     "used": true
+    }
+   ],
+   "finish": "Played in reverse: a pull-back into brighter water light."
+  }
+ }
+}
