@@ -45,6 +45,12 @@ Before making any new batch, always ask Eli which method to use, with one short 
   - Delivery via "push to clickup and frame".
 - Frame Method, stills from video, video text and RAW session rules: read `bfcm26/docs/frame-method.md` before that kind of work.
 
+## 2027 weekly plan (Eli, Jan 1, 2027)
+- **30 batches every week**, for EU, US, SE, NO, PL and NLB. Extreme diversity: almost no batch may look like another that week. Mix Frame.io footage, AI generations, graphics, IM8 imitations and more, always on brand.
+- AI-generated images and video are allowed as part of this mix (overrides "No generated images unless Eli asks" for these batches).
+- All new campaigns, EU and US included: 7-day click + 1-day engaged view, cost cap 500 kr / $50.
+- EU and US each get one new campaign built like the country ones. Budget and EU country list: ask Eli.
+
 ## Local-store and brand films (Eli, Dec 31, 2026)
 - **All TOF:** one calm slow-motion take (or 2–3 scenes), logo only at 200 px. No benefits, claims, questions or product lines ("cheesy MOF BOF angles").
 - **Font:** the website uses **Avenir Next**, not Figtree. Any text on a film must be Avenir Next, light. The font file is not in the repo: ask Eli for it, or stay logo only.

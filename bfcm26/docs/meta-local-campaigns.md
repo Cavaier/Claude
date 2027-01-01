@@ -1,6 +1,6 @@
 # Meta country campaigns (Eli, Dec 28)
 
-- **Attribution: standard, 7-day click + 1-day engaged view, no 1-day view (Eli, Jan 1, 2027; replaces the older "always Incremental" rule).** On every ad set in Cavaier SE, FI, NO, PL and NLB: `attribution_spec: [{CLICK_THROUGH, 7}, {ENGAGED_VIDEO_VIEW, 1}]` and `is_incremental_attribution_enabled: false`. Read it back after creating. EU and US are not covered by this rule.
+- **Attribution: standard, 7-day click + 1-day engaged view, no 1-day view (Eli, Jan 1, 2027; replaces the older "always Incremental" rule).** On every ad set in Cavaier SE, FI, NO, PL and NLB: `attribution_spec: [{CLICK_THROUGH, 7}, {ENGAGED_VIDEO_VIEW, 1}]` and `is_incremental_attribution_enabled: false`. Read it back after creating. Since Jan 1, 2027 this also covers every NEW campaign in Cavaier - EU and Cavaier - US (existing ones there stay as they are).
 - **Links always use the country's own domain**, never cavaier.com:
 
 | Campaign name | Ad account | Pixel | Country | Domain |
@@ -83,3 +83,5 @@ Eli asked for a rebuild with standard attribution and **exactly the same campaig
 - W508C3-NL was already off in the old campaign (not by Claude), so it is off here too.
 - **Always set `"destination_type": "WEBSITE"` on the ad set.** Without it Meta saves it as UNDEFINED and Ads Manager shows "Purchase (website and in-app)" instead of "Website purchase". The first rebuild on Jan 1 missed it; those five campaigns never ran and were deleted, and the ids above are the second, correct build.
 - Before building many ad sets, make one and compare every field with the original ad set.
+- **Cost cap, all new campaigns (Eli, Jan 1, 2027):** 500 kr in the SEK accounts (`bid_amount` 50000), $50 in the US account (`bid_amount` 5000).
+- EU account `act_2839236759622727` and US account `act_2019225751883422` (USD, New York time) share pixel `834945237778661`. Old EU ad sets target SE, NO, PL, NL and BE too, so a new EU campaign would overlap the country campaigns unless those are excluded (ask Eli).
