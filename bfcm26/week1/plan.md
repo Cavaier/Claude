@@ -11,7 +11,7 @@ Evergreen, no offer. 15 men, 15 women. Funnel (Eli): mostly TOF, some MOF, fewes
 | M559 | TOF | AI image | 3x stack, black | Architecture world: raw concrete, hard shadow, one wrist |
 | M560 | MOF | IM8 | 2x duo, silver | Us vs ordinary bracelet table / one-question headline / stat headline |
 | M561 | TOF | Real photo | 2x duo, silver | Full-bleed macro photo, logo and three words at most |
-| M562 | TOF | Frame film | 3x stack, gold | Hands at work: sleeves, watch off, keys. Two or three scenes |
+| M562 | TOF | Frame film | 3x stack, silver | Hands in sunlight, two scenes (no men's gold footage exists) |
 | M563 | MOF | Graphics | 3x stack, exploded | Product laid out as an exploded drawing / grid of parts / specification sheet |
 | M564 | MOF | Reviews | 3x stack, black | Real Trustpilot quotes, one quote per ad, three layouts |
 | M565 | TOF | AI image | Minimal cuff | Still life: folded black wool, glass, slate. No people |
