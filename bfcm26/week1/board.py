@@ -59,7 +59,7 @@ dead=[b for b in allb if all(f'{b}C{i}' in gone for i in (1,2,3))]
 for b in dead: cv['notes'][b.lower()]['text']=re.sub(r'(FOR APPROVAL|IN PROGRESS)$','DELETED',cv['notes'][b.lower()]['text'])
 done=[b for b in done if b not in dead]
 if 'noteOrder' in cv: cv['noteOrder']+=[k for k in cv['notes'] if k not in cv['noteOrder']]
-I['text']=re.sub(r'(FOR APPROVAL: .*\n)?IN PROGRESS: .*',lambda m:'FOR APPROVAL: '+', '.join(sorted(done))+'\nIN PROGRESS: '+(', '.join(x for x in allb if x not in done) or 'none'),I['text'])
+I['text']=re.sub(r'(FOR APPROVAL: .*\n)?IN PROGRESS: .*',lambda m:'FOR APPROVAL: '+', '.join(sorted(done))+'\nIN PROGRESS: '+(', '.join(x for x in allb if x not in done and x not in dead) or 'none'),I['text'])
 if 'Funnel:' not in I['text']: I['text']=I['text'].replace('no offer.','no offer.\nFunnel: 20 TOF, 7 MOF, 3 BOF.',1)
 I['text']=re.sub(r'(\nDELETED: .*)?\n\nMEN\n','\nDELETED: '+(', '.join(dead) or 'none')+'\n\nMEN\n',I['text'],count=1)
 json.dump(cv,open(C+'/canvas.json','w'),ensure_ascii=False)
