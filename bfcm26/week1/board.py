@@ -50,7 +50,7 @@ for b in sys.argv[1:]:
         if os.path.exists(d+k+'.dc.html'):
             h=re.sub(r'@@([\w.\-]+)',lambda m:u(m[1]),open(d+k+'.dc.html').read());assert './support.js' in h
         elif os.path.exists(d+k+'.mp4'):
-            t=k+' · film';h=T%(t,1080,1920,f'<video src="{u(k+".mp4")}" poster="{u(k+"-poster.jpg")}" autoplay="" muted="" loop="" playsinline="" controls="" aria-label="{k} film" style="{st}"></video>',1080,1920)
+            t=k+' · film';h=T%(t,1080,1920,f'<video src="{u(k+".mp4")}" poster="{u(k+"-poster.jpg")}" loop="" preload="none" playsinline="" controls="" aria-label="{k} film" style="{st}"></video>',1080,1920)
         else: h=T%(t,1080,1920,f'<img src="{u(k+".jpg")}" alt="{k}" style="{st}">',1080,1920)
         put(k,t,x0+1160*pos,y0,1080,1920,h)
         r=f'{b}-ref-C{i+1}.jpg'
